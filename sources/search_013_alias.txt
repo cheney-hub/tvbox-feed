@@ -1,0 +1,145 @@
+# 这是频道名称的别名名单，用于获取接口时将多种名称映射为一个名称的结果，可以提升获取量与准确率
+# 格式：主名（对应demo.txt模板中的频道名称）,别名1,别名2,别名3
+# 支持别名正则模糊匹配，使用*匹配任意字符，如：CCTV-10,CCTV-10*
+# This is the alias list for channel names, used to map multiple names to a single name when fetching from the interface, improving the fetch volume and accuracy.
+# Format: Main name (corresponds to channel name in demo.txt template), alias1, alias2, alias3
+# Aliases support regex fuzzy matching, use * to match any characters, e.g.: CCTV-10, CCTV-10*
+
+CCTV1,CCTV-1,CCTV1HD,CCTV-1HD,CCTV1-标清,CCTV1港澳牿,CCTV-1高清,CCTV1-综合,CCTV-1综合ᴴᴰ
+CCTV2,CCTV-2,CCTV2HD,CCTV-2HD,CCTV2-标清,CCTV2-财经,CCTV-2财经ᴴᴰ,CCTV-2高清
+CCTV3,CCTV-3,CCTV3综艺,CCTV-3综艺,CCTV3[1920*1080],CCTV3「IPV6」,CCTV3HD,CCTV-3HD,CCTV3-标清,CCTV-3高清,CCTV-3-高清,CCTV3-综艺,CCTV-3综艺ᴴᴰ
+CCTV4,CCTV-4,CCTV4中文国际,CCTV-4 中文国际,
+CCTV5,CCTV-5,CCTV5HD,CCTV-5HD,CCTV5-标清,CCTV-5高清,CCTV-5-高清,CCTV-5高清测试,CCTV5-体育,CCTV-5体育,CCTV-5体育ᴴᴰ
+CCTV5+,CCTV-5+,CCTV5+体育赛事,CCTV5+-体育赛事,CCTV-5+体育赛事ᴴᴰ,CCTV5+体育
+CCTV6,CCTV-6,CCTV6HD,CCTV-6HD,CCTV6-标清,CCTV6-电影,CCTV-6电影ᴴᴰ,CCTV-6高清,CCTV-6-高清,CCTV-6高清测试
+CCTV7,CCTV-7,CCTV7 国防军事,CCTV-7国防军事,CCTV7军事,CCTV国防军事
+CCTV8,CCTV-8,CCTV8 电视剧,CCTV-8电视剧,CCTV8[1920*1080],CCTV8HD,CCTV-8HD,CCTV8-标清,CCTV8-电视剿,CCTV-8电视剿,CCTV8-电视剧,CCTV-8电视剧ᴴᴰ,CCTV-8高清,CCTV-8-高清,CCTV-08,CCTV8电视剧
+CCTV9,CCTV-9,CCTV9 纪录,CCTV-9纪录,CCTV9[1920*1080],CCTV9HD,CCTV-9HD,CCTV9-标清,CCTV-9高清,CCTV9-纪录,CCTV-9纪录ᴴᴰ,CCTV9纪录
+CCTV10,CCTV-10,CCTV10 科教,CCTV-10科教,CCTV10[1920*1080],CCTV10「IPV6」,CCTV10HD,CCTV-10HD,CCTV10-科教,CCTV-10科教ᴴᴰ,CCTV10科教
+CCTV11,CCTV-11,CCTV11 戏曲,CCTV-11戏曲,CCTV11HD,CCTV-11HD,CCTV11-戏曲,CCTV-11戏曲ᴴᴰ,CCTV11戏曲,CCTV戏曲,CCTV-戏曲
+CCTV12,CCTV-12,CCTV12 社会与法,CCTV-12 社会与法,CCTV12HD,CCTV-12HD,CCTV12-社会与法,CCTV-12社会与法,CCTV-12社会与法ᴴᴰ,CCTV12社会与法
+CCTV13,CCTV-13,CCTV13 新闻,CCTV-13新闻,CCTV13HD,CCTV-13HD,CCTV13-新闻,CCTV-13新闻ᴴᴰ,CCTV13新闻
+CCTV14,CCTV-14,CCTV14 少儿,CCTV-14少儿,CCTV14[1920*1080],CCTV14HD,CCTV-14HD,CCTV14-少儿,CCTV-14少儿ᴴᴰ,CCTV14少儿,CCTV少儿,CCTV-少儿
+CCTV15,CCTV-15,CCTV15 音乐,CCTV-15音乐,CCTV-15(音乐),CCTV15HD,CCTV-15HD,CCTV15-音乐,CCTV-15音乐ᴴᴰ,CCTV15音乐,CCTV音乐,CCTV娱乐,CCTV-娱乐
+CCTV16,CCTV-16,CCTV16 奥林匹克,CCTV-16 奥林匹克,CCTV16-4K,CCTV-16-4K,CCTV16-4K-25PHLG源,CCTV16HD,CCTV-16HD,CCTV16-奥林匹克,CCTV-16奥林匹克,CCTV16奥林匹克4K,CCTV-16奥林匹克ᴴᴰ,
+CCTV17,CCTV-17,CCTV17 农业农村,CCTV-17 农业农村,CCTV17HD,CCTV-17HD,CCTV17-农业农村,CCTV-17农业农村,CCTV-17农业农村ᴴᴰ,CCTV17农业农村
+CCTV4美洲,CCTV-4美洲,CCTV4美洲咪咕
+CCTV4欧洲,CCTV-4欧洲,CCTV4欧洲咪咕
+CCTV4K,CCTV-4K,cctv4k_10m,CCTV4K超高清,CCTV-4K超高清,CCTV-4k高码
+CCTV8K,CCTV-8K,CCTV8K 超高清,CCTV-8K超高清[3840*2160],cctv8k_120m,cctv8k_36m,CCTV8K超高清,CCTV-8k高码
+
+兵器科技,CCTV兵器,CCTV兵器科技,CCTV-兵器科技,CCTV兵器科技HD
+第一剧场,CCTV第一剧场,CCTV-第一剧场,CCTV第一剧场HD,风云剧场,中国电影,CCTV电影轮播
+发现之旅,CCTV发现之旅,CCTV-发现之旅,中央新影-发现之旅
+风云剧场,CCTV风云剧场,CCTV-风云剧场,CCTV风云剧场HD
+风云音乐,CCTV风云音乐,CCTV-风云音乐,CCTV风云音乐HD
+风云足球,CCTV风云足球,CCTV-风云足球,CCTV风云足球HD
+央视台球,CCTV央视台球,CCTV-央视台球,CCTV央视台球HD,CCTV-台球
+高尔夫网球,CCTV高尔夫球,CCTV高尔夫·网球,CCTV-高尔夫网琿,CCTV高尔夫网球,CCTV-高尔夫网球,CCTV高尔夫网球HD,CCTV-央视高网
+怀旧剧场,CCTV怀旧剧场,CCTV-怀旧剧场,CCTV怀旧剧场HD,CCTV怀旧剧圿,CCTV-怀旧剧圿
+老故事,CCTV老故事,CCTV-老故事,CCTV老故亿,中央新影-老故事,中央新影-老故亿,重温经典
+女性时尚,CCTV女性时尿,CCTV-女性时尿,CCTV女性时尚,CCTV-女性时尚,CCTV女性时尚HD
+世界地理,CCTV世界地理,CCTV-世界地理,CCTV世界地理HD
+文化精品,CCTV文化精品,CCTV-文化精品,CCTV央视文化精品,CCTV-央视文化精品,CCTV央视文化精品HD
+百姓健康,CCTV卫生健康,CCTV-卫生健康,CCTV卫生与健康
+中学生,CCTV中学甿,CCTV中学生,CCTV-中学生,中央新影-中学甿,中央新影-中学生
+
+CETV1,CETV-1,CETV1中国教育,CETV1 中国教育,中国教育1,中国教育1HD
+CETV2,CETV-2,CETV2中国教育,CETV2 中国教育,中国教育2,中国教育2HD
+CETV3,CETV-3,CETV3中国教育,CETV3 中国教育,中国教育3,中国教育3HD
+CETV4,CETV-4,CETV4中国教育,CETV4 中国教育,中国教育4,中国教育4HD
+CETV早教,CETV早期教育,早期教育
+CGTN英语,CGTN英语新闻
+CGTN俄语,CGTN俄罗斯语
+
+广东珠江,GDTV-2,珠江,珠江频道,珠江台,广东珠江高清,珠江高清
+
+翡翠台,TVb翡翠台,tvb翡翠台,TVB翡翠台
+明珠台,TVb明珠台,tvb明珠台,TVB明珠台,TVB Pearl
+北京卫视,北京卫视4K,北京卫视4K超高清
+凤凰中文,凤凰卫视中文台
+凤凰香港,凤凰卫视香港台
+福建文体,福建体育
+福建经济,福建经视
+FZTV1,FZTV-1,福州综合,福州1-新闻
+FZTV3,FZTV-3,福州生活,福州3-生活
+
+无线新闻台,無綫新聞台,無線新聞台,无线新闻,TVB无线新闻,TVB无线新闻台
+
+港台电视 31,港台電視 31,RTHK31,RTHK 31,RTHK-31
+港台电视 32,港台電視 32,RTHK32,RTHK 32,RTHK-32
+中央電視台綜合頻道,中央電視台綜合頻道（CCTV-1綜合),CCTV-1綜合,RTHK33,RTHK 33,RTHK-33
+中國環球電視網紀錄頻道,中國環球電視網紀錄頻道 (CGTN紀錄頻道),CGTN紀錄頻道,RTHK34,RTHK 34,RTHK-34
+CGTN 英語頻道,RTHK35,RTHK 35,RTHK-35
+港台电视 36,港台電視 36,RTHK36,RTHK 36,RTHK-36
+
+*HOY 國際財經台,HOY 國際財經台,*HOY 国际财经台,HOY 国际财经台,HOY国际财经台
+*HOY TV,HOY TV
+*HOY 資訊台,HOY 資訊台,*HOY 资讯台,HOY 资讯台,HOY资讯台
+
+赣州新闻,GZSXW,GZSNews
+
+北京卡酷少儿,卡酷少儿,卡酷少儿高清,卡酷少儿HD,北京卡酷少儿HD,卡酷少儿高码,北京卡酷少儿高码,KAKU,kaku,KaKu,卡酷动画,卡酷动画HD
+
+黑莓电影,NewTV黑莓电影
+黑莓动画,NewTV黑莓动画
+家庭剧场,NewTV家庭剧场
+惊悚悬疑,NewTV惊悚悬疑
+超级电影,NewTV超级电影
+动作电影,NewTV动作电影
+哒啵电竞,NewTV哒啵电竞
+
+游戏风云,SiTV游戏风云
+动漫秀场,SiTV动漫秀场
+游戏风云.SiTV游戏风云
+
+爱动漫,iHOT爱动漫
+新动漫,iHOT新动漫
+爱幼教,iHOT爱幼教
+爱电竞,iHOT爱电竞
+
+电竞天堂,BesTV电竞天堂
+宝宝动画,BesTV宝宝动画
+
+嘉佳卡通,广东嘉佳卡通
+金鹰卡通,湖南金鹰卡通
+哈哈炫动,炫动卡通,上海哈哈炫动
+优漫卡通,江苏优漫卡通
+
+重温经典,北京重温经典
+东方影视,上视东方影视
+东方卫视,上海东方卫视
+东南卫视,福建东南卫视
+海峡卫视,福建海峡卫视
+大湾区卫视,广东大湾区卫视
+深圳卫视,广东深圳卫视
+兵团卫视,新疆兵团卫视
+嘉佳卡通,广东嘉佳卡通
+#北京频道
+北京科教,北京纪实科教,BTV纪实
+北京影院,北京影视频道
+北京财经,北京财经频道
+北京生活,北京生活频道
+北京新闻,北京新闻频道
+
+
+
+#四川
+四川科教频道,四川科教
+
+#江苏
+江苏城市,江苏2城市频道
+江苏综艺,江苏3综艺频道
+江苏影视,江苏4影视频道
+江苏新闻,江苏5新闻频道
+江苏体育休闲,江苏体育,江苏6体育休闲频道
+江苏国际,江苏7国际
+江苏教育,江苏7教育
+优漫卡通,江苏8优漫卡通频道
+淮安新闻综合,江苏-淮安新闻综合
+连云港新闻综合,江苏-连云港新闻综合
+南京教科,江苏-南京教科频道
+南京十八,江苏-南京十八频道
+南京新闻综合,江苏-南京新闻综合频道
+徐州-1,徐州新闻綜合,江苏-徐州新闻综合
+盐城-1,江苏-盐城新闻综合

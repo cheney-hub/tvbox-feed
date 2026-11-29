@@ -1,0 +1,29 @@
+HTTP/1.1 200 OK
+Server: nginx/1.22.1
+Date: Sun, 29 Nov 2026 03:08:38 GMT
+Content-Type: text/plain; charset=utf-8
+Content-Length: 21971
+Connection: keep-alive
+Cache-Control: max-age=300
+Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; sandbox
+ETag: "ebcc6b3f1e3ccdbb8f57bc4d110b37db5648314a675fd3ae34cdc0c309d82ee6"
+Strict-Transport-Security: max-age=31536000
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-XSS-Protection: 1; mode=block
+X-GitHub-Request-Id: C58C:13D0D9:873E62:8F5A5F:6B06D5F8
+x-github-edge-region: uksouth
+Via: 1.1 varnish
+X-Served-By: cache-lcy-egml8630080-LCY
+X-Cache: HIT
+X-Cache-Hits: 1
+X-Timer: S1795921558.181805,VS0,VE1
+Vary: Authorization,Accept-Encoding
+Access-Control-Allow-Origin: *
+Cross-Origin-Resource-Policy: cross-origin
+X-Fastly-Request-ID: bd1eebd7d9c77794bfe7d82b1db7b129f8506db3
+Expires: Sun, 29 Nov 2026 03:10:58 GMT
+Source-Age: 242
+X-Cache-Status: STALE
+Accept-Ranges: bytes
+

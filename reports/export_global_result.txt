@@ -1,0 +1,8 @@
+original verified lives: 8100
+global verified lives: 2427
+recovered from unresolved variants: 91
+combined verified lives: 10527
+combined channels (byname): 9085
+global m3u with tvg-id: 2099
+countries with verified global streams: 154
+pointer url (replace before use): https://YOUR_HOST/live_all_verified_global_byline.txt

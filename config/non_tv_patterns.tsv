@@ -1,0 +1,14 @@
+# reason<TAB>regex
+# 每行一条；修改后执行 refresh_derived.ps1 即可重建所有派生结果
+huya	(?i)/huya/
+lbds-movie-room	(?i)lbds\.us\.ci/
+douyu	(?i)/douyu/
+yy	(?i)/yy/
+vzan-slowlive	(?i)/slowlive/
+adult-cdn2020	(?i)cdn2020\.com/video/m3u8/
+adult-slbfsl	(?i)slbfsl\.com/
+mgtv-vod	(?i)mgtv\.ottiptv\.cc/vod/
+cctv-asp-vod	(?i)newcntv\.qcloudcdn\.com/asp/
+bdstatic-mp4	(?i)bdstatic\.com/
+kuaishou-upic	(?i)/upic/
+jsdelivr-test	(?i)jsdelivr\.net/gh/

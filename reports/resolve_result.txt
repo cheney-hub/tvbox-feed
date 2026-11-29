@@ -1,0 +1,9 @@
+input lives: 14741
+list entries fetched: 1332
+empty/failed list bodies: 737
+binary stream endpoints kept: 41
+direct streams kept: 13409
+channels expanded from lists: 8199
+final unique stream urls: 21647
+curl log: C:\NAS\SynologyDrive\Demo\TV\sources\resolve_curl.log
+outputs: live_final.json / live_final_urls.tsv

@@ -1,0 +1,25 @@
+HTTP/1.1 200 OK
+Connection: keep-alive
+Content-Length: 50
+Server: GitHub.com
+Content-Type: text/plain; charset=utf-8
+Last-Modified: Sat, 28 Nov 2026 12:34:29 GMT
+Access-Control-Allow-Origin: *
+Strict-Transport-Security: max-age=31556952
+ETag: "6b0aca55-32"
+expires: Sun, 29 Nov 2026 03:14:42 GMT
+Cache-Control: max-age=600
+x-proxy-cache: MISS
+X-GitHub-Request-Id: 192C:0CC4:B6B6B:C1502:6B0B964A
+x-github-edge-region: southeastasia
+Accept-Ranges: bytes
+Date: Sun, 29 Nov 2026 03:04:42 GMT
+Via: 1.1 varnish
+Age: 0
+X-Served-By: cache-hkg-vhhh8650020-HKG
+X-Cache: MISS
+X-Cache-Hits: 0
+X-Timer: S1795921482.108075,VS0,VE283
+Vary: Accept-Encoding
+X-Fastly-Request-ID: e5567ce8a2747532b9a563974198d6482cf94be5
+

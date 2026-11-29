@@ -1,0 +1,141 @@
+﻿REPO 4yt1k/m3u-autoupdate tree=245 candidates=60 take=6 http=200
+  DL 1 config/alias.txt => 200|13446 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_001_alias.txt
+  DL 2 config/blacklist.txt => 200|210 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_002_blacklist.txt
+  DL 3 config/demo.txt => 200|24067 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_003_demo.txt
+  DL 4 config/epg.txt => 200|309 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_004_epg.txt
+  DL 5 config/local.txt => 200|268 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_005_local.txt
+  DL 6 config/subscribe.txt => 200|250 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_006_subscribe.txt
+REPO 80947108/guovin tree=246 candidates=57 take=6 http=200
+  DL 7 config/alias.txt => 200|15138 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_007_alias.txt
+  DL 8 config/blacklist.txt => 200|210 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_008_blacklist.txt
+  DL 9 config/demo.txt => 200|24067 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_009_demo.txt
+  DL 10 config/epg.txt => 200|309 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_010_epg.txt
+  DL 11 config/local.txt => 200|268 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_011_local.txt
+  DL 12 config/subscribe.txt => 200|563 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_012_subscribe.txt
+REPO adminouyang/TV tree=243 candidates=57 take=6 http=200
+  DL 13 config/alias.txt => 200|8248 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_013_alias.txt
+  DL 14 config/blacklist.txt => 200|314 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_014_blacklist.txt
+  DL 15 config/demo.txt => 200|34927 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_015_demo.txt
+  DL 16 config/epg.txt => 200|309 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_016_epg.txt
+  DL 17 config/local.txt => 200|280 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_017_local.txt
+  DL 18 config/subscribe.txt => 200|1317 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_018_subscribe.txt
+REPO CCSH/IPTV tree=15775 candidates=57 take=6 http=200
+  DL 19 live.txt => 200|380738 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_019_live.txt
+  DL 20 live_lite.m3u => 200|621773 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_020_live_lite.m3u
+  DL 21 live_lite.txt => 200|187354 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_021_live_lite.txt
+  DL 22 live_platforms.m3u => 200|596524 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_022_live_platforms.m3u
+  DL 23 assets/whitelist-blacklist/log.txt => 200|452600 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_023_log.txt
+  DL 24 assets/whitelist-blacklist/whitelist_manual.txt => 200|15107 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_024_whitelist_manual.txt
+REPO czy19950220/TVBoxConfig tree=7 candidates=3 take=3 http=200
+  DL 25 myConfigs/52bjs/dxwoai18.txt => 200|26634 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_025_dxwoai18.txt
+  DL 26 rewrite001/202303242.txt => 200|40061 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_026_202303242.txt
+  DL 27 rewrite001/duo.json => 200|2836 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_027_duo.json
+REPO DreamEditor/wang-tv-subs tree=56 candidates=40 take=6 http=200
+  DL 28 live.m3u => 200|9906 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_028_live.m3u
+  DL 29 tvbox.json => 200|1725 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_029_tvbox.json
+  DL 30 tvbox-full.json => 200|1411 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_030_tvbox-full.json
+  DL 31 tvbox-test.json => 200|545 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_031_tvbox-test.json
+  DL 32 sources/live-sources.json => 200|19563 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_032_live-sources.json
+  DL 33 sources/tvbox-base.json => 200|611 flag=LIVES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_033_tvbox-base.json
+REPO Ethan-Men/8159-TV tree=230 candidates=57 take=6 http=200
+  DL 34 config/alias.txt => 200|931 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_034_alias.txt
+  DL 35 config/blacklist.txt => 200|431 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_035_blacklist.txt
+  DL 36 config/demo.txt => 200|24062 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_036_demo.txt
+  DL 37 config/epg.txt => 200|309 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_037_epg.txt
+  DL 38 config/local.txt => 200|4895 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_038_local.txt
+  DL 39 config/subscribe.txt => 200|964 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_039_subscribe.txt
+REPO Fedby/TVBox tree=158 candidates=45 take=6 http=200
+  DL 40 config/demo.txt => 200|3639 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_040_demo.txt
+  DL 41 output/result.m3u => 200|97812 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_041_result.m3u
+  DL 42 config/rtp/安徽_电信.txt => 200|7650 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_042_安徽_电信.txt
+  DL 43 config/rtp/北京_电信.txt => 200|5106 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_043_北京_电信.txt
+  DL 44 config/rtp/北京_联通.txt => 200|5162 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_044_北京_联通.txt
+  DL 45 config/rtp/福建_电信.txt => 200|4021 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_045_福建_电信.txt
+REPO Guovin/iptv-api tree=347 candidates=8 take=6 http=200
+  DL 46 config/alias.txt => 200|182864 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_046_alias.txt
+  DL 47 config/blacklist.txt => 200|222 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_047_blacklist.txt
+  DL 48 config/demo.txt => 200|933 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_048_demo.txt
+  DL 49 config/local.txt => 200|534 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_049_local.txt
+  DL 50 config/subscribe.txt => 200|581 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_050_subscribe.txt
+  DL 51 config/whitelist.txt => 200|1162 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_051_whitelist.txt
+REPO hebijunge/tvbox-config tree=24803 candidates=8207 take=6 http=200
+  DL 52 list.json => 200|8403 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_052_list.json
+  DL 53 live.json => 200|264 flag=LIVES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_053_live.json
+  DL 54 tvbox_recommended.json => 200|627206 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_054_tvbox_recommended.json
+  DL 55 config/ad_parse_vocab.json => 200|1602 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_055_ad_parse_vocab.json
+  DL 56 config/category_vocab.json => 200|883 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_056_category_vocab.json
+  DL 57 config/name_clean_vocab.json => 200|3629 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_057_name_clean_vocab.json
+REPO hkuc/tvbox-config tree=159 candidates=141 take=6 http=200
+  DL 58 tv/0/Dong-learn9_tvbox2.json => 200|36918 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_058_Dong-learn9_tvbox2.json
+  DL 59 tv/1/Dong-learn9_tvbox2.json => 200|35700 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_059_Dong-learn9_tvbox2.json
+  DL 60 tv/2/Dong-learn9_tvbox2.json => 200|35448 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_060_Dong-learn9_tvbox2.json
+  DL 61 tv/3/Dong-learn9_tvbox2.json => 200|37212 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_061_Dong-learn9_tvbox2.json
+  DL 62 tv/4/Dong-learn9_tvbox2.json => 200|37128 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_062_Dong-learn9_tvbox2.json
+  DL 63 tv/5/Dong-learn9_tvbox2.json => 200|35448 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_063_Dong-learn9_tvbox2.json
+REPO HTWMedia/HTV tree=214 candidates=0 take=0 http=200
+REPO huawuhen/tvbox_config tree=4 candidates=2 take=2 http=200
+  DL 64 my_tvbox_config.json => 200|13688 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_064_my_tvbox_config.json
+  DL 65 tvbox_config_18.json => 200|26942 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_065_tvbox_config_18.json
+REPO huxuanming/tvbox-config tree=1 candidates=0 take=0 http=200
+REPO iptvjs/iptv-api tree=295 candidates=105 take=6 http=200
+  DL 66 config/alias.txt => 200|13446 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_066_alias.txt
+  DL 67 config/blacklist.txt => 200|225 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_067_blacklist.txt
+  DL 68 config/demo.txt => 200|24067 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_068_demo.txt
+  DL 69 config/epg.txt => 200|309 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_069_epg.txt
+  DL 70 config/local.txt => 200|268 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_070_local.txt
+  DL 71 config/subscribe.txt => 200|706 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_071_subscribe.txt
+REPO jn950/live tree=1061 candidates=68 take=6 http=200
+  DL 72 tv/33iptv.txt => 200|65098 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_072_33iptv.txt
+  DL 73 tv/holive.m3u => 200|108368 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_073_holive.m3u
+  DL 74 tv/pitvlist.json => 200|603 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_074_pitvlist.json
+  DL 75 tv/pllive.txt => 200|115631 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_075_pllive.txt
+  DL 76 web/ntvtest.m3u => 200|809 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_076_ntvtest.m3u
+  DL 77 template/githubip.txt => 200|12825 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_077_githubip.txt
+REPO junchao321/JunTV tree=242 candidates=57 take=6 http=200
+  DL 78 config/alias.txt => 200|931 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_078_alias.txt
+  DL 79 config/blacklist.txt => 200|210 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_079_blacklist.txt
+  DL 80 config/demo.txt => 200|5400 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_080_demo.txt
+  DL 81 config/epg.txt => 200|309 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_081_epg.txt
+  DL 82 config/local.txt => 200|268 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_082_local.txt
+  DL 83 config/subscribe.txt => 200|10328 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_083_subscribe.txt
+REPO khw934/TV tree=244 candidates=57 take=6 http=200
+  DL 84 config/alias.txt => 200|13446 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_084_alias.txt
+  DL 85 config/blacklist.txt => 200|210 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_085_blacklist.txt
+  DL 86 config/demo.txt => 200|24067 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_086_demo.txt
+  DL 87 config/epg.txt => 200|309 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_087_epg.txt
+  DL 88 config/local.txt => 200|268 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_088_local.txt
+  DL 89 config/subscribe.txt => 200|563 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_089_subscribe.txt
+REPO kimwang1978/collect-txt tree=719 candidates=195 take=6 http=200
+  DL 90 bbxx.m3u => 200|880 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_090_bbxx.m3u
+  DL 91 bbxx_lite.m3u => 200|880 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_091_bbxx_lite.m3u
+  DL 92 live.m3u => 200|830 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_092_live.m3u
+  DL 93 live.txt => 200|569 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_093_live.txt
+  DL 94 live_lite.m3u => 200|830 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_094_live_lite.m3u
+  DL 95 live_lite.txt => 200|569 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_095_live_lite.txt
+REPO Kmatsk/workbuddy-lunatv-config tree=25 candidates=4 take=4 http=200
+  DL 96 config/admin-config.json => 200|14083 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_096_admin-config.json
+  DL 97 tvbox-guard/config.json => 200|6699 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_097_config.json
+  DL 98 tvbox-guard/config-open.json => 200|5152 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_098_config-open.json
+  DL 99 meta.json => 200|957 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_099_meta.json
+REPO larry-biu/tvbox-config tree=75 candidates=42 take=6 http=200
+  DL 100 config.json => 200|12119 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_100_config.json
+  DL 101 config-pages.json => 200|11657 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_101_config-pages.json
+  DL 102 tvbox.json => 200|12300 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_102_tvbox.json
+  DL 103 tvbox-pages.json => 200|11831 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_103_tvbox-pages.json
+  DL 104 live/bestfan.txt => 200|27576 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_104_bestfan.txt
+  DL 105 live/channels.json => 200|16201 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_105_channels.json
+REPO Lightconer/tvbox-ysc-config tree=24 candidates=13 take=6 http=200
+  DL 106 config/sources.json => 200|1880 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_106_sources.json
+  DL 107 output/4k.json => 200|34026 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_107_4k.json
+  DL 108 output/feimao.json => 200|18366 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_108_feimao.json
+  DL 109 output/laoliubei.json => 200|82384 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_109_laoliubei.json
+  DL 110 output/ouge.json => 200|11737 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_110_ouge.json
+  DL 111 output/shiguang.json => 200|5938 flag=SITES dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_111_shiguang.json
+REPO lxiaoya1003/iptv-api-my tree=159 candidates=42 take=6 http=200
+  DL 112 config/demo.txt => 200|24062 flag=M3U dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_112_demo.txt
+  DL 113 config/rtp/安徽_电信.txt => 200|7650 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_113_安徽_电信.txt
+  DL 114 config/rtp/北京_电信.txt => 200|5106 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_114_北京_电信.txt
+  DL 115 config/rtp/北京_联通.txt => 200|5162 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_115_北京_联通.txt
+  DL 116 config/rtp/福建_电信.txt => 200|4021 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_116_福建_电信.txt
+  DL 117 config/rtp/甘肃_电信.txt => 200|3288 flag=other dest=C:\NAS\SynologyDrive\Demo\TV\sources\search_117_甘肃_电信.txt
+REPO moviets/iptv-nestbula tree=3 candidates=0 take=0 http=200

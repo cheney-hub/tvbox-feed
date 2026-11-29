@@ -1,0 +1,24 @@
+# 这是订阅源列表，每行一个订阅地址
+# This is a list of subscription sources, with one subscription address per line
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
+https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
+https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt
+https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt
+http://iptv.4666888.xyz/iptv2A.php?id=30
+https://od.lk/s/NjFfMTE2ODUzNDU1Xw/4GTVaa.txt
+http://tv123.vvvv.ee/tv.m3u
+https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/Jsnzkpg/Jsnzkpg1.m3u
+https://raw.githubusercontent.com/yanghanhanyingshi/GYYS/refs/heads/main/best_sorted.m3u
+https://raw.githubusercontent.com/kakaxi-1/IPTV/refs/heads/main/iptv.txt
+https://raw.githubusercontent.com/kakaxi-1/IPTV/refs/heads/main/iptv4.txt
+https://php.946985.filegear-sg.me/jackTV.m3u
+https://iptv.1989.click/playlist.m3u
+http://tv123.cc.cd/tv.m3u
+https://cdn.qd.je/live.m3u
+https://live.445569.xyz/live.m3u
+http://iptv.4666888.xyz/FYTV.m3u
+https://cnb.cool/fgvss/dszb1/-/git/raw/main/zbtv30.txt
+https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt
+https://raw.githubusercontent.com/yihad168/tv/refs/heads/main/live.m3u
+https://feer-cdn-bp.xpnb.qzz.io/xnkl.txt
+http://4gtv.cnlive.club/4gtv.m3u

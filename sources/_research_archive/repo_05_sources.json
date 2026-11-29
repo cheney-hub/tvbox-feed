@@ -1,0 +1,177 @@
+{
+  "description": "影视仓 / TVBox 配置源（精选 20 个，品牌源优先）。品牌源（肥猫、王二小、老刘备、小马、4K小盒子、小盒子单仓、刺桐娱乐）固定优先保留，其余按站点数/直播数/多仓子源数综合评分补足；由 scripts/health.py 自动维护 enabled 状态。",
+  "update_interval_hours": 12,
+  "max_sources": 20,
+  "sources": [
+    {
+      "id": "feimao",
+      "name": "肥猫",
+      "brand": true,
+      "urls": [
+        "https://6296.kstore.vip/facat.json",
+        "http://肥猫.net/tv",
+        "http://肥猫.com/"
+      ]
+    },
+    {
+      "id": "wangerxiao",
+      "name": "王二小",
+      "brand": true,
+      "urls": [
+        "https://d.kstore.dev/download/9280/wex.json",
+        "https://9280.kstore.vip/newwex.json"
+      ]
+    },
+    {
+      "id": "laoliubei",
+      "name": "老刘备",
+      "brand": true,
+      "urls": [
+        "https://raw.liucn.cc/box/m.json",
+        "https://liu673cn.github.io/box/m.json",
+        "https://cdn.jsdelivr.net/gh/liu673cn/box@main/m.json"
+      ]
+    },
+    {
+      "id": "xiaoma",
+      "name": "小马",
+      "brand": true,
+      "urls": [
+        "https://szyyds.cn/tv/x.json"
+      ]
+    },
+    {
+      "id": "fantaiying",
+      "name": "饭太硬",
+      "enabled": true,
+      "brand": true,
+      "ua": "okhttp/3.12.13",
+      "urls": [
+        "http://www.饭太硬.net/tv",
+        "http://www.饭太硬.cc/tv"
+      ]
+    },
+    {
+      "id": "xiaohezi",
+      "name": "小盒子单仓",
+      "brand": true,
+      "urls": [
+        "http://xhztv.top/xhz"
+      ]
+    },
+    {
+      "id": "citong",
+      "name": "刺桐娱乐",
+      "brand": true,
+      "urls": [
+        "https://www.cttv.vip/ys/json/ctys.json"
+      ]
+    },
+    {
+      "id": "gao_js",
+      "name": "高天流云",
+      "enabled": true,
+      "urls": [
+        "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
+      ]
+    },
+    {
+      "id": "shiguang",
+      "name": "拾光多仓",
+      "enabled": true,
+      "urls": [
+        "http://xmbjm.fh4u.org/dc.txt",
+        "https://xmbjm.github.io/ck.json"
+      ]
+    },
+    {
+      "id": "tinghao",
+      "name": "挺好多仓",
+      "enabled": true,
+      "urls": [
+        "http://ztha.top/TVBox/GYCK.json"
+      ]
+    },
+    {
+      "id": "xh2_t3",
+      "name": "小盒子多仓",
+      "enabled": true,
+      "urls": [
+        "https://jihulab.com/z-blog/xh2/-/raw/main/t3.json"
+      ]
+    },
+    {
+      "id": "ttkx",
+      "name": "ttkx",
+      "enabled": true,
+      "urls": [
+        "https://raw.githubusercontent.com/tmoom/ttkx/main/t.json"
+      ]
+    },
+    {
+      "id": "tmoom_xh",
+      "name": "tmoom xh",
+      "enabled": true,
+      "urls": [
+        "https://raw.githubusercontent.com/tmoom/xh/main/t.json"
+      ]
+    },
+    {
+      "id": "fish",
+      "name": "小鱼",
+      "enabled": true,
+      "urls": [
+        "https://6800.kstore.vip/fish.json"
+      ]
+    },
+    {
+      "id": "jigedos",
+      "name": "jigedos",
+      "enabled": true,
+      "urls": [
+        "https://raw.githubusercontent.com/jigedos/1024/master/jsm.json"
+      ]
+    },
+    {
+      "id": "jundie_yosakoi",
+      "name": "jundie",
+      "enabled": true,
+      "urls": [
+        "http://home.jundie.top:81/TVBox/yosakoi.json"
+      ]
+    },
+    {
+      "id": "tvbox443",
+      "name": "极简单仓",
+      "enabled": true,
+      "urls": [
+        "https://jihulab.com/tvbox4431737/tvbox/-/raw/main/tv.json"
+      ]
+    },
+    {
+      "id": "mdxgh",
+      "name": "mdxgh",
+      "enabled": true,
+      "urls": [
+        "https://jihulab.com/mdxgh/mdxgh/-/raw/main/md.json"
+      ]
+    },
+    {
+      "id": "hccx",
+      "name": "何诚茶锈",
+      "enabled": true,
+      "urls": [
+        "https://raw.githubusercontent.com/HeChengChaXiu/tvbox/main/hccx.json"
+      ]
+    },
+    {
+      "id": "noimank",
+      "name": "noimank",
+      "enabled": true,
+      "urls": [
+        "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json"
+      ]
+    }
+  ]
+}

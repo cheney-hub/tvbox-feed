@@ -1,0 +1,20 @@
+manifest files: 326
+downloaded files: 326
+unique stream urls: 19422
+with tvg-id: 17029
+countries: 291
+already verified: 41
+new candidates: 19381
+--- top countries ---
+  in = 1896
+  us = 1067
+  ru = 801
+  cn = 523
+  us_vizio = 426
+  br = 398
+  us_pluto = 397
+  us_samsung = 394
+  it = 370
+  co = 290
+  es = 286
+  de = 280

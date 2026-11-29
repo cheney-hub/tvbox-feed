@@ -1,0 +1,7 @@
+source config: C:\NAS\SynologyDrive\Demo\TV\output\tvbox_live.json
+lives in config: 14741
+channels written: 14741
+without source group (fallback): 370
+groups: 146
+output: C:\NAS\SynologyDrive\Demo\TV\output\live_all.txt
+bytes: 1187109

@@ -1,0 +1,77 @@
+﻿FILE config_jiangsu_fujian.json size=12001 keys=[spider,wallpaper,sites,logo,hosts,lives] sites=50 urls=1 lives=5
+  site0: {"key":"点我切源","name":"片单┃ \u003c修复夸父扫码\u003e","type":3,"api":"csp_DouDouGuard","indexs":1,"searchable":0,"quickSearch":0,"changeable":0}
+  live0: {"name":"综合","type":0,"url":"http://193.123.86.190:14888/TV/iptv.php","ua":"bingcha/1.1 (mianfeifenxiang)","playerType":2}
+FILE repo_28_单仓聚合.json size=550396 keys=[spider,wallpaper,logo,headers,proxy,hosts,danmaku,warningText,sites,lives,parses,doh,rules,flags,exts] sites=1638 urls=1 lives=43
+  site0: {"key":"豆瓣","name":"🐼┃QQ频道：肥猫宝贝┃","type":3,"api":"csp_Douban","searchable":0}
+  live0: {"name":"Gather「果」","type":3,"url":"https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u","epg":"https://material.1989.click/epg.xml.gz","ua":"okhttp/3.8.1","timeout":10,"playerType":2}
+FILE repo_64_单仓聚合.json size=200486 keys=[spider,wallpaper,logo,headers,proxy,hosts,danmaku,warningText,sites,lives,parses,doh,rules,flags,exts] sites=537 urls=1 lives=19
+  site0: {"key":"豆瓣","name":"🐼┃QQ频道：肥猫宝贝┃","type":3,"api":"csp_Douban","searchable":0}
+  live0: {"name":"Gather「果」","type":3,"url":"https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u","epg":"https://material.1989.click/epg.xml.gz","ua":"okhttp/3.8.1","timeout":10,"playerType":2}
+FILE repo_32_config.json size=90461 keys=[spider,wallpaper,sites,parses,flags,lives,logo,homepage,warning,doh,headers,ads,ijk,rules] sites=164 urls=1 lives=29
+  site0: {"key":"Douban","name":"🐮【免费分享】🐮","type":3,"api":"csp_NewDouBanGuard","indexs":1,"searchable":0,"quickSearch":0,"filterable":0,"ext":"https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt","jar":"http://oss4liview.moji.com/thd_file/2026/11/27/0213f017ffc1b0ffc289883771ca2c5a.jpg;md5;231915407140da7d4319728bf4266174"}
+  live0: {"name":"Kimentanm","type":0,"url":"https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u","playerType":2}
+FILE repo_78_merged.json size=104311 keys=[spider,logo,wallpaper,danmaku,sites,lives,parses,flags,rules,doh,ijk,ads] sites=253 urls=1 lives=15
+  site0: {"key":"豆瓣","name":"🐯牛虎 ┃ 豆瓣热播","type":3,"api":"csp_Douban","searchable":0}
+  live0: {"name":"🐯牛虎 ┃ 官方综合","type":0,"url":"https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/live.txt","playerType":1,"ua":"okhttp/3.15","epg":"http://epg.112114.xyz/?ch={name}\u0026date={date}","logo":"https://epg.112114.xyz/logo/{name}.png"}
+FILE repo_66_config.json size=17082 keys=[spider,wallpaper,sites,logo,hosts,lives] sites=50 urls=1 lives=6
+  site0: {"key":"点我切源","name":"片单┃ \u003c修复夸父扫码\u003e","type":3,"api":"csp_DouDouGuard","indexs":1,"searchable":0,"quickSearch":0,"changeable":0}
+  live0: {"name":"NBA · tvbox-live","type":0,"timeZone":"Asia/Shanghai","playerType":2,"url":"https://281049519.github.io/tvbox-live-config/nba.txt"}
+FILE repo_03_health.json size=37409 keys=[sources,updated_at,summary] sites=1 urls=1 lives=1
+  site0: 
+  live0: 
+FILE repo_76_tvbox.json size=14362 keys=[spider,sites,lives,parses,flags,version] sites=54 urls=1 lives=0
+  site0: {"key":"suoniapicom-3e78","name":"索尼 (suoniapi.com 2)","type":1,"api":"https://suoniapi.com/api.php/provide/vod","searchable":0,"quickSearch":0,"filterable":1,"ext":"","group":"综合"}
+LIVEFILE gh_live.txt lines=1147
+  央视,#genre#
+  CCTV1,http://120.76.248.139/live/bfgd/4200000489.m3u8
+  CCTV1,http://120.76.248.139/live/bfgd/4200000484.m3u8
+  CCTV1,http://120.76.248.139/live/bfgd/4200000488.m3u8
+  CCTV1,http://222.169.85.8:9901/tsfile/live/0001_1.m3u8
+  CCTV2,http://120.76.248.139/live/bfgd/4200000061.m3u8
+  CCTV2,http://112.46.85.60:8009/hls/502/index.m3u8
+  CCTV3,http://120.76.248.139/live/bfgd/4200000062.m3u8
+LIVEFILE repo_33_live.m3u lines=1075
+  #EXTM3U
+  #EXTINF:-1 tvg-name="2026-11-28 17:29 更新 · 246 个频道" group-title="更新时间",2026-11-28 17:29 更新 · 246 个频道
+  http://127.0.0.1/
+  #EXTINF:-1 tvg-name="CCTV-1" group-title="央视频道",CCTV-1
+  http://74.91.26.218:82/live/cctv1hd.m3u8
+  #EXTINF:-1 tvg-name="CCTV-1" group-title="央视频道",CCTV-1
+  http://173.208.212.130:8181/1080p/cctv1.m3u8
+  #EXTINF:-1 tvg-name="CCTV-2" group-title="央视频道",CCTV-2
+LIVEFILE repo_34_live.txt lines=548
+  更新时间,#genre#
+  2026-11-28 17:29 更新 · 246 个频道,http://127.0.0.1/
+  央视频道,#genre#
+  CCTV-1,http://74.91.26.218:82/live/cctv1hd.m3u8
+  CCTV-1,http://173.208.212.130:8181/1080p/cctv1.m3u8
+  CCTV-2,http://221.7.175.154:8445/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
+  CCTV-2,http://222.89.19.13:808/hls/2/index.m3u8
+  CCTV-2,https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8
+LIVEFILE repo_54_live.m3u lines=1257
+  #EXTM3U
+  #EXTINF:-1 tvg-name="东方卫视" group-title="4K8K频道",东方卫视
+  http://101.35.240.114:88/live.php?id=东方卫视4K
+  #EXTINF:-1 tvg-name="北京卫视" group-title="4K8K频道",北京卫视
+  http://101.35.240.114:88/live.php?id=北京卫视
+  #EXTINF:-1 tvg-name="四川卫视" group-title="4K8K频道",四川卫视
+  http://101.35.240.114:88/live.php?id=四川卫视4K
+  #EXTINF:-1 tvg-name="山东卫视" group-title="4K8K频道",山东卫视
+LIVEFILE repo_55_live.txt lines=642
+  🕘️更新时间,#genre#
+  2026-11-28 22:39:56,https://github.com
+  📺央视频道,#genre#
+  CCTV,http://101.35.240.114:88/live.php?id=CCTV4K
+  CCTV-4America,https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
+  CCTV-4Europe,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
+  CCTV-8K,http://192.151.150.154/live/cctv8k.m3u8
+  CCTV1,http://74.91.26.218:82/live/cctv1hd.m3u8
+LIVEFILE repo_82_live.txt lines=373
+  免费区01,#genre#
+  
+  姐姐,https://s3.aaaaa.io/4b78a319b01d6dee6223ffb3cb5f79d9/4b78a319b01d6dee6223ffb3cb5f79d9.m3u8
+  体操,https://s3.aaaaa.io/42c5d09212cccbfd64ccac000d44137c/42c5d09212cccbfd64ccac000d44137c.m3u8
+  三小时,https://s3.aaaaa.io/6b6a72680083668c6acc4a8e2f38b3b2/6b6a72680083668c6acc4a8e2f38b3b2.m3u8
+  女医师,https://s3.aaaaa.io/6f2238c4395cb7cf4fb23e8a1a058bc1/6f2238c4395cb7cf4fb23e8a1a058bc1.m3u8
+  泰国女保安,https://1080p.huyall.com/play/nelwKVrd/index.m3u8
+  交缠,https://1080p.huyall.com/play/Rb4Z5Xne/index.m3u8

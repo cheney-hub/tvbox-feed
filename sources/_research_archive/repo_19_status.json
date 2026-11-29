@@ -1,0 +1,146 @@
+{
+  "updated_at": "2026-11-28 17:37:08",
+  "repo": "jovian-zhibai/tvbox-sync-config",
+  "sources": [
+    {
+      "id": "feimao",
+      "name": "肥猫",
+      "ok": true,
+      "used_url": "https://6296.kstore.vip/facat.json",
+      "error": null
+    },
+    {
+      "id": "wangerxiao",
+      "name": "王二小",
+      "ok": true,
+      "used_url": "https://d.kstore.dev/download/9280/wex.json",
+      "error": null
+    },
+    {
+      "id": "laoliubei",
+      "name": "老刘备",
+      "ok": true,
+      "used_url": "https://raw.liucn.cc/box/m.json",
+      "error": null
+    },
+    {
+      "id": "xiaoma",
+      "name": "小马",
+      "ok": true,
+      "used_url": "https://szyyds.cn/tv/x.json",
+      "error": null
+    },
+    {
+      "id": "fantaiying",
+      "name": "饭太硬",
+      "ok": true,
+      "used_url": "http://www.饭太硬.net/tv",
+      "error": null
+    },
+    {
+      "id": "xiaohezi",
+      "name": "小盒子单仓",
+      "ok": true,
+      "used_url": "http://xhztv.top/xhz",
+      "error": null
+    },
+    {
+      "id": "citong",
+      "name": "刺桐娱乐",
+      "ok": true,
+      "used_url": "https://www.cttv.vip/ys/json/ctys.json",
+      "error": null
+    },
+    {
+      "id": "gao_js",
+      "name": "高天流云",
+      "ok": true,
+      "used_url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+      "error": null
+    },
+    {
+      "id": "shiguang",
+      "name": "拾光多仓",
+      "ok": true,
+      "used_url": "http://xmbjm.fh4u.org/dc.txt",
+      "error": null
+    },
+    {
+      "id": "tinghao",
+      "name": "挺好多仓",
+      "ok": true,
+      "used_url": "http://ztha.top/TVBox/GYCK.json",
+      "error": null
+    },
+    {
+      "id": "xh2_t3",
+      "name": "小盒子多仓",
+      "ok": true,
+      "used_url": "https://jihulab.com/z-blog/xh2/-/raw/main/t3.json",
+      "error": null
+    },
+    {
+      "id": "ttkx",
+      "name": "ttkx",
+      "ok": true,
+      "used_url": "https://raw.githubusercontent.com/tmoom/ttkx/main/t.json",
+      "error": null
+    },
+    {
+      "id": "tmoom_xh",
+      "name": "tmoom xh",
+      "ok": true,
+      "used_url": "https://raw.githubusercontent.com/tmoom/xh/main/t.json",
+      "error": null
+    },
+    {
+      "id": "fish",
+      "name": "小鱼",
+      "ok": true,
+      "used_url": "https://6800.kstore.vip/fish.json",
+      "error": null
+    },
+    {
+      "id": "jigedos",
+      "name": "jigedos",
+      "ok": true,
+      "used_url": "https://raw.githubusercontent.com/jigedos/1024/master/jsm.json",
+      "error": null
+    },
+    {
+      "id": "jundie_yosakoi",
+      "name": "jundie",
+      "ok": true,
+      "used_url": "http://home.jundie.top:81/TVBox/yosakoi.json",
+      "error": null
+    },
+    {
+      "id": "tvbox443",
+      "name": "极简单仓",
+      "ok": true,
+      "used_url": "https://jihulab.com/tvbox4431737/tvbox/-/raw/main/tv.json",
+      "error": null
+    },
+    {
+      "id": "mdxgh",
+      "name": "mdxgh",
+      "ok": true,
+      "used_url": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/md.json",
+      "error": null
+    },
+    {
+      "id": "hccx",
+      "name": "何诚茶锈",
+      "ok": true,
+      "used_url": "https://raw.githubusercontent.com/HeChengChaXiu/tvbox/main/hccx.json",
+      "error": null
+    },
+    {
+      "id": "noimank",
+      "name": "noimank",
+      "ok": true,
+      "used_url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
+      "error": null
+    }
+  ]
+}

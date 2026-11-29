@@ -1,0 +1,32 @@
+HTTP/1.1 200 OK
+Date: Sun, 29 Nov 2026 03:03:08 GMT
+Content-Type: text/plain; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+CF-Ray: a61e60a5382cef7b-HKG
+CF-Cache-Status: REVALIDATED
+Access-Control-Allow-Origin: *
+Cache-Control: max-age=7200
+ETag: W/"4de7c94c2161c9856c9679f2674d7e7a456745ae637fd206d585c4dab454f4f1"
+Expires: Mon, 09 Nov 2026 15:24:50 GMT
+Server: cloudflare
+Strict-Transport-Security: max-age=31536000
+Vary: Authorization,Accept-Encoding
+Via: 1.1 varnish
+content-security-policy: default-src 'none'; style-src 'unsafe-inline'; sandbox
+cross-origin-resource-policy: cross-origin
+source-age: 0
+x-cache: MISS
+x-cache-hits: 0
+x-content-type-options: nosniff
+x-fastly-request-id: 32ce44c1354862f73c519a87c8ef4fadc2618ed3
+x-frame-options: deny
+x-github-edge-region: japaneast
+x-github-request-id: 397A:2C02F0:6E8AB:95749:6AD98858
+x-served-by: cache-nrt-rjtf7700090-NRT
+x-timer: S1792641113.948186,VS0,VE212
+x-xss-protection: 1; mode=block
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=8sGtIZtDUdCKoYkmR%2FhisjC8uu2FwerLMGGZkW%2F%2BU6Gt5C3vm08St%2BnlgOVe%2BJJBlDoRettJXqRLNumx5wBzrBLfnCVNrhnPkyK4Trw0wFWYfi%2FPmPcPmfIYravjOoQV0Cd6"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+alt-svc: h3=":443"; ma=86400
+

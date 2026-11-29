@@ -1,0 +1,6 @@
+verified lives: 8100
+verified channels (byname): 6971
+tvbox_config_verified.json bytes=4303832
+tvbox_live_verified.json bytes=2200743
+live_verified.txt bytes=844728
+live_verified_byname.txt bytes=827637

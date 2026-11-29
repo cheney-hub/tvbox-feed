@@ -1,0 +1,92 @@
+﻿REPO jovian-zhibai/tvbox-sync-config : .DS_Store, .github, .gitignore, .nojekyll, CNAME, README.md, assets, config, index.html, output, requirements.txt, scripts
+REPO hubeizgd1979/tvbox-config : .gitattributes, .github, .gitignore, LICENSE, README.md, auto_update.bat, config, deploy.sh, deploy_gitee.sh, dist, gh.sh, gitee.sh, install_task.py, scripts, verify_gitee.py, worker
+REPO qingb188/tvbox : README.md, merged-spider-v5.3-slim.jar, merged-spider-v5.3-test.jar, merged-spider-v5.3.jar, tvbox-app-premium-v5.3-ghfast.json, tvbox-app-premium-v5.3-github.json, tvbox-app-premium-v5.3-mirror.json, tvbox-app-premium-v5.3-slim-mirror.json, tvbox-app-premium-v5.3-slim.json, tvbox-app-premium-v5.3-test-yidong.json, tvbox-app-premium-v5.3-test.json, tvbox-app-premium-v5.3.json
+REPO junhong044/tvbox-ysc-config : .github, .gitignore, README.md, config, output, requirements.txt, scripts, 部署指南.md
+REPO 281049519/tvbox-live-config : .nojekyll, config.json, index.html, nba.txt, publication.json
+REPO looomix/TVbox-Configs : .github, .gitignore, .nojekyll, LICENSE, README.md, README_EN.md, api, assets, cmd, go.mod, index.html, internal, sources
+REPO jackspool/tvbox-config : README.md, merged.json, spider1127.png
+REPO FanchangWang/tvbox_config : .gitattributes, .github, .gitignore, .python-version, AGENTS.md, README.md, config, dist, fl, pyproject.toml, src, tests
+DIRECT live.txt => 200|115633
+DIRECT R18.json => 200|30943
+DL 1 requirements.txt 200|17 flag=other url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/requirements.txt file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_01_requirements.txt
+DL 2 candidates.json 200|45 flag=other url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/config/candidates.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_02_candidates.json
+DL 3 health.json 200|37409 flag=SITES url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/config/health.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_03_health.json
+DL 4 reserve.json 200|4382 flag=other url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/config/reserve.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_04_reserve.json
+DL 5 sources.json 200|4142 flag=other url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/config/sources.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_05_sources.json
+DL 6 citong.json 200|29413 flag=SITES url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/citong.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_06_citong.json
+DL 7 fantaiying.json 200|16658 flag=SITES url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/fantaiying.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_07_fantaiying.json
+DL 8 feimao.json 200|18366 flag=SITES url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/feimao.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_08_feimao.json
+DL 9 fish.json 200|35654 flag=SITES url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/fish.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_09_fish.json
+DL 10 gao_js.json 200|73817 flag=SITES url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/gao_js.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_10_gao_js.json
+DL 11 hccx.json 200|27083 flag=SITES url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/hccx.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_11_hccx.json
+DL 12 jigedos.json 200|18892 flag=SITES url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/jigedos.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_12_jigedos.json
+DL 13 jundie_yosakoi.json 200|32872 flag=SITES url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/jundie_yosakoi.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_13_jundie_yosakoi.json
+DL 14 laoliubei.json 200|82407 flag=SITES url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/laoliubei.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_14_laoliubei.json
+DL 15 mdxgh.json 200|37382 flag=SITES url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/mdxgh.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_15_mdxgh.json
+DL 16 noimank.json 200|27491 flag=SITES url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/noimank.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_16_noimank.json
+DL 17 shield.json 200|100 flag=other url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/shield.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_17_shield.json
+DL 18 shiguang.json 200|5938 flag=other url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/shiguang.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_18_shiguang.json
+DL 19 status.json 200|3445 flag=other url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/status.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_19_status.json
+DL 20 tinghao.json 200|3479 flag=other url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/tinghao.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_20_tinghao.json
+DL 21 tmoom_xh.json 200|51093 flag=SITES url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/tmoom_xh.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_21_tmoom_xh.json
+DL 22 ttkx.json 200|54254 flag=SITES url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/ttkx.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_22_ttkx.json
+DL 23 tvbox443.json 200|45920 flag=SITES url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/tvbox443.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_23_tvbox443.json
+DL 24 wangerxiao.json 200|26399 flag=SITES url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/wangerxiao.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_24_wangerxiao.json
+DL 25 xh2_t3.json 200|5025 flag=M3U url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/xh2_t3.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_25_xh2_t3.json
+DL 26 xiaohezi.json 200|28820 flag=SITES url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/xiaohezi.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_26_xiaohezi.json
+DL 27 xiaoma.json 200|38986 flag=SITES url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/xiaoma.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_27_xiaoma.json
+DL 28 单仓聚合.json 200|550396 flag=SITES url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/单仓聚合.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_28_单仓聚合.json
+DL 29 多仓订阅.json 200|3365 flag=other url=https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/多仓订阅.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_29_多仓订阅.json
+DL 30 local.json 200|616 flag=SITES url=https://raw.githubusercontent.com/hubeizgd1979/tvbox-config/main/config/local.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_30_local.json
+DL 31 sources.json 200|1280 flag=other url=https://raw.githubusercontent.com/hubeizgd1979/tvbox-config/main/config/sources.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_31_sources.json
+DL 32 config.json 200|90461 flag=SITES url=https://raw.githubusercontent.com/hubeizgd1979/tvbox-config/main/dist/config.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_32_config.json
+DL 33 live.m3u 200|74710 flag=M3U url=https://raw.githubusercontent.com/hubeizgd1979/tvbox-config/main/dist/live.m3u file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_33_live.m3u
+DL 34 live.txt 200|41708 flag=M3U url=https://raw.githubusercontent.com/hubeizgd1979/tvbox-config/main/dist/live.txt file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_34_live.txt
+DL 35 status.json 200|626 flag=SITES url=https://raw.githubusercontent.com/hubeizgd1979/tvbox-config/main/dist/status.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_35_status.json
+DL 36 tvbox-app-premium-v5.3-ghfast.json 200|13798 flag=SITES url=https://raw.githubusercontent.com/qingb188/tvbox/main/tvbox-app-premium-v5.3-ghfast.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_36_tvbox-app-premium-v5.3-ghfast.json
+DL 37 tvbox-app-premium-v5.3-github.json 200|13779 flag=SITES url=https://raw.githubusercontent.com/qingb188/tvbox/main/tvbox-app-premium-v5.3-github.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_37_tvbox-app-premium-v5.3-github.json
+DL 38 tvbox-app-premium-v5.3-mirror.json 200|13800 flag=SITES url=https://raw.githubusercontent.com/qingb188/tvbox/main/tvbox-app-premium-v5.3-mirror.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_38_tvbox-app-premium-v5.3-mirror.json
+DL 39 tvbox-app-premium-v5.3-slim-mirror.json 200|13804 flag=SITES url=https://raw.githubusercontent.com/qingb188/tvbox/main/tvbox-app-premium-v5.3-slim-mirror.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_39_tvbox-app-premium-v5.3-slim-mirror.json
+DL 40 tvbox-app-premium-v5.3-slim.json 200|13783 flag=SITES url=https://raw.githubusercontent.com/qingb188/tvbox/main/tvbox-app-premium-v5.3-slim.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_40_tvbox-app-premium-v5.3-slim.json
+DL 41 tvbox-app-premium-v5.3-test-yidong.json 200|11764 flag=SITES url=https://raw.githubusercontent.com/qingb188/tvbox/main/tvbox-app-premium-v5.3-test-yidong.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_41_tvbox-app-premium-v5.3-test-yidong.json
+DL 42 tvbox-app-premium-v5.3-test.json 200|8155 flag=SITES url=https://raw.githubusercontent.com/qingb188/tvbox/main/tvbox-app-premium-v5.3-test.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_42_tvbox-app-premium-v5.3-test.json
+DL 43 tvbox-app-premium-v5.3.json 200|13800 flag=SITES url=https://raw.githubusercontent.com/qingb188/tvbox/main/tvbox-app-premium-v5.3.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_43_tvbox-app-premium-v5.3.json
+DL 44 requirements.txt 200|17 flag=other url=https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/requirements.txt file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_44_requirements.txt
+DL 45 live_sources.json 200|760 flag=other url=https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/config/live_sources.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_45_live_sources.json
+DL 46 sources.json 200|1869 flag=other url=https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/config/sources.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_46_sources.json
+DL 47 4k.json 200|34026 flag=SITES url=https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/4k.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_47_4k.json
+DL 48 doc.json 200|27484 flag=SITES url=https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/doc.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_48_doc.json
+DL 49 doc_live.m3u 200|1619 flag=M3U url=https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/doc_live.m3u file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_49_doc_live.m3u
+DL 50 doc_live.txt 200|988 flag=M3U url=https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/doc_live.txt file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_50_doc_live.txt
+DL 51 doc_status.json 200|491 flag=other url=https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/doc_status.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_51_doc_status.json
+DL 52 feimao.json 200|18366 flag=SITES url=https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/feimao.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_52_feimao.json
+DL 53 laoliubei.json 200|82384 flag=SITES url=https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/laoliubei.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_53_laoliubei.json
+DL 54 live.m3u 200|88167 flag=M3U url=https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/live.m3u file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_54_live.m3u
+DL 55 live.txt 200|50167 flag=M3U url=https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/live.txt file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_55_live.txt
+DL 56 live_status.json 200|1024 flag=other url=https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/live_status.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_56_live_status.json
+DL 57 shield.json 200|100 flag=other url=https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/shield.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_57_shield.json
+DL 58 shiguang.json 200|5938 flag=other url=https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/shiguang.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_58_shiguang.json
+DL 59 status.json 200|2146 flag=other url=https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/status.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_59_status.json
+DL 60 tinghao.json 200|3479 flag=other url=https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/tinghao.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_60_tinghao.json
+DL 61 wangerxiao.json 200|26399 flag=SITES url=https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/wangerxiao.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_61_wangerxiao.json
+DL 62 xiaohezi.json 200|28820 flag=SITES url=https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/xiaohezi.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_62_xiaohezi.json
+DL 63 xiaoma.json 200|38986 flag=SITES url=https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/xiaoma.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_63_xiaoma.json
+DL 64 单仓聚合.json 200|200486 flag=SITES url=https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/单仓聚合.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_64_单仓聚合.json
+DL 65 多仓订阅.json 200|1336 flag=other url=https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/多仓订阅.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_65_多仓订阅.json
+DL 66 config.json 200|17082 flag=SITES url=https://raw.githubusercontent.com/281049519/tvbox-live-config/main/config.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_66_config.json
+DL 67 nba.txt 200|50 flag=other url=https://raw.githubusercontent.com/281049519/tvbox-live-config/main/nba.txt file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_67_nba.txt
+DL 68 publication.json 200|609 flag=other url=https://raw.githubusercontent.com/281049519/tvbox-live-config/main/publication.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_68_publication.json
+DL 69 index.json 200|504 flag=other url=https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/index.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_69_index.json
+DL 70 list.json 200|16747 flag=M3U url=https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/list.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_70_list.json
+DL 71 mirror.json 200|6130 flag=other url=https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/mirror.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_71_mirror.json
+DL 72 moontv.json 200|8667 flag=M3U url=https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/moontv.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_72_moontv.json
+DL 73 probe.json 200|140 flag=other url=https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/probe.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_73_probe.json
+DL 74 sources.txt 200|3753 flag=M3U url=https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/sources.txt file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_74_sources.txt
+DL 75 status.json 200|63455 flag=M3U url=https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/status.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_75_status.json
+DL 76 tvbox.json 200|14362 flag=SITES url=https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/tvbox.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_76_tvbox.json
+DL 77 tvbox.txt 200|393 flag=other url=https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/tvbox.txt file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_77_tvbox.txt
+DL 78 merged.json 200|104311 flag=SITES url=https://raw.githubusercontent.com/jackspool/tvbox-config/main/merged.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_78_merged.json
+DL 79 my.json 200|1452 flag=other url=https://raw.githubusercontent.com/FanchangWang/tvbox_config/main/dist/my.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_79_my.json
+DL 80 tvbox.json 200|971 flag=other url=https://raw.githubusercontent.com/FanchangWang/tvbox_config/main/dist/tvbox.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_80_tvbox.json
+DL 81 2.json 200|28328 flag=SITES url=https://raw.githubusercontent.com/FanchangWang/tvbox_config/main/fl/2.json file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_81_2.json
+DL 82 live.txt 200|26631 flag=M3U url=https://raw.githubusercontent.com/FanchangWang/tvbox_config/main/fl/live.txt file=C:\NAS\SynologyDrive\Demo\TV\sources\repo_82_live.txt

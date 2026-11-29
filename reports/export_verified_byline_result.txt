@@ -1,0 +1,8 @@
+pointer url: https://YOUR_HOST/live_verified_byline.txt
+live lines: 8100
+unique channel names: 6971
+multi-source channels: 467
+live_verified_byline.txt bytes=844750
+tvbox_config_verified_byline.json bytes=2283006
+tvbox_live_verified_byline.json bytes=179917
+replace url: powershell -File export_verified_byline.ps1 -Url <real-url>

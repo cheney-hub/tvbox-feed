@@ -1,0 +1,13 @@
+#EXTM3U x-tvg-url="http://qyong.site:1234/playback.xml" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/jn950/live/refs/heads/main/tvlogo/momo.png" group-title="MO测试",2026-10-10
+webview://http://my9.ltd/momo-480.mp4
+#EXTINF:-1 group-title="网络频道",YY83射雕
+webview://https://wap.yy.com/1354210357
+#EXTINF:-1 group-title="网络频道",虎牙阿斗
+webview://https://www.huya.com/29982685
+#EXTINF:-1 group-title="网络频道",斗鱼阿西
+webview://https://www.douyu.com/9494997
+#EXTINF:-1 group-title="网络频道",B站青岛
+webview://https://live.bilibili.com/h5/22570982
+#EXTINF:-1 group-title="网络频道",凤凰官网
+webview://https://www.fengshows.com/live?tag=2

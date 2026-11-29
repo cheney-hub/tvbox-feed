@@ -1,0 +1,19 @@
+# Temporary probe payloads (can be several GB)
+sources/stream_probe/
+sources/recheck_probe/
+sources/global_probe/
+sources/global_probe_new/
+sources/global_pending_probe/
+
+# Generated per-run intermediates
+sources/global_verified_new.json
+sources/global_new_limited.json
+sources/global_sources/
+sources/github_research/iptvorg_streams.json
+
+# Logs and local one-off results
+*.log
+*.tmp
+merge_result.txt
+stats_result.txt
+validate_result.txt

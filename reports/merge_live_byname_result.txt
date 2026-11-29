@@ -1,0 +1,9 @@
+source: C:\NAS\SynologyDrive\Demo\TV\output\live_all.txt
+channel lines in: 14741
+duplicate-name lines merged: 7936
+unique channel names: 6805
+groups: 146
+max urls for one name: 73
+format: name,url1#url2#url3
+output: C:\NAS\SynologyDrive\Demo\TV\output\live_all_byname.txt
+bytes: 1068750

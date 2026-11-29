@@ -1,0 +1,28 @@
+{
+  "updated_at": "2026-11-28 22:40:06",
+  "doc_sites": 3,
+  "doc_site_list": [
+    {
+      "name": "红牛纪录片",
+      "category": "纪录片",
+      "total": 2488
+    },
+    {
+      "name": "天涯纪录片",
+      "category": "纪录片",
+      "total": 2377
+    },
+    {
+      "name": "闪电纪录片",
+      "category": "纪录片",
+      "total": 1792
+    }
+  ],
+  "doc_live_channels": 4,
+  "doc_live_list": [
+    "CCTV-9",
+    "CCTV9",
+    "CGTN纪录",
+    "之江纪录"
+  ]
+}

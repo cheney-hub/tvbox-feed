@@ -1,0 +1,4 @@
+pending targets: 2539
+stage2 urls: 2517
+stage3 urls: 265
+recovered streams: 91

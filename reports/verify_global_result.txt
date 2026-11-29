@@ -1,0 +1,9 @@
+final urls probed: 19379
+ok (stream bytes confirmed): 2336
+failed: 14504
+unresolved HLS variants: 2539
+--- failure breakdown ---
+  hls+variant+fail=5421   timeout=2315   hls+404=2188   http403=2022   http404=1140   hls+403=354   hls+503=182   hls+0=121   http400=100   http401=81   hls+empty=79   html=72   short=69   http503=47   http302=42   http502=38   hls+400=37   http200=23   http504=22   http500=18   http204=17   hls+302=17   http452=15   hls+401=10   http416=9   http530=9   http451=7   http567=6   http307=6   hls+500=6   hls+504=5   http408=3   http521=3   http308=3   hls+502=2   http421=2   http523=2   http301=1   http405=1   http574=1   http406=1   http206=1   http410=1   json=1   hls+409=1   http407=1   hls+429=1   hls+410=1
+--- ok breakdown ---
+  hls+variant+segment=1709   hls+segment=325   binary=211   data=83   hls+data=8
+outputs: live_verified.json / stream_check.tsv

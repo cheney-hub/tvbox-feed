@@ -1,0 +1,56 @@
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet"
+/>
+<div class="full-width">
+    <div id="plBanner">
+        <script id="parklogic" type="text/javascript" src="https://parking3.parklogic.com/page/enhance.js?pcId=0&domain=parklogicdefaultdomain.com"></script>
+    </div>
+    <div class="container">
+        <h3>This page has been created by ParkLogic.</h3>
+        <span>Visit parklogic.com for further information.</span>
+    </div>
+</div>
+<style>
+    .full-width {
+        position: relative;
+        width: calc(100vw - 24px);
+        height: calc(100vh - 24px);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        background: linear-gradient(180deg, #05080c 0%, #041930 100%);
+    }
+    .container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    #plBanner {
+        position: absolute;
+        top: 0;
+        width: 100%;
+    }
+    .full-width h3 {
+        color: #fff;
+        font-family: Inter;
+        font-size: 49px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 115%;
+    }
+    .full-width span {
+        color: #fff;
+        font-family: Inter;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 140%;
+        text-wrap: auto;
+        text-decoration: none;
+    }
+</style>

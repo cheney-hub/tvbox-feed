@@ -1,0 +1,12 @@
+source: https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/live.txt
+raw lines: 1147
+genre headers: 11
+no comma lines: 0
+invalid/private URLs: 0
+duplicate URLs removed: 76
+channels kept: 1050
+unique channel names: 838
+groups: 11
+top groups: 纪录片频道=365, DJ音乐=164, 歌星金曲=141, 卫视=138, 央视=89, 范明明V6=66, 影视=31, 大杂烩=21, 浙江综合=18, 少儿频道=12, 山东综合=5
+top names: 浙江卫视=9, CCTV1=8, 深圳卫视=7, 湖南卫视=7, CCTV13=7, CCTV14=7, CCTV4=7, CCTV5=7, 延边卫视=6, 东方卫视=6, 安徽卫视=6, 吉林卫视=6, CCTV2=6, 内蒙古卫视=6, 黑龙江卫视=6
+outputs: live_clean.txt / live.m3u / tvbox_live_parsed.json

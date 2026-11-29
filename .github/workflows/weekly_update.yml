@@ -1,0 +1,94 @@
+name: Weekly TVBox subscription update
+
+on:
+  schedule:
+    - cron: '0 3 * * 1'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'light = probe up to 1000 new streams; full = re-check all live sources'
+        required: true
+        default: light
+        type: choice
+        options:
+          - light
+          - full
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tvbox-update-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: windows-latest
+    timeout-minutes: 360
+    env:
+      SUBSCRIBE_URL: "https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/output/live_clean_byline.txt"
+      GLOBAL_URL: "https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/output/live_all_verified_global_byline.txt"
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Configure git
+        shell: pwsh
+        run: |
+          git config user.name "tvbox-bot"
+          git config user.email "tvbox-bot@users.noreply.github.com"
+
+      - name: Full - rebuild and re-check original live set
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'full'
+        shell: pwsh
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\pipeline\parse_all_live.ps1
+          powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\pipeline\merge.ps1
+          powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\pipeline\resolve_live_final.ps1
+          powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\pipeline\check_live_streams.ps1 -InputJson 'sources\live_final.json' -VerifiedJson 'sources\live_verified.json' -CheckTsv 'sources\stream_check.tsv' -ReportFile 'reports\verify_result.txt' -ProbeDir 'sources\stream_probe'
+          powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\pipeline\recheck_timeouts.ps1
+
+      - name: Refresh iptv-org country lists
+        shell: pwsh
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\pipeline\collect_global.ps1
+
+      - name: Prepare new global candidates
+        shell: pwsh
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\pipeline\prepare_global_input.ps1
+
+      - name: Light - probe up to 1000 new global streams
+        if: github.event_name != 'workflow_dispatch' || inputs.mode != 'full'
+        shell: pwsh
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\pipeline\verify_new_global.ps1
+
+      - name: Full - probe all new global streams and recover pending variants
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'full'
+        shell: pwsh
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\pipeline\verify_new_global.ps1 -MaxNew 0 -CheckTsv 'sources\global_stream_check.tsv' -ProbeDir 'sources\global_probe' -RecheckPending
+
+      - name: Rebuild derived clean/global outputs
+        shell: pwsh
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\pipeline\refresh_derived.ps1 -CleanUrl $env:SUBSCRIBE_URL -GlobalUrl $env:GLOBAL_URL
+
+      - name: Remove temporary probe files
+        shell: pwsh
+        continue-on-error: true
+        run: |
+          foreach ($p in @('sources\stream_probe','sources\recheck_probe','sources\global_probe','sources\global_probe_new','sources\global_pending_probe')) {
+            Remove-Item $p -Recurse -Force -ErrorAction SilentlyContinue
+          }
+
+      - name: Commit and push
+        shell: pwsh
+        run: |
+          git add -A
+          & git diff --cached --quiet
+          if ($LASTEXITCODE -eq 0) {
+            "No changes to commit."
+            exit 0
+          }
+          $stamp = Get-Date -Format 'yyyy-MM-dd HH:mm'
+          git commit -m "chore: update live subscription $stamp"
+          git push

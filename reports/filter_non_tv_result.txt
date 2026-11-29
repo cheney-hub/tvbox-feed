@@ -1,0 +1,16 @@
+candidate entries after filter: 1700
+candidate txt lines (score >= 6): 639
+non-TV streams archived: 6400
+  adult-cdn2020 = 2870
+  adult-slbfsl = 118
+  bdstatic-mp4 = 273
+  cctv-asp-vod = 373
+  douyu = 883
+  huya = 1254
+  jsdelivr-test = 31
+  kuaishou-upic = 43
+  lbds-movie-room = 56
+  mgtv-vod = 181
+  vzan-slowlive = 13
+  yy = 305
+

@@ -1,0 +1,5 @@
+txt url: https://YOUR_HOST/live_all_byname.txt
+full -> tvbox_config_txt.json (sites=3534, lives=1 pointer)
+live -> tvbox_live_txt.json (sites=0, lives=1 pointer)
+txt file: C:\NAS\SynologyDrive\Demo\TV\output\live_all_byname.txt
+replace url: powershell -File make_live_pointer.ps1 -Url <your-url>

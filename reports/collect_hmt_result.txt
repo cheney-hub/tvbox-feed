@@ -1,0 +1,14 @@
+hmt source files: 8
+unique hmt channels: 1519
+with tvg-id: 311
+already in verified set: 393
+new candidate urls: 1126
+--- by source ---
+  cn_hk_tw.m3u = 1346
+  iptvorg_tw.m3u = 56
+  overseas.m3u = 43
+  hk_selected.m3u = 28
+  iptvorg_hk.m3u = 26
+  iptvorg_mo.m3u = 10
+  cn_hk_tw.txt = 5
+  playlist_static.m3u = 5
