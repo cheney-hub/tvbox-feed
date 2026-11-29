@@ -2,7 +2,11 @@
 
 ## 结论
 
-可以把本项目托管到 GitHub 仓库，用 GitHub Actions 每周自动刷新，并向 TVBox 提供稳定的 txt/config 订阅直链。仓库 `cheney-hub/tvbox-feed` 为 public，`raw.githubusercontent.com` 订阅直链可直接被 TVBox 读取。本地已准备好：
+可以把本项目托管到 GitHub 仓库，用 GitHub Actions 每周自动刷新，并向 TVBox 提供稳定的 txt/config 订阅直链。仓库 `cheney-hub/tvbox-feed` 为 public，`raw.githubusercontent.com` 订阅直链可直接被 TVBox 读取。
+
+> **数据来源与法律风险**：所有配置与地址均由 AI 搜索、抓取、解析和整理得来，仅供技术研究；订阅者与调用者须自行确认当地法规与内容授权，因使用产生的法律责任与后果自负，与本项目作者无关。完整声明见 `README.md` 顶部。
+
+本地已准备好：
 
 - `.github/workflows/weekly_update.yml`：定时轻量刷新 + 手动全流程实测
 - `.gitignore`：排除数 GB 的探针缓存和每次运行生成的临时文件
