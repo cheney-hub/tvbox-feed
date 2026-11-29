@@ -1,8 +1,8 @@
 original verified lives: 8100
-global verified lives: 2427
+global verified lives: 2430
 recovered from unresolved variants: 91
-combined verified lives: 10527
-combined channels (byname): 9085
-global m3u with tvg-id: 2099
-countries with verified global streams: 154
+combined verified lives: 10530
+combined channels (byname): 9088
+global m3u with tvg-id: 2102
+countries with verified global streams: 156
 pointer url (replace before use): https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_all_verified_global_byline.txt

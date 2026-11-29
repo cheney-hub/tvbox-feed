@@ -1,5 +1,5 @@
 {
-    "name":  "verified live streams",
+    "name":  "verified global live streams",
     "lives":  [
                   {
                       "name":  "Al Shallal TV (1080p)",
@@ -11680,6 +11680,21 @@
                       "name":  "ON Sports HD (720p)",
                       "type":  0,
                       "url":  "http://antm.dynu.net:14285/rtp/232.84.1.208:9222"
+                  },
+                  {
+                      "name":  "Tolo TV",
+                      "type":  0,
+                      "url":  "https://tgn.bozztv.com/eshgtv-dvrfl05/gin-tolohd/tracks-v1a1/mono.m3u8"
+                  },
+                  {
+                      "name":  "Yerkir Media (1080p)",
+                      "type":  0,
+                      "url":  "http://yerkirmedia.am/yerkirmedia/live.m3u8"
+                  },
+                  {
+                      "name":  "ABTV Bariloche",
+                      "type":  0,
+                      "url":  "https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8"
                   }
               ],
     "sites":  [

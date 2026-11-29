@@ -9022,6 +9022,9 @@ Box Hits (720p),http://antm.dynu.net:14285/rtp/232.84.1.10:8034
 Cà Mau TV (720p) [Geo-blocked],https://tv.ctvcamau.vn/live/tv/tv.m3u8
 Music Box SD (720p),http://antm.dynu.net:14285/rtp/232.84.3.144:9588
 ON Sports HD (720p),http://antm.dynu.net:14285/rtp/232.84.1.208:9222
+Tolo TV,https://tgn.bozztv.com/eshgtv-dvrfl05/gin-tolohd/tracks-v1a1/mono.m3u8
+Yerkir Media (1080p),http://yerkirmedia.am/yerkirmedia/live.m3u8
+ABTV Bariloche,https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8
 Disney Jr. Latin America South,http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
 Telefe Salta (720p),https://canal11saltatv.unpocodeawita.workers.dev
 FUEL TV (1080p),https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8#https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8#https://amg01074-fueltv-fueltvnz-samsungnz-i8ani.amagi.tv/playlist/amg01074-fueltv-fueltvnz-samsungnz/playlist.m3u8
