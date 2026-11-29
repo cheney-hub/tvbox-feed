@@ -1,9 +1,9 @@
 final urls probed: 1000
-ok (stream bytes confirmed): 4
-failed: 996
+ok (stream bytes confirmed): 0
+failed: 1000
 unresolved HLS variants: 0
 --- failure breakdown ---
-  timeout=840   hls+0=96   hls+variant+fail=30   http403=14   http404=13   http500=1   short=1   hls+206=1
+  timeout=528   http206=155   http200=130   hls+0=102   http403=38   http404=31   http400=6   http504=4   http302=2   http307=1   http204=1   hls+variant+fail=1   http500=1
 --- ok breakdown ---
-  hls+segment=4
+
 outputs: live_verified.json / stream_check.tsv
