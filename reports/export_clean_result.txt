@@ -1,4 +1,4 @@
-pointer url (replace before use): https://YOUR_HOST/live_clean_byline.txt
+pointer url (replace before use): https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_clean_byline.txt
 kept original live streams: 1700
 global live streams added: 2427
 clean config lives: 4127

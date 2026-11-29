@@ -42157,7 +42157,7 @@
                   {
                       "name":  "verified global live (txt byline)",
                       "type":  0,
-                      "url":  "https://YOUR_HOST/live_all_verified_global_byline.txt",
+                      "url":  "https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_all_verified_global_byline.txt",
                       "playerType":  1
                   }
               ],
