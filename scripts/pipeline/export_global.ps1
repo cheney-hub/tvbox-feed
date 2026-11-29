@@ -8,6 +8,7 @@ $out = "$root\output"
 $dir = "$root\sources"
 
 $utf8 = New-Object System.Text.UTF8Encoding($false)
+. "$PSScriptRoot\live_groups.ps1"
 
 $base = Get-Content "$out\tvbox_config_verified.json" -Raw -Encoding UTF8 | ConvertFrom-Json
 $old = Get-Content "$dir\live_verified.json" -Raw -Encoding UTF8 | ConvertFrom-Json
@@ -101,15 +102,11 @@ function Write-LiveTxt([string]$path, [System.Collections.IEnumerable]$items, [b
   [System.IO.File]::WriteAllText($path, $sb.ToString(), $utf8)
 }
 
-Write-LiveTxt "$out\global_tv_verified.txt" $globalLives $false
-Write-LiveTxt "$out\global_tv_verified_byname.txt" $globalLives $true
-Write-LiveTxt "$out\live_all_verified_global.txt" $lives $false
-Write-LiveTxt "$out\live_all_verified_global_byname.txt" $lives $true
-
-$byline = New-Object System.Text.StringBuilder
-[void]$byline.AppendLine('verified global,#genre#')
-foreach ($l in $lives) { [void]$byline.AppendLine("$($l.name),$($l.url)") }
-[System.IO.File]::WriteAllText("$out\live_all_verified_global_byline.txt", $byline.ToString(), $utf8)
+$groupCount = Write-GroupedLiveTxt "$out\global_tv_verified.txt" $globalLives 'plain' $meta
+$null = Write-GroupedLiveTxt "$out\global_tv_verified_byname.txt" $globalLives 'byname' $meta
+$null = Write-GroupedLiveTxt "$out\live_all_verified_global.txt" $lives 'plain' $meta
+$null = Write-GroupedLiveTxt "$out\live_all_verified_global_byname.txt" $lives 'byname' $meta
+$null = Write-GroupedLiveTxt "$out\live_all_verified_global_byline.txt" $lives 'byline' $meta
 
 $liveObj = [ordered]@{ name = 'verified global lives'; lives = $lives.ToArray(); sites = @() }
 [System.IO.File]::WriteAllText("$dir\global_all_verified.json", ($liveObj | ConvertTo-Json -Depth 12), $utf8)
@@ -142,6 +139,7 @@ $report = @(
   "recovered from unresolved variants: $pendCount",
   "combined verified lives: $($lives.Count)",
   "combined channels (byname): $(@($lives | ForEach-Object { [string]$_.name } | Sort-Object -Unique).Count)",
+  "genre groups: $groupCount",
   "global m3u with tvg-id: $(@($globalLives | Where-Object { $meta[[string]$_.url] -and $meta[[string]$_.url].tvgId }).Count)",
   "countries with verified global streams: $(@($globalLives | ForEach-Object { $m = $meta[[string]$_.url]; if ($m) { [string]$m.country } } | Sort-Object -Unique).Count)",
   "pointer url (replace before use): $pointerUrl"

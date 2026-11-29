@@ -7,6 +7,7 @@ $root = Split-Path -Parent (Split-Path -Parent $PSScriptRoot)
 $out = "$root\output"
 $dir = "$root\sources"
 $utf8 = New-Object System.Text.UTF8Encoding($false)
+. "$PSScriptRoot\live_groups.ps1"
 
 $patterns = @()
 foreach ($line in (Get-Content "$root\config\non_tv_patterns.tsv" -Encoding UTF8)) {
@@ -39,6 +40,9 @@ if (Test-Path $rec) {
 $keptOld = $lives.Count
 
 $graw = Get-Content "$dir\global_verified.json" -Raw -Encoding UTF8 | ConvertFrom-Json
+$parsedMeta = @(Get-Content "$dir\global_channels.json" -Raw -Encoding UTF8 | ConvertFrom-Json)
+$meta = @{}
+foreach ($c in $parsedMeta) { $meta[[string]$c.url] = $c }
 foreach ($l in @($graw.lives)) {
   $u = [string]$l.url
   if ($seen.ContainsKey($u)) { continue }
@@ -69,23 +73,17 @@ foreach ($p in $base.PSObject.Properties) {
 }
 [System.IO.File]::WriteAllText("$out\tvbox_live_clean.json", ($liveOnly | ConvertTo-Json -Depth 20), $utf8)
 
-$sb = New-Object System.Text.StringBuilder
+$groupCount = Write-GroupedLiveTxt "$out\live_clean.txt" $lives 'plain' $meta
+$null = Write-GroupedLiveTxt "$out\live_clean_byname.txt" $lives 'byname' $meta
+$null = Write-GroupedLiveTxt "$out\live_clean_byline.txt" $lives 'byline' $meta
+
 $map = @{}
 $order = New-Object System.Collections.ArrayList
 foreach ($l in $lives) {
-  [void]$sb.AppendLine("$($l.name),$($l.url)")
   $nm = [string]$l.name
   if (-not $map.ContainsKey($nm)) { $map[$nm] = New-Object System.Collections.ArrayList; [void]$order.Add($nm) }
   [void]$map[$nm].Add([string]$l.url)
 }
-[System.IO.File]::WriteAllText("$out\live_clean.txt", $sb.ToString(), $utf8)
-$sb2 = New-Object System.Text.StringBuilder
-foreach ($nm in $order) { [void]$sb2.AppendLine("$nm," + (($map[$nm]) -join '#')) }
-[System.IO.File]::WriteAllText("$out\live_clean_byname.txt", $sb2.ToString(), $utf8)
-$sb3 = New-Object System.Text.StringBuilder
-[void]$sb3.AppendLine('clean live streams,#genre#')
-foreach ($l in $lives) { [void]$sb3.AppendLine("$($l.name),$($l.url)") }
-[System.IO.File]::WriteAllText("$out\live_clean_byline.txt", $sb3.ToString(), $utf8)
 
 $pointer = @([pscustomobject][ordered]@{ name = 'clean live streams (txt byline)'; type = 0; url = $Url; playerType = 1 })
 $pfull = [ordered]@{}
@@ -99,7 +97,8 @@ $report = @(
   "kept original live streams: $keptOld",
   "global live streams added: $($lives.Count - $keptOld)",
   "clean config lives: $($lives.Count)",
-  "clean channels (byname): $($order.Count)"
+  "clean channels (byname): $($order.Count)",
+  "genre groups: $groupCount"
 )
 [System.IO.File]::WriteAllLines("$root\reports\export_clean_result.txt", $report, $utf8)
 $report

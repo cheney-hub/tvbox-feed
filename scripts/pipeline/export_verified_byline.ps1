@@ -6,6 +6,7 @@ $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent (Split-Path -Parent $PSScriptRoot)
 $out = "$root\output"
 $dir = "$root\sources"
+. "$PSScriptRoot\live_groups.ps1"
 
 if ($Url -notmatch '^(https?|rtmps?)://') { throw "URL must be http(s) or rtmp(s): $Url" }
 
@@ -24,10 +25,7 @@ if (Test-Path $recoverFile) {
 }
 
 # 换行版：同一频道名写多行，FongMi/TV 的 Group.find() 会把同名行合并为一条频道的多条线路
-$sb = New-Object System.Text.StringBuilder
-[void]$sb.AppendLine('实测直播,#genre#')
-foreach ($l in $lives) { [void]$sb.AppendLine("$($l.name),$($l.url)") }
-[System.IO.File]::WriteAllText("$out\live_verified_byline.txt", $sb.ToString(), (New-Object System.Text.UTF8Encoding($false)))
+$groupCount = Write-GroupedLiveTxt "$out\live_verified_byline.txt" $lives 'byline' $null
 
 $pointer = @([pscustomobject][ordered]@{
   name       = '实测可用直播(txt换行版)'
@@ -53,6 +51,7 @@ $names = @($lives | ForEach-Object { [string]$_.name } | Sort-Object -Unique)
 $report = @(
   "pointer url: $Url",
   "live lines: $($lives.Count)",
+  "genre groups: $groupCount",
   "unique channel names: $($names.Count)",
   "multi-source channels: $(@($lives | Group-Object { [string]$_.name } | Where-Object { $_.Count -gt 1 }).Count)",
   "live_verified_byline.txt bytes=$((Get-Item "$out\live_verified_byline.txt").Length)",

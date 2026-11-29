@@ -120,7 +120,7 @@
                   {
                       "name":  "实测可用直播(txt换行版)",
                       "type":  0,
-                      "url":  "https://YOUR_HOST/live_verified_byline.txt",
+                      "url":  "https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_verified_byline.txt",
                       "playerType":  1
                   }
               ],

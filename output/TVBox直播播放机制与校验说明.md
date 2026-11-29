@@ -63,7 +63,7 @@
 - `tvbox_config_verified.json` — 3534 点播 + 8100 实测可用直播，全局字段完整保留
 - `tvbox_live_verified.json` — 仅 8100 实测可用直播
 - `live_verified.txt` / `live_verified_byname.txt` — 逐条版与 `#` 同名合并版
-- `live_verified_byline.txt` — **换行版**：同名频道写成多行（每行一个地址），用单一 `#genre#` 分组包住；FongMi/TV 的 `Group.find()` 会把同名行合并为一条频道的多条线路。
+- `live_verified_byline.txt` — **换行版**：同名频道写成多行（每行一个地址），按 `央视 / 卫视 / 港澳台 / 中国内地 / 国际` 分组，用 `组名,#genre#` 标记组边界；FongMi/TV 的 `Group.find()` 会把同名行合并为一条频道的多条线路。
 - `tvbox_config_verified_byline.json` / `tvbox_live_verified_byline.json` — 指向换行版 txt 的指针配置（URL 默认 `https://YOUR_HOST/live_verified_byline.txt`），用 `scripts/pipeline/export_verified_byline.ps1 -Url <真实地址>` 替换。
 
 换行版兼容性提示：FongMi/TV 及派生版可行；部分旧版 TVBox 客户端不做同名合并，会把每行显示成独立频道，此时请改用 `#` 版。

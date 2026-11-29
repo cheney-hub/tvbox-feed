@@ -48,6 +48,8 @@
 | 原实测集配置（未剔除非电视台流） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_verified.json` |
 | 原实测集指针配置 | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_verified_byline.json` |
 
+所有直播 txt 均按 `组名,#genre#` 标记分组：中文源按 `央视 / 卫视 / 港澳台 / 中国内地 / 国际` 归类，全球流按国家/地区归类（常见国家用中文名，其余用国家代码），分组规则在 `scripts/pipeline/live_groups.ps1`。FongMi/TV 系可在播放器里按组筛选频道。
+
 `raw.githubusercontent.com` 有 CDN 缓存，Actions 推送后可能几分钟才生效；完整说明、自动更新策略与本地等价命令见 `output/GitHub每周更新与订阅说明.md`。
 
 ## 目录
