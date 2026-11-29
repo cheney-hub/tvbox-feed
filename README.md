@@ -44,7 +44,7 @@ output/legacy/      历史版本
 
 ## 常用命令
 
-在 `C:\NAS\SynologyDrive\Demo\TV` 下执行：
+在项目根目录（仓库根目录）下执行；脚本会从 `$PSScriptRoot` 推导路径，不依赖固定本地盘符：
 
 ```powershell
 # 1. 解析 → 合并 → 校验
@@ -61,7 +61,7 @@ powershell -File scripts/pipeline/recheck_timeouts.ps1
 powershell -File scripts/pipeline/export_verified.ps1
 
 # 4. 导出换行版及指针配置（托管后替换真实直链）
-powershell -File scripts/pipeline/export_verified_byline.ps1 -Url "https://你的域名/live_verified_byline.txt"
+powershell -File scripts/pipeline/export_verified_byline.ps1 -Url "https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_verified_byline.txt"
 
 # 5. 港澳台源增量
 powershell -File scripts/pipeline/collect_hmt.ps1
@@ -70,11 +70,11 @@ powershell -File scripts/pipeline/collect_hmt.ps1
 powershell -File scripts/pipeline/collect_global.ps1
 powershell -File scripts/pipeline/prepare_global_input.ps1
 powershell -File scripts/pipeline/check_live_streams.ps1 `
-  -InputJson "C:\NAS\SynologyDrive\Demo\TV\sources\global_new_final.json" `
-  -VerifiedJson "C:\NAS\SynologyDrive\Demo\TV\sources\global_verified.json" `
-  -CheckTsv "C:\NAS\SynologyDrive\Demo\TV\sources\global_stream_check.tsv" `
-  -ReportFile "C:\NAS\SynologyDrive\Demo\TV\reports\verify_global_result.txt" `
-  -ProbeDir "C:\NAS\SynologyDrive\Demo\TV\sources\global_probe"
+  -InputJson "sources\global_new_final.json" `
+  -VerifiedJson "sources\global_verified.json" `
+  -CheckTsv "sources\global_stream_check.tsv" `
+  -ReportFile "reports\verify_global_result.txt" `
+  -ProbeDir "sources\global_probe"
 powershell -File scripts/pipeline/recheck_global_pending.ps1
 powershell -File scripts/pipeline/export_global.ps1
 powershell -File scripts/pipeline/validate_global.ps1
