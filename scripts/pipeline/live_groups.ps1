@@ -15,6 +15,10 @@ $script:LiveCountryNames = @{
   au='澳大利亚'; nz='新西兰'
 }
 $script:LiveGroupOrder = @('央视','卫视','港澳台','中国内地','国际') + @($script:LiveCountryNames.Values | Sort-Object -Unique)
+# FongMi/TV: group name "Name_1234,#genre#" hides the group and requires password 1234.
+# Groups in LiveChinaGroups stay open; every other group is password protected.
+$script:LiveGroupPassword = '1328'
+$script:LiveChinaGroups = @('央视','卫视','港澳台','中国内地')
 
 function Normalize-CountryCode([string]$code) {
   $c = [string]$code
@@ -65,7 +69,9 @@ function Write-GroupedLiveTxt {
   foreach ($g in ($groups.Keys | Where-Object { $ordered -notcontains $_ } | Sort-Object)) { $ordered += $g }
   $sb = New-Object System.Text.StringBuilder
   foreach ($g in $ordered) {
-    [void]$sb.AppendLine("$g,#genre#")
+    $marker = $g
+    if ($script:LiveChinaGroups -notcontains $g) { $marker = $g + '_' + $script:LiveGroupPassword }
+    [void]$sb.AppendLine("$marker,#genre#")
     $items = $groups[$g]
     if ($Mode -eq 'byname') {
       $map = @{}

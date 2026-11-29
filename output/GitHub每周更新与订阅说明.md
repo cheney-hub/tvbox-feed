@@ -52,7 +52,7 @@ Get-ChildItem -Recurse -File | Where-Object { $_.Length -gt 100MB } | Select-Obj
 | 港澳台源 m3u（带 tvg-id） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_hmt.m3u` |
 | 全球实测可用流 m3u | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/global_tv_verified.m3u` |
 
-TVBox 里导入第一个 JSON 即可：`sites` 保留点播，`lives` 只有一条指针，指向第二个全球直播 txt。txt 已按 `组名,#genre#` 分组（中文源按央视/卫视/港澳台/中国内地/国际，全球流按国家/地区），FongMi/TV 系可按组筛选并把同名频道的多行合并为多条线路，失败自动切换。
+TVBox 里导入第一个 JSON 即可：`sites` 保留点播，`lives` 只有一条指针，指向第二个全球直播 txt。txt 已按 `组名,#genre#` 分组（中文源按央视/卫视/港澳台/中国内地/国际，全球流按国家/地区）。除中国相关分组外，其余分组格式为 `组名_1328,#genre#`，FongMi/TV 打开时会要求输入密码 `1328`；中国相关分组（央视/卫视/港澳台/中国内地）无密码。FongMi/TV 系可按组筛选并把同名频道的多行合并为多条线路，失败自动切换。
 
 `raw.githubusercontent.com` 有 CDN 缓存，Actions 推送后可能过几分钟才生效。若设备端长期命中旧内容，可在订阅 URL 末尾加随机参数（部分客户端支持）或改用 GitHub Pages 自定义域名。
 
