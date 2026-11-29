@@ -569,7 +569,7 @@ IMNOTYOURMOMMY2023-05-18-重回八十年代第二季第七集,https://t27.cdn202
 澳门综艺,http://cdn6.123.rr.kg/163189/amzy
 澳视澳门,http://cdn6.123.rr.kg/163189/asam
 澳门体育,http://cdn6.123.rr.kg/163189/amty
-中国内地,#genre#
+中文其他,#genre#
 NOW新闻台,http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
 公视,http://211.72.174.95:8116/0.ts
 电影_星爷,http://8.155.43.98:35455/huya/11342412
@@ -7911,7 +7911,7 @@ CRI华语环球,http://sk.cri.cn/hyhq.m3u8
 CRI环球资讯,http://sk.cri.cn/905.m3u8
 CRI南海之声,https://sk.cri.cn/nhzs.m3u8
 CRI英语资讯,http://sk.cri.cn/am846.m3u8
-国际_1328,#genre#
+国际,#genre#
 CGTN1,https://live-stream.cgtn.com/event-live/CGTN_1_1PVvR6ZBAZ2/index.m3u8
 Lotte OneTV (720p),https://onetvhlslive.lotteimall.com/lotteonetvlive/lotteonetvlive.mp4.m3u8
 Arirang,http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist.m3u8

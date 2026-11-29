@@ -14,11 +14,7 @@ $script:LiveCountryNames = @{
   ph='菲律宾'; kh='柬埔寨'; mm='缅甸'; la='老挝'; kz='哈萨克斯坦'; uz='乌兹别克斯坦'
   au='澳大利亚'; nz='新西兰'
 }
-$script:LiveGroupOrder = @('央视','卫视','港澳台','中国内地','国际') + @($script:LiveCountryNames.Values | Sort-Object -Unique)
-# FongMi/TV: group name "Name_1234,#genre#" hides the group and requires password 1234.
-# Groups in LiveChinaGroups stay open; every other group is password protected.
-$script:LiveGroupPassword = '1328'
-$script:LiveChinaGroups = @('央视','卫视','港澳台','中国内地')
+$script:LiveGroupOrder = @('央视','卫视','港澳台','中文其他','国际') + @($script:LiveCountryNames.Values | Sort-Object -Unique)
 
 function Normalize-CountryCode([string]$code) {
   $c = [string]$code
@@ -35,7 +31,7 @@ function Get-LiveGroupName([string]$name, [string]$country) {
     if ($c -eq 'cn') {
       if ($name -match 'CCTV|央视|中央') { return '央视' }
       if ($name -match '卫视') { return '卫视' }
-      return '中国内地'
+      return '中文其他'
     }
     if ($script:LiveCountryNames.ContainsKey($c)) { return $script:LiveCountryNames[$c] }
     return $c.ToUpper()
@@ -43,7 +39,7 @@ function Get-LiveGroupName([string]$name, [string]$country) {
   if ($name -match 'CCTV|央视|中央') { return '央视' }
   if ($name -match '卫视') { return '卫视' }
   if ($name -match '香港|台湾|澳门|港澳|TVB|翡翠|明珠|东森|三立|民视|华视|中视|台视|TVBS|中天|年代|八大') { return '港澳台' }
-  if ($name -match '[\u4e00-\u9fa5]') { return '中国内地' }
+  if ($name -match '[\u4e00-\u9fa5]') { return '中文其他' }
   return '国际'
 }
 
@@ -69,9 +65,7 @@ function Write-GroupedLiveTxt {
   foreach ($g in ($groups.Keys | Where-Object { $ordered -notcontains $_ } | Sort-Object)) { $ordered += $g }
   $sb = New-Object System.Text.StringBuilder
   foreach ($g in $ordered) {
-    $marker = $g
-    if ($script:LiveChinaGroups -notcontains $g) { $marker = $g + '_' + $script:LiveGroupPassword }
-    [void]$sb.AppendLine("$marker,#genre#")
+    [void]$sb.AppendLine("$g,#genre#")
     $items = $groups[$g]
     if ($Mode -eq 'byname') {
       $map = @{}
