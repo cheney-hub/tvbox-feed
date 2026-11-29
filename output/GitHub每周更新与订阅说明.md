@@ -2,7 +2,7 @@
 
 ## 结论
 
-可以把本项目托管到新建 GitHub 仓库，用 GitHub Actions 每周自动刷新，并向 TVBox 提供稳定的 txt/config 订阅直链。本地已准备好：
+可以把本项目托管到 GitHub 仓库，用 GitHub Actions 每周自动刷新，并向 TVBox 提供稳定的 txt/config 订阅直链。**仓库 `cheney-hub/tvbox-feed` 已设为 private（不公开）**：`raw.githubusercontent.com` 直链会要求 GitHub 鉴权，普通 TVBox 客户端无法直接读取，需自备鉴权或改用公开托管。本地已准备好：
 
 - `.github/workflows/weekly_update.yml`：定时轻量刷新 + 手动全流程实测
 - `.gitignore`：排除数 GB 的探针缓存和每次运行生成的临时文件
@@ -31,27 +31,28 @@ Get-ChildItem -Recurse -File | Where-Object { $_.Length -gt 100MB } | Select-Obj
 
 ## 2. 订阅地址
 
-仓库固定为 `cheney-hub/tvbox-feed`，分支按 `main` 假设：
+仓库固定为 `cheney-hub/tvbox-feed`（已设为 private），分支按 `main` 假设。推荐用 global 版订阅：
 
 | 用途 | 订阅直链 |
 |---|---|
-| **推荐：TVBox 配置（点播 + 直播指针）** | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_clean_byline.json` |
-| **推荐：直播 txt（换行版，清理后）** | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_clean_byline.txt` |
-| 直播 txt（同名合并版 `#`，清理后） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_clean_byname.txt` |
-| 直播 txt（逐条版，清理后） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_clean.txt` |
-| 清理后完整配置（直播地址直接展开） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_clean.json` |
-| 仅直播清理版配置 | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_live_clean.json` |
-| 全网合并配置（保留全部实测流） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_global.json` |
-| 全网合并指针配置 | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_global_byline.json` |
-| 全网直播 txt（换行版） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_all_verified_global_byline.txt` |
-| 全网直播 txt（同名合并版 `#`） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_all_verified_global_byname.txt` |
-| 全网直播 txt（逐条版） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_all_verified_global.txt` |
+| **推荐：TVBox 配置（点播 + 全球直播指针）** | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_global_byline.json` |
+| **推荐：全球直播 txt（换行版）** | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_all_verified_global_byline.txt` |
+| 全球直播 txt（同名合并版 `#`） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_all_verified_global_byname.txt` |
+| 全球直播 txt（逐条版） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_all_verified_global.txt` |
+| 全网合并配置（直播地址直接展开） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_global.json` |
+| 仅直播全球版配置 | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_live_global.json` |
+| 精简 clean 配置（点播 + clean 直播指针） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_clean_byline.json` |
+| 精简 clean 直播 txt（换行版） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_clean_byline.txt` |
+| clean 直播 txt（同名合并版 `#`） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_clean_byname.txt` |
+| clean 直播 txt（逐条版） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_clean.txt` |
+| clean 完整配置（直播地址直接展开） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_clean.json` |
+| 仅直播 clean 版配置 | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_live_clean.json` |
 | 原实测集配置（未剔除非电视台流） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_verified.json` |
 | 原实测集指针配置 | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_verified_byline.json` |
 | 港澳台源 m3u（带 tvg-id） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_hmt.m3u` |
 | 全球实测可用流 m3u | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/global_tv_verified.m3u` |
 
-TVBox 里导入第一个 JSON 即可：`sites` 保留点播，`lives` 只有一条指针，指向第二个 txt。FongMi/TV 系可把同名频道的多行合并为多条线路，失败自动切换。
+TVBox 里导入第一个 JSON 即可：`sites` 保留点播，`lives` 只有一条指针，指向第二个全球直播 txt。FongMi/TV 系可把同名频道的多行合并为多条线路，失败自动切换。
 
 `raw.githubusercontent.com` 有 CDN 缓存，Actions 推送后可能过几分钟才生效。若设备端长期命中旧内容，可在订阅 URL 末尾加随机参数（部分客户端支持）或改用 GitHub Pages 自定义域名。
 
@@ -78,7 +79,7 @@ workflow 在每周一 03:00 UTC（北京时间 11:00）运行，流程为：
 ## 4. 权限与注意事项
 
 - workflow 已声明 `permissions: contents: write`，用于自动提交结果。若仓库开启分支保护，需要允许 Actions 机器人推送，或改为新建分支 + PR。
-- 仓库建议设为 public；private 仓库的 raw 直链需要鉴权，TVBox 无法直接读取。
+- 仓库已按要求设为 private；raw 直链需要鉴权，TVBox 无法直接读取。若要恢复订阅，需改回 public 或把生成文件放到公开托管（Gist / Pages / 自建）。
 - `github.ref_name` 会作为 raw URL 中的分支名；若你把默认分支改回 `master`，订阅地址也会自动变成 `/master/...`，无需手改脚本。
 - 定时任务使用 UTC；GitHub 偶尔会因平台负载延迟或跳过 cron，属正常现象。
 - 所有直播地址仍是抓取时刻快照；HLS 只验证到首个分片字节，未做完整解码。
