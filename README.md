@@ -29,7 +29,7 @@
 
 ### 订阅直链（可直接复制到 TVBox）
 
-仓库：`cheney-hub/tvbox-feed`，分支 `main`。**仓库已设为 private（不公开）**：`raw.githubusercontent.com` 直链会要求 GitHub 鉴权，普通 TVBox 客户端无法直接读取，需自备鉴权或改用公开托管。推荐只导入第一个 JSON，其 `lives` 已指向下面的全球直播换行版 txt。
+仓库：`cheney-hub/tvbox-feed`（public），分支 `main`。推荐只导入第一个 JSON，其 `lives` 已指向下面的全球直播换行版 txt。
 
 | 用途 | 订阅地址 |
 |---|---|
@@ -126,6 +126,6 @@ powershell -File scripts/pipeline/refresh_derived.ps1 `
 - 8,100 条实测直播里有 6,400 条不是电视台（UGC 房间、点播/成人短片、测试视频等），已从电视台候选剔除；候选 JSON 剩 1,700 条，疑似电视台 txt 639 条
 - 默认配置仍保留这 6,400 条；另提供精简配置 `tvbox_config_clean.json`（点播 3,534 + 直播 4,127）。归档明细见 `output/non_tv_live_streams.txt`
 - 合并配置 `tvbox_config_global.json`：点播 3534 + 实测直播 10,527（9,085 个频道）
-- clean/global 指针配置现已写入真实 raw 直链；仓库已设为 private，普通 TVBox 客户端无法直读，需鉴权或改用公开托管
+- clean/global 指针配置现已写入真实 raw 直链；仓库为 public，TVBox 可直接导入订阅
 
 直播可用性是抓取时刻的快照，加密 HLS 只要能取到分片字节即算通过，未做完整解码验证。使用公开源请注意版权与当地法规。
