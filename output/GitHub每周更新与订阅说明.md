@@ -37,10 +37,19 @@ Get-ChildItem -Recurse -File | Where-Object { $_.Length -gt 100MB } | Select-Obj
 |---|---|
 | **推荐：TVBox 配置（点播 + 直播指针）** | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_clean_byline.json` |
 | **推荐：直播 txt（换行版，清理后）** | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_clean_byline.txt` |
+| 直播 txt（同名合并版 `#`，清理后） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_clean_byname.txt` |
+| 直播 txt（逐条版，清理后） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_clean.txt` |
 | 清理后完整配置（直播地址直接展开） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_clean.json` |
 | 仅直播清理版配置 | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_live_clean.json` |
 | 全网合并配置（保留全部实测流） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_global.json` |
 | 全网合并指针配置 | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_global_byline.json` |
+| 全网直播 txt（换行版） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_all_verified_global_byline.txt` |
+| 全网直播 txt（同名合并版 `#`） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_all_verified_global_byname.txt` |
+| 全网直播 txt（逐条版） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_all_verified_global.txt` |
+| 原实测集配置（未剔除非电视台流） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_verified.json` |
+| 原实测集指针配置 | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_verified_byline.json` |
+| 港澳台源 m3u（带 tvg-id） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_hmt.m3u` |
+| 全球实测可用流 m3u | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/global_tv_verified.m3u` |
 
 TVBox 里导入第一个 JSON 即可：`sites` 保留点播，`lives` 只有一条指针，指向第二个 txt。FongMi/TV 系可把同名频道的多行合并为多条线路，失败自动切换。
 

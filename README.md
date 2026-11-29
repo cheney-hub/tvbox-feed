@@ -27,7 +27,27 @@
 
 已配置 `.github/workflows/weekly_update.yml`：每周一 03:00 UTC 自动轻量刷新（重拉 iptv-org + 探测最多 1000 条新增流），也可在 Actions 里手动选 `mode=full` 做全流程实测。Workflow 会把 clean/global 指针配置里的 `https://YOUR_HOST/...` 自动替换为当前仓库的 raw 直链，并提交生成的 JSON/txt。
 
-新建仓库、订阅直链和手动触发步骤见 `output/GitHub每周更新与订阅说明.md`。推荐导入 `output/tvbox_config_clean_byline.json`，其 `lives` 指向 `output/live_clean_byline.txt`。
+### 订阅直链（可直接复制到 TVBox）
+
+仓库：`cheney-hub/tvbox-feed`，分支 `main`。推荐只导入第一个 JSON，其 `lives` 已指向下面的 clean 换行版 txt。
+
+| 用途 | 订阅地址 |
+|---|---|
+| **推荐：完整配置**（点播 + clean 直播指针） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_clean_byline.json` |
+| **推荐：clean 直播 txt**（换行版） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_clean_byline.txt` |
+| clean 直播 txt（同名合并版 `#`） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_clean_byname.txt` |
+| clean 直播 txt（逐条版） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_clean.txt` |
+| clean 完整配置（直播地址直接展开） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_clean.json` |
+| 仅直播 clean 配置 | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_live_clean.json` |
+| 全网合并配置（保留全部实测流） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_global.json` |
+| 全网合并指针配置 | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_global_byline.json` |
+| 全网直播 txt（换行版） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_all_verified_global_byline.txt` |
+| 全网直播 txt（同名合并版 `#`） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_all_verified_global_byname.txt` |
+| 全网直播 txt（逐条版） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_all_verified_global.txt` |
+| 原实测集配置（未剔除非电视台流） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_verified.json` |
+| 原实测集指针配置 | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_verified_byline.json` |
+
+`raw.githubusercontent.com` 有 CDN 缓存，Actions 推送后可能几分钟才生效；完整说明、自动更新策略与本地等价命令见 `output/GitHub每周更新与订阅说明.md`。
 
 ## 目录
 
