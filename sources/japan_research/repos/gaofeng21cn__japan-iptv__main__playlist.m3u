@@ -1,0 +1,4 @@
+#EXTM3U
+# Personal curated playlist. See README.md for validation and limitations.
+#EXTINF:-1 tvg-id="JOAKDTV.jp" tvg-name="NHK総合 東京" group-title="日本地上波",NHK総合 東京
+http://tsb-mega.i9.ee/stream/nhkg_avc_1080p

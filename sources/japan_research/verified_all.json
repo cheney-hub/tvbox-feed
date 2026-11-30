@@ -1,0 +1,240 @@
+{
+    "name":  "Japanese live streams (research verified 2026-11-30)",
+    "lives":  [
+                  {
+                      "name":  "Cartoon Network HD",
+                      "type":  0,
+                      "url":  "http://103.255.250.188:5002/cs25.m3u8?channel=zhongying\u0026gid=cs25\u0026token=guoziyun"
+                  },
+                  {
+                      "name":  "Disney Channel",
+                      "type":  0,
+                      "url":  "http://103.255.250.188:5002/bs24.m3u8?channel=zhongying\u0026gid=bs24\u0026token=guoziyun"
+                  },
+                  {
+                      "name":  "MTV",
+                      "type":  0,
+                      "url":  "http://103.255.250.188:5002/cs18.m3u8?channel=zhongying\u0026gid=cs18\u0026token=guoziyun"
+                  },
+                  {
+                      "name":  "QVC (1080p)",
+                      "type":  0,
+                      "url":  "https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8"
+                  },
+                  {
+                      "name":  "NHK総合 東京",
+                      "type":  0,
+                      "url":  "http://tsb-mega.i9.ee/stream/nhkg_avc_1080p"
+                  },
+                  {
+                      "name":  "Reuters 60",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00453-reuters-reuters-hls-rakutenjp/playlist.m3u8"
+                  },
+                  {
+                      "name":  "that’s 70s",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow70s-rakutenjp/playlist.m3u8"
+                  },
+                  {
+                      "name":  "that’s 80s",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow80s-rakutenjp/playlist.m3u8"
+                  },
+                  {
+                      "name":  "that’s 90s00s",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightning-now90s00s-rakutenjp/playlist.m3u8"
+                  },
+                  {
+                      "name":  "that’s Rock",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnowrock-rakutenjp/playlist.m3u8"
+                  },
+                  {
+                      "name":  "NewsWorld",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-newsworld-rakutenjp/playlist.m3u8"
+                  },
+                  {
+                      "name":  "QVC",
+                      "type":  0,
+                      "url":  "https://d1flvb4iqlercm.cloudfront.net/r-channel/live.m3u8"
+                  },
+                  {
+                      "name":  "ペットTV (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/69551F080000E209AD09/master.m3u8"
+                  },
+                  {
+                      "name":  "時代劇TV (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/696074B664B80F46A876/master.m3u8"
+                  },
+                  {
+                      "name":  "エンタメ・アジア (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/696078CF64B81069221E/master.m3u8"
+                  },
+                  {
+                      "name":  "GOLF LIFE (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8"
+                  },
+                  {
+                      "name":  "キャンプ・アウトドア (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8"
+                  },
+                  {
+                      "name":  "NHK BSP 4K",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs01\u0026isp=10\u0026bind=0\u0026uin=159413\u0026playseek=0"
+                  },
+                  {
+                      "name":  "BS NTV",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs02\u0026isp=10\u0026bind=0\u0026uin=159413\u0026playseek=0"
+                  },
+                  {
+                      "name":  "NHK BS",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs11\u0026isp=10\u0026bind=0\u0026uin=159413\u0026playseek=0"
+                  },
+                  {
+                      "name":  "グリーン チャンネル (primehome)",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs14\u0026isp=10\u0026bind=0\u0026uin=159413\u0026playseek=0"
+                  },
+                  {
+                      "name":  "J SPORTS 1",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs18\u0026isp=10\u0026bind=0\u0026uin=159413\u0026playseek=0"
+                  },
+                  {
+                      "name":  "WOWOWライブ (primehome)",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs20\u0026isp=10\u0026bind=0\u0026uin=159413\u0026playseek=0"
+                  },
+                  {
+                      "name":  "JSPORTS 4 (primehome)",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs22\u0026isp=10\u0026bind=0\u0026uin=159413\u0026playseek=0"
+                  },
+                  {
+                      "name":  "日本映画専門チャンネル (primehome)",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs23\u0026isp=10\u0026bind=0\u0026uin=159413\u0026playseek=0"
+                  },
+                  {
+                      "name":  "ディズニーチャンネル (primehome)",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs24\u0026isp=10\u0026bind=0\u0026uin=159413\u0026playseek=0"
+                  },
+                  {
+                      "name":  "釣りビジョン (primehome)",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs25\u0026isp=10\u0026bind=0\u0026uin=159413\u0026playseek=0"
+                  },
+                  {
+                      "name":  "スペースシャワーTV (primehome)",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs26\u0026isp=10\u0026bind=0\u0026uin=159413\u0026playseek="
+                  },
+                  {
+                      "name":  "BS松竹東急 (primehome)",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs31\u0026isp=10\u0026bind=0\u0026uin=159413\u0026playseek=0"
+                  },
+                  {
+                      "name":  "MBS毎日放送 (primehome)",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx01\u0026isp=10\u0026bind=0\u0026uin=159413\u0026playseek=0"
+                  },
+                  {
+                      "name":  "ABC朝日放送 (primehome)",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx02\u0026isp=10\u0026bind=0\u0026uin=159413\u0026playseek=0"
+                  },
+                  {
+                      "name":  "カンテレ (primehome)",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx03\u0026isp=10\u0026bind=0\u0026uin=159413\u0026playseek=0"
+                  },
+                  {
+                      "name":  "読売テレビ (primehome)",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx04\u0026isp=10\u0026bind=0\u0026uin=159413\u0026playseek=0"
+                  },
+                  {
+                      "name":  "テレビ大阪 (primehome)",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx05\u0026isp=10\u0026bind=0\u0026uin=159413\u0026playseek=0"
+                  },
+                  {
+                      "name":  "NHK総合 大阪  (primehome)",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx06\u0026isp=10\u0026bind=0\u0026uin=159413\u0026playseek=0"
+                  },
+                  {
+                      "name":  "サンテレビ (primehome)",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx07\u0026isp=10\u0026bind=0\u0026uin=159413\u0026playseek=0"
+                  },
+                  {
+                      "name":  "Shop Server (720p Official 2)",
+                      "type":  0,
+                      "url":  "http://stream1.shopch.jp/HLS/out1/prog_index.m3u8"
+                  },
+                  {
+                      "name":  "CGNTV Japan (1080p)",
+                      "type":  0,
+                      "url":  "https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8"
+                  },
+                  {
+                      "name":  "ビジネス・プレミアム (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/69607EBD725E0F65BEE4/master.m3u8"
+                  },
+                  {
+                      "name":  "LeminoTV (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/696082290000105F1525/master.m3u8"
+                  },
+                  {
+                      "name":  "エンタメニュース (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/6960899D64B80F9C740C/master.m3u8"
+                  },
+                  {
+                      "name":  "ぴあ落語ざんまい (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/69608EE9725E0F73BF30/master.m3u8"
+                  },
+                  {
+                      "name":  "アニマックス FREE (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master.m3u8"
+                  },
+                  {
+                      "name":  "韓流チャンネル (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/6960905473F5101B6A17/master.m3u8"
+                  },
+                  {
+                      "name":  "NHK World Premium",
+                      "type":  0,
+                      "url":  "https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8"
+                  },
+                  {
+                      "name":  "NHK World-Japan",
+                      "type":  0,
+                      "url":  "https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8"
+                  },
+                  {
+                      "name":  "NHK World-Japan (Osaka)",
+                      "type":  0,
+                      "url":  "https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8"
+                  }
+              ]
+}

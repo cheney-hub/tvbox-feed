@@ -1,0 +1,2543 @@
+{
+    "name":  "japanese station candidates from researched repos",
+    "lives":  [
+                  {
+                      "name":  "BS 11",
+                      "type":  0,
+                      "url":  "http://58.82.168.138:5002/bs11.m3u8?token=guoziyun\u0026gid=bs11\u0026channel=zhongying",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "History",
+                      "type":  0,
+                      "url":  "http://58.82.168.138:5002/cs09.m3u8?token=guoziyun\u0026gid=cs09\u0026channel=zhongying",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Gaora Sports",
+                      "type":  0,
+                      "url":  "http://58.82.168.138:5002/cs17.m3u8?token=guoziyun\u0026gid=cs17\u0026channel=zhongying",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Action Channel (AXN)",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/action_channel_%28axn%29/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "AT-X",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/at-x/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "BS 10",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/bs_10/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "BS 12",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/bs_12/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "BS TV Tokyo 4K",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/bs_tv_tokyo_4k/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "BS11",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/bs11/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Fighting TV Samurai",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/fighting_tv_samurai/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Fishing Vision",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/fishing_vision/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Fuji TV ONE",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/fuji_tv_one/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Fuji TV TWO",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/fuji_tv_two/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Gaora Sports",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/gaora_sports/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Golf Network",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/golf_network/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "History",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/history/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Kayo Pops",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/kayo_pops/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "KBS",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/kbs/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "KBS World",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/kbs_world/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "KNTV",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/kntv/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Mnet",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/mnet/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Music ON TV",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/music_on_tv/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Mystery Channel",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/mystery_channel/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Neco Channel",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/neco_ch/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "NHK BS (sub)",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/nhk_bs_%28subch%29/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "NHK G (sub)",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/nhk_g_%28subch%29/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Nittele Plus",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/nittele_plus/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "NTV News24",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/ntv_news24/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Pigoo",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/pigoo_nsfw/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Shogi Channel",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/shogi_channel/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Sky A",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/sky_a/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Space Shower TV (HD)",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/space_shower_tv/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Sport Live Plus",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/sport_live_plus/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Super Drama TV",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/super_drama_tv/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "TBS Channel 1",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/tbs_channel_1/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "TBS Channel 2",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/tbs_channel_2/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Tetsudo Channel",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/tetsudo_channel/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "The Cinema",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/the_cinema/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "TOKYO MX2",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/tokyo_mx2/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "TV Asahi Channel 1",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/tv_asahi_channel_1/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "TV Asahi Channel 2",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/tv_asahi_channel_2/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "V Paradise",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/v_paradise_nsfw/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Weather News",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/weather_news/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "WOWOW Plus",
+                      "type":  0,
+                      "url":  "http://akariko.netgenx.site/stream/jp/wowow_plus/stream-output.m3u8?mode=hls",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "NHK BS4K",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs01",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "BS NTV",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs02",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "BS Asahi",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs03",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "BS TBS",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs04",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "BS TV Tokyo",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs05",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "BS Fuji",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs06",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "WOWOW Cinema",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs07",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "BS 10 Premium",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs08",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "NHK BS",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs11",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "WOWOW Prime",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs12",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Green Channel",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs14",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Animax",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs15",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "JSport 1",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs18",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "JSport 2",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs19",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "WOWOW Live",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs20",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "JSport 3",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs21",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "JSport 4",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs22",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Nihon Eiga Senmon",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs23",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Disney Channel",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs24",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Space Shower TV (SD)",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs26",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "JCOM BS",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs31",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Nittele G+",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs02",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Jidaigeki Senmon",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs04",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Home Drama Channel",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs05",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Music Japan TV",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs06",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Kids Staton",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs07",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Discovery Channel",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs08",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "National Geographic Japan",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs10",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "TBS News",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs11",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Tabi Channel",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs12",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Movie Plus",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs14",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "BBC News",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs15",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "CNNj",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs16",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "MTV",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs18",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "LaLa TV",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs19",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Family Gekijyo",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs20",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Mondo TV",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs21",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Eisei Gekijo",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs22",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Disney Junior",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs23",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Animal Planet",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs24",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Cartoon Network",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs25",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Fuji TV NEXT",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs26",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Toei Channel",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs27",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Takarazuka Sky Stage",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs28",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Channel Ginga",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs29",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "NHK G",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd01",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "NHK E",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd02",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "NTV",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd03",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "TBS",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd04",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Fuji TV",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd05",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "TV Asahi",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd06",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "TV Tokyo",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd07",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "TOKYO MX1",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd08",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "MBS",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx01",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "ABC",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx02",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Kansai TV",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx03",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "ytv",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx04",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "TV Osaka",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx05",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "NHK G Osaka",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx06",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "SUN",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx07",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "NHK G",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=hdgd01",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "NHK E",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=hdgd02",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "NTV",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=hdgd03",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "TBS",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=hdgd04",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Fuji TV",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=hdgd05",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "TV Asahi",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=hdgd06",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "TV Tokyo",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=hdgd07",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "TOKYO MX1",
+                      "type":  0,
+                      "url":  "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=hdgd08",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "NHK総合 東京",
+                      "type":  0,
+                      "url":  "http://tsb-mega.i9.ee/stream/nhkg_avc_1080p",
+                      "source":  "gaofeng21cn__japan-iptv__main__playlist.m3u"
+                  },
+                  {
+                      "name":  "NEW KPOP",
+                      "type":  0,
+                      "url":  "https://ads.its-newid.net/api/manifest.m3u8?tp=r_channel\u0026channel_name=newkpop\u0026channel_id=newid_165",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "ABC",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/abc/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "Action Channel (AXN)",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/action_channel/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Animal Planet",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/animal_planet/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Animax",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/animax/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "AT-X",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/at-x/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "BBC News",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/bbc_news/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "BS 10 Premium",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/bs_10_premium/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "BS 12",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/bs_12/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "BS Asahi",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/bs_asahi/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "BS Fuji",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/bs_fuji/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "BS NTV",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/bs_ntv/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "BS TBS",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/bs_tbs/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "BS TV Tokyo",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/bs_tv_tokyo/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "BS Yoshimoto",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/bs_yoshimoto/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "BS 10",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/bs10/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "BS11",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/bs11/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Cartoon Network",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/cartoon_network/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "Channel Ginga",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/channel_ginga/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "CNNj",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/cnnj/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "Discovery Channel",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/discovery_channel/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "Disney Channel",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/disney_channel/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "Disney Junior",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/disney_junior/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "Dlife",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/dlife/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Eisei Gekijo",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/eisei_gekijo/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Family Gekijyo",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/family_gekijyo/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Fighting TV Samurai",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/fighting_tv_samurai/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "Fishing Vision",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/fishing_vision/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "Fuji TV",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/fuji_tv/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Fuji TV NEXT",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/fuji_tv_next/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Fuji TV ONE",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/fuji_tv_one/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Fuji TV TWO",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/fuji_tv_two/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "Gaora Sports",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/gaora_sports/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "Golf Network",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/golf_network/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Green Channel",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/green_channel/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "History",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/history/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Home Drama Channel",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/home_drama_channel/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "JCOM BS",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/jcom_bs/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "Jidaigeki Senmon",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/jidaigeki_senmon/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "JSport 1",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/jsport_1/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "JSport 2",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/jsport_2/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "JSport 3",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/jsport_3/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "JSport 4",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/jsport_4/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Kansai TV",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/kansai_tv/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Kayo Pops",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/kayo_pops/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "KBS",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/kbs/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "KBS World",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/kbs_world/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "KNTV",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/kntv/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "LaLa TV",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/lala_tv/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "MBS",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/mbs/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Me-Tele Next",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/me-tele_next/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Mnet",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/mnet/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Mondo TV",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/mondo_tv/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Movie Plus",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/movie_plus/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "MTV",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/mtv/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Music Air",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/music_air/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Music Japan TV",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/music_japan_tv/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "Music ON TV",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/music_on_tv/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Mystery Channel",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/mystery_channel/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "National Geographic Japan",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/national_geographic_japan/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Neco Channel",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/neco_ch/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "NHK BS",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/nhk_bs/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "NHK BS4K",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/nhk_bs4k/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "NHK E",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/nhk_e/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "NHK G",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/nhk_g/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "NHK G Osaka",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/nhk_g_osaka/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Nihon Eiga Senmon",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/nihon_eiga_senmon/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "Nittele G+",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/nittele_g+/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Nittele Plus",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/nittele_plus/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "NTV",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/ntv/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "NTV News24",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/ntv_news24/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "Pigoo",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/pigoo_nsfw/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "Shogi Channel",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/shogi_channel/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Sky A",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/sky_a/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Space Shower TV (HD)",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/space_shower_tv/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Sport Live Plus",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/sport_live_plus/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "SUN",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/sun/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Tabi Channel",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/tabi_channel/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Takarazuka Sky Stage",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/takarazuka_sky_stage/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "TBS",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/tbs/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "TBS Channel 1",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/tbs_channel_1/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "TBS Channel 2",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/tbs_channel_2/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "TBS News",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/tbs_news/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "Tetsudo Channel",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/tetsudo_channel/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "The Cinema",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/the_cinema/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Toei Channel",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/toei_channel/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "TOKYO MX1",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/tokyo_mx1/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "TOKYO MX2",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/tokyo_mx2/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "TV Asahi",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/tv_asahi/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "TV Asahi Channel 1",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/tv_asahi_channel_1/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "TV Asahi Channel 2",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/tv_asahi_channel_2/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "TV Osaka",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/tv_osaka/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "TV Tokyo",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/tv_tokyo/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Weather News",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/weather_news/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "WOWOW Cinema",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/wowow_cinema/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "WOWOW Live",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/wowow_live/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "WOWOW Plus",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/wowow_plus/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "WOWOW Prime",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/wowow_prime/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "ytv",
+                      "type":  0,
+                      "url":  "https://akariko-bck1.sankuria.sbs/stream/jp/ytv/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Euronews",
+                      "type":  0,
+                      "url":  "https://cdn-apne1.tsv2.amagi.tv/linear/amg00882-euronewssa-euronewsengjp-rakutenjp/playlist.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "FUEL TV",
+                      "type":  0,
+                      "url":  "https://cdn-apne1.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvjpcmaf-rakutenjp/playlist.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "手塚プロダクションTV",
+                      "type":  0,
+                      "url":  "https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-anime5-cmaf-rakutenjp/playlist.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "キッズ",
+                      "type":  0,
+                      "url":  "https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-kids-english-cmaf-rakutenjp/playlist.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "映画（年齢制限あり）",
+                      "type":  0,
+                      "url":  "https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-movie2cmaf-rakutenjp/playlist.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "ムビドラTV",
+                      "type":  0,
+                      "url":  "https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-moviecmaf-rakutenjp/playlist.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "エンタメ～テレDEEP",
+                      "type":  0,
+                      "url":  "https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-nagoyanextcmaf-rakutenjp/playlist.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "日テレNEWS",
+                      "type":  0,
+                      "url":  "https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "オリコンニュース",
+                      "type":  0,
+                      "url":  "https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news2cmafhls-rakutenjp/playlist.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "共同通信News",
+                      "type":  0,
+                      "url":  "https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news3hlscmaf-rakutenjp/playlist.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "パチンコ・パチスロ",
+                      "type":  0,
+                      "url":  "https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-pachislocmaf-rakutenjp/playlist.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "しまじろうチャンネル",
+                      "type":  0,
+                      "url":  "https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-rchannelbenessehlscmaf-rakutenjp/playlist.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "刺激ストロング",
+                      "type":  0,
+                      "url":  "https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-shigekicmaf-rakutenjp/playlist.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "刺激ストロングSPORTS",
+                      "type":  0,
+                      "url":  "https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-shigekisports-rakutenjp/playlist.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "TOP BARÇA",
+                      "type":  0,
+                      "url":  "https://cdn-apne1.tsv2.amagi.tv/linear/amg17560-fcbarcelona-fcbenglishcmag-rakutenjp/playlist.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Reuters 60",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00453-reuters-reuters-hls-rakutenjp/playlist.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "that’s 70s",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow70s-rakutenjp/playlist.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "that’s 80s",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow80s-rakutenjp/playlist.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "that’s 90s00s",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightning-now90s00s-rakutenjp/playlist.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "that’s Rock",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnowrock-rakutenjp/playlist.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "NewsWorld",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-newsworld-rakutenjp/playlist.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "ぷれいば！",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-game-cmaf-rakutenjp/playlist.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "囲碁・将棋ライト",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-igo-shogi-cmaf-rakutenjp/playlist.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "九州・沖縄　街ネタ",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-local-contents-cmaf-rakutenjp/playlist.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "麻雀",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-mahjong-cmaf1-rakutenjp/playlist.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "FNNプライムオンライン",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news4-cmaf-rakutenjp/playlist.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "MBSニュース",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "日テレNEWSセレクト",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-ntv-newsselect-cmaf-rakutenjp/playlist.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "NTV Pro Wrestling",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-ntv-pro-wrestling-hls-rakutenjp/playlist.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "ワンニャンチャンネル",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-pet-cmaf-rakutenjp/playlist.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "セクシーエンタメチャンネル",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-rvariety-cmaf-rakutenjp/playlist.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "STOCK VOICE",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-stockvoice-cmaf-rakutenjp/playlist.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Bloomberg TV+",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01601-bloomberg-bloombergplus-hls-rakutenjp/playlist.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "QVC",
+                      "type":  0,
+                      "url":  "https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "QVC",
+                      "type":  0,
+                      "url":  "https://d1flvb4iqlercm.cloudfront.net/r-channel/live.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Action Channel (AXN)",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/action_channel_(axn)/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "AT-X",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/at-x/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "BS 12",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/bs_12/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "BS Yoshimoto",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/bs_yoshimoto/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "BS 10",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/bs10/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "DLife",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/dlife/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Fighting TV Samurai",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/fighting_tv_samurai/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Fuji TV ONE",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/fuji_tv_one/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Fuji TV TWO",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/fuji_tv_two/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "KBS",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/kbs/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "KBS World",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/kbs_world/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "KNTV",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/kntv/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Me-Tele NEXT",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/me-tele_next/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Mnet",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/mnet/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Music Air",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/music_air/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Music ON TV",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/music_on_tv/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Mystery Channel",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/mystery_channel/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Neco Channel",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/neco_ch/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Nittele Plus",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/nittele_plus/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "NTV News24",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/ntv_news24/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Shogi Channel",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/shogi_channel/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Sport Live Plus",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/sport_live_plus/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "TBS Channel 1",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/tbs_channel_1/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "TBS Channel 2",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/tbs_channel_2/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Tetsudo Channel",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/tetsudo_channel/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "The Cinema",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/the_cinema/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "TOKYO MX2",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/tokyo_mx2/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "TV Asahi Channel 1",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/tv_asahi_channel_1/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "TV Asahi Channel 2",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/tv_asahi_channel_2/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "WOWOW Plus",
+                      "type":  0,
+                      "url":  "https://haru.charandom.blog/stream/jp/wowow_plus/stream-output.m3u8?mode=hls",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "GSTV",
+                      "type":  0,
+                      "url":  "https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  },
+                  {
+                      "name":  "なつかしアニメ00\u0027s",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/00s-anime-1/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "なつかしアニメ80\u0027s",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/80s-anime-1/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "なつかしアニメ90\u0027s",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/90s-anime-1/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "ABEMA アニメチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/abema-anime/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "ABEMA アニメチャンネル2",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/abema-anime-2/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "ABEMA アニメチャンネル3",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/abema-anime-3/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "ABEMA NEWSチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/abema-news/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "ABEMA SPECIALチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/abema-special/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "アニメLIVEチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/anime-live/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "アニメLIVEチャンネル2",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/anime-live2/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "アニメLIVEチャンネル3",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/anime-live3/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "アニメSPECIAL2チャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/anime-special-2/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "アニメSPECIAL3チャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/anime-special-3/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "アニメSPECIAL4",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/anime-special-4/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "韓国ドラマチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/asia-drama/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "韓国ドラマチャンネル2",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/asia-drama-2/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "韓国なつかしドラマ",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/asia-drama-4/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "韓国時代劇",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/asia-historical/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "韓国ラブコメディ",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/asia-love-comedy/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "韓国ラブロマンス",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/asia-loveromance/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "あたしンちチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/atashinchi/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "BOATRACEチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/boatrace/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "ちびまる子ちゃんチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/chibimaruko/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "ちいかわチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/chiikawa/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "中国ドラマチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/chinese-drama/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "CMチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/commercial/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "名探偵コナンチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/conan/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "日常・青春アニメチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/dailylife-anime/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "ドラマ映画チャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/drama/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "ドラマ映画チャンネル2",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/drama-2/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "海外ドラマ映画チャンネル1",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/drama-3/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "国内ドラマチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/drama-4/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "ファミリーアニメ",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/family-anime-1/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "ファミリーアニメ2チャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/family-anime-2/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "ファミリーアニメ3チャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/family-anime-3/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "格闘チャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/fighting-sports/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "釣りチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/fishing/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "HIPHOPチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/hiphop/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "異世界・ファンタジーアニメチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/isekai-anime/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "異世界・ファンタジーアニメ2チャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/isekai-anime-2/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "異世界・ファンタジーアニメ3チャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/isekai-anime-3/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "異世界・ファンタジーアニメ4チャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/isekai-anime-4/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "異世界・ファンタジーアニメ5チャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/isekai-anime-5/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "ジャンプフェスタチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/jumpfesta/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "競輪・オートレースチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/keirin-auto/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "K WORLDチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/k-world/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "深夜アニメチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/late-night-anime/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "ラブコメアニメチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/lovecomedy-anime/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "麻雀チャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/mahjong/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "ABEMA NEWS会見チャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/news-plus/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "新日本プロレスチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/njpw/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "ONE PIECEチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/onepiece/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "アニメ ポケットモンスターチャンネル1",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/pokemon-1/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "アニメ ポケットモンスターチャンネル2",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/pokemon-2/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "将棋チャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/shogi/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "ABEMA SPECIAL 2チャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/special-plus/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "アニメSPECIALチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/special-plus-7/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "SPORTSチャンネル",
+                      "type":  0,
+                      "url":  "https://linear-abematv.akamaized.net/preview/channel/world-sports/playlist.m3u8",
+                      "source":  "karenda-jp__AbemaTV__main__abema240P.m3u"
+                  },
+                  {
+                      "name":  "ペットTV (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/69551F080000E209AD09/master.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "時代劇TV (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/696074B664B80F46A876/master.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "エンタメ・アジア (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/696078CF64B81069221E/master.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "GOLF LIFE (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "キャンプ・アウトドア (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "ビジネス・プレミアム (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/69607EBD725E0F65BEE4/master.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "LeminoTV (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/696082290000105F1525/master.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "エンタメニュース (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/6960899D64B80F9C740C/master.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "ぴあ落語ざんまい (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/69608EE9725E0F73BF30/master.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "アニマックス FREE (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "韓流チャンネル (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/6960905473F5101B6A17/master.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "丸ごと九州 (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/696090F573F51039B31F/master.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "今日のごはんなに? (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "観るたび (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "FASHIONPLUS (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/69609952725E0FA3B987/master.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "囲碁・将棋ライト (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/69998C7B725E30DA4170/master.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "丸ごと北海道 (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/69998D0964B83951E552/master.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "東海ロキポ (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/69998DB5725E30535DA6/master.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "NHK World-Japan",
+                      "type":  0,
+                      "url":  "https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "NHK BS4K",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=bs01#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "BS NTV",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=bs02#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "BS Asahi",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=bs03#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "BS TBS",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=bs04#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "BS TV Tokyo",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=bs05#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "BS Fuji",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=bs06#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "WOWOW Cinema",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=bs07#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "BS 10 Premium",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=bs08#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "NHK BS",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=bs11#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "WOWOW Prime",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=bs12#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Green Channel",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=bs14#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Animax",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=bs15#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "JSport 1",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=bs18#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "JSport 2",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=bs19#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "WOWOW Live",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=bs20#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "JSport 3",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=bs21#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "JSport 4",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=bs22#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Nihon Eiga Senmon",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=bs23#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Disney Channel",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=bs24#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Fishing Vision",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=bs25#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Space Shower TV",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=bs26#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "JCOM BS",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=bs31#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Sky A",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs01#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Nittele G+",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs02#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Golf Network",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs03#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Jidaigeki Senmon",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs04#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Home Drama Channel",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs05#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Music Japan TV",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs06#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Kids Staton",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs07",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Kids Station",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs07#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Discovery Channel",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs08#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "National Geographic Japan",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs10#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "TBS News",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs11#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Tabi Channel",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs12#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Kayo Pops",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs13#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Movie Plus",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs14#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "BBC News",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs15#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "CNNj",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs16#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "MTV",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs18#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "LaLa TV",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs19#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Family Gekijyo",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs20#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Mondo TV",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs21#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Eisei Gekijo",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs22#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Disney Junior",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs23#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Animal Planet",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs24#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Cartoon Network",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs25#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Fuji TV NEXT",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs26#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Toei Channel",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs27#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Takarazuka Sky Stage",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs28#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Channel Ginga",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=cs29#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "NHK G",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=gd01#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "NHK E",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=gd02#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "MBS",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=gx01#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "ABC",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=gx02#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Kansai TV",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=gx03#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Yomiuri TV",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=gx04#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "TV Osaka",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=gx05#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "NHK G Osaka",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=gx06#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "SUN",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=gx07#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "NTV",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd03#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "TBS",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd04#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "Fuji TV",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd05#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "TV Asahi",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd06#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "TV Tokyo",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd07#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "TOKYO MX1",
+                      "type":  0,
+                      "url":  "https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd08#.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "GSTV",
+                      "type":  0,
+                      "url":  "https://rch01e-alive-hls.akamaized.net/15bcd044c531aa99/out/v1/339db39dc83c421f94a8cebb777e4d02/index.m3u8",
+                      "source":  "MrKagesan__JP-IPTV__main__JP.m3u"
+                  },
+                  {
+                      "name":  "Weather News",
+                      "type":  0,
+                      "url":  "https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_Auto.m3u"
+                  },
+                  {
+                      "name":  "ショップチャンネル",
+                      "type":  0,
+                      "url":  "https://stream3.shopch.jp/HLS/master.m3u8",
+                      "source":  "wanghailing0119__IPTV-JAPAN-M3U__main__JP_NOVPN.m3u"
+                  }
+              ]
+}

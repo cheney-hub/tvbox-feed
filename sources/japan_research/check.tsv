@@ -1,0 +1,28 @@
+00001	ok	hls+segment	1194	Cartoon Network HD	http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
+00002	fail	hls+variant+fail	754	CGNTV Japan (1080p)	https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
+00003	ok	hls+segment	1194	Disney Channel	http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
+00004	fail	http403	154	Fuji TV [Not 24/7]	https://fujitv4.mov3.co/hls/fujitv.m3u8
+00005	fail	hls+0	678	Gaki no Tsukai (English Subs) (720p)	https://hamada.gaki-no-tsukai.stream/hls/test.m3u8
+00006	fail	hls+variant+fail	386	GSTV (720p)	https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)
+00007	fail	hls+404	1217	JOJG-DTV (1080p)	https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/hevc/playlist.m3u8
+00008	ok	hls+segment	1194	MTV	http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
+00009	fail	hls+404	366	NHK General TV JOJG-DTV (1080i)	https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
+00010	pending	hls	1887	NHK World Premium (720p)	https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
+00011	fail	hls+variant+fail	368	NHK World-Japan (1080p)	https://cdn.pishow.tv/ott/live/455/master.m3u8
+00012	pending	hls	1468	NHK World-Japan (1080p)	https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+00013	pending	hls	2015	NHK World-Japan (720p)	https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
+00014	pending	hls	2015	NHK World-Japan (720p)	https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
+00015	fail	hls+0	281	NHK World-Japan (576p)	https://fta.ektv.in/live/417/master.m3u8
+00016	fail	hls+0	182	NHK World-Japan (576p)	https://mumt07.tangotv.in/zHjX9OFlNHKWORLD/index.m3u8
+00017	fail	hls+404	778	NHK World-Japan HD (1080p)	https://freem3u.xyz/api/live/play.m3u8?vid=106
+00018	fail	timeout	0	NHK World-Japan HD (720p)	http://170.83.16.50/NHK_WORLD/index.m3u8
+00019	fail	timeout	0	NHK World-Japan HD (1080p) [Geo-blocked]	https://nhk.lls.pbs.org/index.m3u8
+00020	fail	timeout	0	Nippon TV	https://ntv5.mov3.co/hls/ntv.m3u8
+00021	ok	hls+segment	16384	QVC (1080p)	https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
+00022	fail	hls+0	366	Sakuranbo TV (1080i)	https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8
+00023	fail	timeout	0	Shop Channel (1080p) [Not 24/7]	https://stream3.shopch.jp/HLS/master.m3u8
+00024	fail	timeout	0	TV Asahi [Not 24/7]	https://tvasahi.mov3.co/hls/tvasahi.m3u8
+00025	fail	timeout	0	TV Tokyo	https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
+00026	fail	hls+0	366	TV-U Yamagata (1080i)	https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8
+00027	fail	timeout	0	Weathernews (720p)	https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
+00028	fail	timeout	0	YTS Yamagata TV (1080i)	https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8

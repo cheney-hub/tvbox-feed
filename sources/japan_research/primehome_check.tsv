@@ -1,0 +1,9 @@
+00001	fail	hls+0	172	NHK G	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=hdgd01&isp=10&bind=0&uin=159413&playseek=0
+00002	fail	timeout	0	NHK E	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=hdgd02&isp=10&bind=0&uin=159413&playseek=0
+00003	fail	timeout	0	NTV	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=hdgd03&isp=10&bind=0&uin=159413&playseek=0
+00004	fail	timeout	0	TBS	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=hdgd04&isp=10&bind=0&uin=159413&playseek=0
+00005	fail	timeout	0	Fuji TV	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=hdgd05&isp=10&bind=0&uin=159413&playseek=0
+00006	fail	timeout	0	TV Asahi	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=hdgd06&isp=10&bind=0&uin=159413&playseek=0
+00007	fail	timeout	0	TV Tokyo	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=hdgd07&isp=10&bind=0&uin=159413&playseek=0
+00008	fail	timeout	0	TOKYO MX1	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=hdgd08&isp=10&bind=0&uin=159413&playseek=0
+00009	fail	timeout	0	TOKYO MX2	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=hdgd09&isp=10&bind=0&uin=159413&playseek=0

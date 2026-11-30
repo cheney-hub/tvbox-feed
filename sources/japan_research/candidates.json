@@ -1,0 +1,229 @@
+{
+    "name":  "japan candidates",
+    "lives":  [
+                  {
+                      "name":  "Cartoon Network HD",
+                      "type":  0,
+                      "url":  "http://103.255.250.188:5002/cs25.m3u8?channel=zhongying\u0026gid=cs25\u0026token=guoziyun",
+                      "tvgId":  "CartoonNetwork.jp@HD",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "CGNTV Japan (1080p)",
+                      "type":  0,
+                      "url":  "https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8",
+                      "tvgId":  "CGNTVJapan.jp@SD",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "Disney Channel",
+                      "type":  0,
+                      "url":  "http://103.255.250.188:5002/bs24.m3u8?channel=zhongying\u0026gid=bs24\u0026token=guoziyun",
+                      "tvgId":  "DisneyChannel.jp@SD",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "Fuji TV [Not 24/7]",
+                      "type":  0,
+                      "url":  "https://fujitv4.mov3.co/hls/fujitv.m3u8",
+                      "tvgId":  "FujiTV.jp@JOCXDTV",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "Gaki no Tsukai (English Subs) (720p)",
+                      "type":  0,
+                      "url":  "https://hamada.gaki-no-tsukai.stream/hls/test.m3u8",
+                      "tvgId":  "",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "GSTV (720p)",
+                      "type":  0,
+                      "url":  "https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)",
+                      "tvgId":  "GSTV.jp@SD",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "JOJG-DTV (1080p)",
+                      "type":  0,
+                      "url":  "https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/hevc/playlist.m3u8",
+                      "tvgId":  "",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "MTV",
+                      "type":  0,
+                      "url":  "http://103.255.250.188:5002/cs18.m3u8?channel=zhongying\u0026gid=cs18\u0026token=guoziyun",
+                      "tvgId":  "MTV.jp@SD",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "NHK General TV JOJG-DTV (1080i)",
+                      "type":  0,
+                      "url":  "https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8",
+                      "tvgId":  "NHKGeneralTV.jp@JOJGDTV",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "NHK World Premium (720p)",
+                      "type":  0,
+                      "url":  "https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8",
+                      "tvgId":  "NHKWorldPremium.jp@SD",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "NHK World-Japan (1080p)",
+                      "type":  0,
+                      "url":  "https://cdn.pishow.tv/ott/live/455/master.m3u8",
+                      "tvgId":  "NHKWorldJapan.jp@SD",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "NHK World-Japan (1080p)",
+                      "type":  0,
+                      "url":  "https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8",
+                      "tvgId":  "NHKWorldJapan.jp@SD",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "NHK World-Japan (720p)",
+                      "type":  0,
+                      "url":  "https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8",
+                      "tvgId":  "NHKWorldJapan.jp@SD",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "NHK World-Japan (720p)",
+                      "type":  0,
+                      "url":  "https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8",
+                      "tvgId":  "NHKWorldJapan.jp@SD",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "NHK World-Japan (576p)",
+                      "type":  0,
+                      "url":  "https://fta.ektv.in/live/417/master.m3u8",
+                      "tvgId":  "NHKWorldJapan.jp@SD",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "NHK World-Japan (576p)",
+                      "type":  0,
+                      "url":  "https://mumt07.tangotv.in/zHjX9OFlNHKWORLD/index.m3u8",
+                      "tvgId":  "NHKWorldJapan.jp@SD",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "NHK World-Japan HD (1080p)",
+                      "type":  0,
+                      "url":  "https://freem3u.xyz/api/live/play.m3u8?vid=106",
+                      "tvgId":  "NHKWorldJapan.jp@HD",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "NHK World-Japan HD (720p)",
+                      "type":  0,
+                      "url":  "http://170.83.16.50/NHK_WORLD/index.m3u8",
+                      "tvgId":  "NHKWorldJapan.jp@HD",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "NHK World-Japan HD (1080p) [Geo-blocked]",
+                      "type":  0,
+                      "url":  "https://nhk.lls.pbs.org/index.m3u8",
+                      "tvgId":  "NHKWorldJapan.jp@HD",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "Nippon TV",
+                      "type":  0,
+                      "url":  "https://ntv5.mov3.co/hls/ntv.m3u8",
+                      "tvgId":  "NipponTV.jp@JOAXDTV",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "QVC (1080p)",
+                      "type":  0,
+                      "url":  "https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8",
+                      "tvgId":  "QVC.jp@SD",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "Sakuranbo TV (1080i)",
+                      "type":  0,
+                      "url":  "https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8",
+                      "tvgId":  "SakuranboTV.jp@JOCYDTV",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "Shop Channel (1080p) [Not 24/7]",
+                      "type":  0,
+                      "url":  "https://stream3.shopch.jp/HLS/master.m3u8",
+                      "tvgId":  "ShopChannel.jp@SD",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "TV Asahi [Not 24/7]",
+                      "type":  0,
+                      "url":  "https://tvasahi.mov3.co/hls/tvasahi.m3u8",
+                      "tvgId":  "TVAsahi.jp@JOEXDTV",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "TV Tokyo",
+                      "type":  0,
+                      "url":  "https://tvtokyo.mov3.co/hls/tvtokyo.m3u8",
+                      "tvgId":  "TVTokyo.jp@JOTXDTV",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "TV-U Yamagata (1080i)",
+                      "type":  0,
+                      "url":  "https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8",
+                      "tvgId":  "TVUYamagata.jp@JOWIDTV",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "Weathernews (720p)",
+                      "type":  0,
+                      "url":  "https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8",
+                      "tvgId":  "Weathernews.jp@SD",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  },
+                  {
+                      "name":  "YTS Yamagata TV (1080i)",
+                      "type":  0,
+                      "url":  "https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8",
+                      "tvgId":  "YTSYamagataTV.jp@JOYIDTV",
+                      "country":  "jp",
+                      "source":  "jp.m3u"
+                  }
+              ]
+}

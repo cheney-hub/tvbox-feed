@@ -1,0 +1,636 @@
+00001	fail	timeout	0	NHK BS1 (1080p)	http://125.227.210.37:8939/VideoInput/play.ts
+00002	fail	timeout	0	NHK BS Premium (1080p)	http://125.227.210.37:8940/VideoInput/play.ts
+00003	fail	timeout	0	NHK World Premium (720p iHome)	http://203.162.235.41:16901
+00004	fail	timeout	0	NHK G (720p iHome)	http://203.162.235.41:16903
+00005	fail	timeout	0	Fuji TV (720p iHome)	http://203.162.235.41:16904
+00006	fail	timeout	0	Nippon TV (720p iHome)	http://203.162.235.41:16905
+00007	fail	timeout	0	TV Asahi	http://203.162.235.41:16906
+00008	fail	timeout	0	TBS (720p iHome)	http://203.162.235.41:16907
+00009	fail	timeout	0	TV Tokyo (720p iHome)	http://203.162.235.41:16908
+00010	fail	timeout	0	NHK BS1 (720p iHome)	http://203.162.235.41:16909
+00011	fail	timeout	0	NHK BS Premium (720p iHome)	http://203.162.235.41:16910
+00012	fail	timeout	0	BS Fuji (720p IHome)	http://203.162.235.41:16911
+00013	fail	timeout	0	BS-NTV (720p iHome)	http://203.162.235.41:16912
+00014	fail	timeout	0	BS-TBS (720p iHome)	http://203.162.235.41:16913
+00015	fail	timeout	0	BS Asahi (720p iHome)	http://203.162.235.41:16914
+00016	fail	timeout	0	BS - TV Tokyo (720p iHome)	http://203.162.235.41:16915
+00017	fail	timeout	0	WOWOWプライム (720p iHome)	http://203.162.235.41:16916
+00018	fail	timeout	0	Golf Network (720p iHome)	http://203.162.235.41:16924/
+00019	fail	timeout	0	Eisei Gekijo (720p HLS)	http://51.79.193.108:8080/hls/j00001/index.m3u8
+00020	fail	timeout	0	Jidaigeki Senmon Channel (720p HLS)	http://51.79.193.108:8080/hls/j00002/index.m3u8
+00021	fail	timeout	0	Nihon Eiga Senmon (720p HLS)	http://51.79.193.108:8080/hls/j00003/index.m3u8
+00022	fail	timeout	0	Nippon TV (720p HLS)	http://51.79.193.108:8080/hls/j00004/index.m3u8
+00023	fail	timeout	0	Nittle Plus (720p HLS)	http://51.79.193.108:8080/hls/j00005/index.m3u8
+00024	fail	timeout	0	Kansai TV (720p HLS)	http://51.79.193.108:8080/hls/j00006/index.m3u8
+00025	fail	timeout	0	YTV (720p HLS)	http://51.79.193.108:8080/hls/j00007/index.m3u8
+00026	fail	timeout	0	Toei Channel (720p HLS)	http://51.79.193.108:8080/hls/j00008/index.m3u8
+00027	fail	timeout	0	Home Drama Channel (720p HLS)	http://51.79.193.108:8080/hls/j00009/index.m3u8
+00028	fail	timeout	0	Fuji TV (720p HLS)	http://51.79.193.108:8080/hls/j00010/index.m3u8
+00029	fail	timeout	0	Family Gekijo (720p HLS)	http://51.79.193.108:8080/hls/j00011/index.m3u8
+00030	fail	timeout	0	TV Tokyo (720p HLS)	http://51.79.193.108:8080/hls/j00012/index.m3u8
+00031	fail	timeout	0	TV Osaka (720p HLS)	http://51.79.193.108:8080/hls/j00013/index.m3u8
+00032	fail	timeout	0	TV Asahi	http://51.79.193.108:8080/hls/j00014/index.m3u8
+00033	fail	timeout	0	Disney Channel (720p HLS)	http://51.79.193.108:8080/hls/j00015/index.m3u8
+00034	fail	timeout	0	Disney Junior (720p HLS)	http://51.79.193.108:8080/hls/j00016/index.m3u8
+00035	fail	timeout	0	Star 3 (720p HLS)	http://51.79.193.108:8080/hls/j00017/index.m3u8
+00036	fail	timeout	0	Star 2 (720p HLS)	http://51.79.193.108:8080/hls/j00018/index.m3u8
+00037	fail	timeout	0	Star 1 (720p HLS)	http://51.79.193.108:8080/hls/j00019/index.m3u8
+00038	fail	timeout	0	Sky A (720p HLS)	http://51.79.193.108:8080/hls/j00020/index.m3u8
+00039	fail	timeout	0	SUN TV (720p HLS)	http://51.79.193.108:8080/hls/j00021/index.m3u8
+00040	fail	timeout	0	Golf Network (720p HLS)	http://51.79.193.108:8080/hls/j00022/index.m3u8
+00041	fail	timeout	0	Kids Station (720p HLS)	http://51.79.193.108:8080/hls/j00023/index.m3u8
+00042	fail	timeout	0	Cartorn Network (720p HLS)	http://51.79.193.108:8080/hls/j00024/index.m3u8
+00043	fail	timeout	0	Animal Planet (720p HLS)	http://51.79.193.108:8080/hls/j00025/index.m3u8
+00044	fail	timeout	0	Animax (720p HLS)	http://51.79.193.108:8080/hls/j00026/index.m3u8
+00045	fail	timeout	0	WOWOWライブ (720p HLS)	http://51.79.193.108:8080/hls/j00027/index.m3u8
+00046	fail	timeout	0	WOWOWシネマ (720p HLS)	http://51.79.193.108:8080/hls/j00028/index.m3u8
+00047	fail	timeout	0	WOWOWプライム (720p HLS)	http://51.79.193.108:8080/hls/j00029/index.m3u8
+00048	fail	timeout	0	Tokyo MX1	http://51.79.193.108:8080/hls/j00030/index.m3u8
+00049	fail	timeout	0	TBS (720p HLS)	http://51.79.193.108:8080/hls/j00031/index.m3u8
+00050	fail	timeout	0	NHK G Osaka (720p HLS)	http://51.79.193.108:8080/hls/j00032/index.m3u8
+00051	fail	timeout	0	NHK G (720p HLS)	http://51.79.193.108:8080/hls/j00033/index.m3u8
+00052	fail	timeout	0	NHK E Osaka (720p HLS)	http://51.79.193.108:8080/hls/j00034/index.m3u8
+00053	fail	timeout	0	NHK E (720p HLS)	http://51.79.193.108:8080/hls/j00035/index.m3u8
+00054	fail	timeout	0	NHK BS Premium (720p HLS)	http://51.79.193.108:8080/hls/j00036/index.m3u8
+00055	fail	timeout	0	NHK BS1 (720p HLS)	http://51.79.193.108:8080/hls/j00037/index.m3u8
+00056	fail	timeout	0	MBS (720p HLS)	http://51.79.193.108:8080/hls/j00038/index.m3u8
+00057	fail	timeout	0	JSport 4 (720p HLS)	http://51.79.193.108:8080/hls/j00039/index.m3u8
+00058	fail	timeout	0	JSport 3 (720p HLS)	http://51.79.193.108:8080/hls/j00040/index.m3u8
+00059	fail	timeout	0	JSport 2 (720p HLS)	http://51.79.193.108:8080/hls/j00041/index.m3u8
+00060	fail	timeout	0	JSport 1 (720p HLS)	http://51.79.193.108:8080/hls/j00042/index.m3u8
+00061	fail	timeout	0	WOWOWプラス (720p HLS)	http://51.79.193.108:8080/hls/j00043/index.m3u8
+00062	fail	timeout	0	Green Channel (720p HLS)	http://51.79.193.108:8080/hls/j00044/index.m3u8
+00063	fail	timeout	0	GAORA (720p HLS)	http://51.79.193.108:8080/hls/j00045/index.m3u8
+00064	fail	timeout	0	Tsuri Vision (720p HLS)	http://51.79.193.108:8080/hls/j00046/index.m3u8
+00065	fail	timeout	0	BS-NTV (720p HLS)	http://51.79.193.108:8080/hls/j00047/index.m3u8
+00066	fail	timeout	0	BS Asahi (720p HLS)	http://51.79.193.108:8080/hls/j00048/index.m3u8
+00067	fail	timeout	0	BS Fuji (720p HLS)	http://51.79.193.108:8080/hls/j00049/index.m3u8
+00068	fail	timeout	0	BS - TV Tokyo (720p HLS)	http://51.79.193.108:8080/hls/j00050/index.m3u8
+00069	fail	timeout	0	BS-TBS (720p HLS)	http://51.79.193.108:8080/hls/j00051/index.m3u8
+00070	fail	timeout	0	AT-X (720p HLS)	http://51.79.193.108:8080/hls/j00052/index.m3u8
+00071	fail	timeout	0	ABC (720p HLS)	http://51.79.193.108:8080/hls/j00053/index.m3u8
+00072	fail	timeout	0	AT-X	http://asia.vthanhtivi.pw/AT-X/index.m3u8
+00073	fail	timeout	0	BS11	http://asia.vthanhtivi.pw/BS11/index.m3u8
+00074	fail	timeout	0	Fuji TV	http://asia.vthanhtivi.pw/Fuji_TV/index.m3u8
+00075	fail	timeout	0	NHK E	http://asia.vthanhtivi.pw/NHK_E/index.m3u8
+00076	fail	timeout	0	NHK G	http://asia.vthanhtivi.pw/NHK_G/index.m3u8
+00077	fail	timeout	0	NTV	http://asia.vthanhtivi.pw/Nippon_TV/index.m3u8
+00078	fail	timeout	0	TBS	http://asia.vthanhtivi.pw/TBS/index.m3u8
+00079	fail	timeout	0	TOKYO MX1	http://asia.vthanhtivi.pw/Tokyo_MX1/index.m3u8
+00080	fail	timeout	0	TV Asahi	http://asia.vthanhtivi.pw/TV_Asahi/index.m3u8
+00081	fail	timeout	0	TV Tokyo	http://asia.vthanhtivi.pw/TV_Tokyo/index.m3u8
+00082	fail	timeout	0	QVC 	http://cdn-live1.qvc.jp/iPhone/800/800.m3u8
+00083	fail	hls+403	152	NHK BSP4K (1080p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs01
+00084	ok	hls+variant+segment	169	NHK BSP 4K	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs01&isp=10&bind=0&uin=159413&playseek=0
+00085	fail	hls+403	152	BS Nippon TV (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs02
+00086	ok	hls+variant+segment	169	BS NTV	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs02&isp=10&bind=0&uin=159413&playseek=0
+00087	fail	hls+403	152	BS Asahi (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs03
+00088	fail	hls+variant+fail	169	BS朝日 (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs03&isp=10&bind=0&uin=159413&playseek=0
+00089	fail	hls+403	152	BS TBS (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs04
+00090	fail	hls+variant+fail	169	BS-TBS (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs04&isp=10&bind=0&uin=159413&playseek=0
+00091	fail	hls+403	152	BS TV Tokyo (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs05
+00092	fail	hls+variant+fail	169	BS TV Tokyo	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs05&isp=10&bind=0&uin=159413&playseek=0
+00093	fail	hls+403	152	BS Fuji TV (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs06
+00094	fail	hls+variant+fail	169	BSフジ (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs06&isp=10&bind=0&uin=159413&playseek=0
+00095	fail	hls+403	152	WOWOW Cinema (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs07
+00096	fail	hls+variant+fail	169	WOWOWシネマ (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs07&isp=10&bind=0&uin=159413&playseek=0
+00097	fail	hls+variant+fail	169	Star Channel 1	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs08&isp=10&bind=0&uin=159413&playseek=0
+00098	fail	hls+403	152	NHK BS	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs11
+00099	ok	hls+variant+segment	169	NHK BS	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs11&isp=10&bind=0&uin=159413&playseek=0
+00100	fail	hls+403	154	WOWOW Prime (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs12
+00101	fail	hls+0	169	WOWOWプライム (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs12&isp=10&bind=0&uin=159413&playseek=0
+00102	fail	hls+403	152	Green Channel (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs14
+00103	ok	hls+variant+segment	169	グリーン チャンネル (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs14&isp=10&bind=0&uin=159413&playseek=0
+00104	fail	hls+variant+fail	169	BS Animax	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs15&isp=10&bind=0&uin=159413&playseek=0
+00105	fail	hls+403	152	J Sports 1 (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs18
+00106	ok	hls+variant+segment	169	J SPORTS 1	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs18&isp=10&bind=0&uin=159413&playseek=0
+00107	fail	hls+403	152	J Sports 2 (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs19
+00108	fail	hls+variant+fail	169	J SPORTS 2	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs19&isp=10&bind=0&uin=159413&playseek=0
+00109	fail	hls+403	152	WOWOW Live	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs20
+00110	ok	hls+variant+segment	169	WOWOWライブ (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs20&isp=10&bind=0&uin=159413&playseek=0
+00111	fail	hls+403	152	J Sports 3 (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs21
+00112	fail	hls+variant+fail	169	J SPORTS 3	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs21&isp=10&bind=0&uin=159413&playseek=0
+00113	fail	hls+403	152	J Sports 4 (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs22
+00114	ok	hls+variant+segment	169	JSPORTS 4 (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs22&isp=10&bind=0&uin=159413&playseek=0
+00115	fail	hls+403	152	Nihon Eiga Senmon (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs23
+00116	ok	hls+variant+segment	169	日本映画専門チャンネル (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs23&isp=10&bind=0&uin=159413&playseek=0
+00117	fail	hls+403	152	Disney Channel Japan (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs24
+00118	ok	hls+variant+segment	169	ディズニーチャンネル (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs24&isp=10&bind=0&uin=159413&playseek=0
+00119	fail	hls+403	152	Fishing Vision (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs25
+00120	ok	hls+variant+segment	169	釣りビジョン (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs25&isp=10&bind=0&uin=159413&playseek=0
+00121	fail	hls+403	152	Space Shower TV (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs26
+00122	ok	hls+variant+segment	158	スペースシャワーTV (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs26&isp=10&bind=0&uin=159413&playseek=
+00123	fail	http400	0	Star 2 (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs27
+00124	fail	http400	0	Star Channel 2	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs27&isp=10&bind=0&uin=159413&playseek=0
+00125	fail	http400	0	Star 3 (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs28
+00126	fail	http400	0	Star Channel 3	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs28&isp=10&bind=0&uin=159413&playseek=0
+00127	fail	hls+403	152	BS Shochiku Tokyu (1080p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs31
+00128	ok	hls+variant+segment	169	BS松竹東急 (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs31&isp=10&bind=0&uin=159413&playseek=0
+00129	fail	hls+403	153	Sky A (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs01
+00130	fail	hls+403	169	スカイA (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs01&isp=10&bind=0&uin=159413&playseek=0
+00131	fail	hls+403	153	Nittele G Plus (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs02
+00132	fail	hls+403	169	日テレジータス (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs02&isp=10&bind=0&uin=159413&playseek=0
+00133	fail	hls+403	153	Golf Network (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs03
+00134	fail	hls+403	169	ゴルフネットワーク (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs03&isp=10&bind=0&uin=159413&playseek=0
+00135	fail	hls+403	153	Jidaigeki Senmon (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs04
+00136	fail	hls+403	169	時代劇専門チャンネル  (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs04&isp=10&bind=0&uin=159413&playseek=0
+00137	fail	hls+403	153	Home Drama Channel (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs05
+00138	fail	hls+403	169	ホームドラマチャンネル  (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs05&isp=10&bind=0&uin=159413&playseek=0
+00139	fail	hls+403	153	Music Japan TV (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs06
+00140	fail	hls+403	169	Music JapanTV  (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs06&isp=10&bind=0&uin=159413&playseek=0
+00141	fail	hls+403	153	Kids Station (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs07
+00142	fail	hls+403	169	キッズステーション  (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs07&isp=10&bind=0&uin=159413&playseek=0
+00143	fail	hls+403	169	ディスカバリーチャンネル (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs08&isp=10&bind=0&uin=159413&playseek=0
+00144	fail	hls+403	153	History Channel Japan (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs09
+00145	fail	hls+403	169	ヒストリーチャンネル (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs09&isp=10&bind=0&uin=159413&playseek=0
+00146	fail	hls+403	153	National Geographic Japan (1080p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs10
+00147	fail	hls+403	169	ナショナル ジオグラフィック (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs10&isp=10&bind=0&uin=159413&playseek=0
+00148	fail	hls+403	153	TBS News (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs11
+00149	fail	hls+403	169	TBSニュース	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs11&isp=10&bind=0&uin=159413&playseek=0
+00150	fail	hls+403	169	旅チャンネル (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs12&isp=10&bind=0&uin=159413&playseek=0
+00151	fail	hls+403	153	Kayo Pops (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs13
+00152	fail	hls+403	169	歌謡ポップスチャンネル (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs13&isp=10&bind=0&uin=159413&playseek=0
+00153	fail	hls+403	169	ムービープラス (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs14&isp=10&bind=0&uin=159413&playseek=0
+00154	fail	hls+403	169	BBC NEWS	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs15&isp=10&bind=0&uin=159413&playseek=0
+00155	fail	hls+403	169	CNN J	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs16&isp=10&bind=0&uin=159413&playseek=0
+00156	fail	hls+403	153	Gaora Sports (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs17
+00157	fail	hls+403	169	GAORA SPORTS (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs17&isp=10&bind=0&uin=159413&playseek=0
+00158	fail	hls+403	153	MTV Japan (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs18
+00159	fail	hls+403	169	MTV Japan  (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs18&isp=10&bind=0&uin=159413&playseek=0
+00160	fail	hls+403	169	LaLaTV (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs19&isp=10&bind=0&uin=159413&playseek=0
+00161	fail	hls+403	153	Family Gekijo (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs20
+00162	fail	hls+403	169	ファミリー劇場 (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs20&isp=10&bind=0&uin=159413&playseek=0
+00163	fail	hls+403	169	MONDO TV (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs21&isp=10&bind=0&uin=159413&playseek=0
+00164	fail	hls+403	153	Eisei Gekijo (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs22
+00165	fail	hls+403	169	衛星劇場 (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs22&isp=10&bind=0&uin=159413&playseek=0
+00166	fail	hls+403	169	ディズニージュニア  (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs23&isp=10&bind=0&uin=159413&playseek=0
+00167	fail	hls+403	169	アニマルプラネット	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs24&isp=10&bind=0&uin=159413&playseek=0
+00168	fail	hls+403	169	Cartoon Network (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs25&isp=10&bind=0&uin=159413&playseek=0
+00169	fail	hls+403	153	Fuji TV NEXT (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs26
+00170	fail	hls+403	169	フジテレビNEXT  (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs26&isp=10&bind=0&uin=159413&playseek=0
+00171	fail	hls+403	153	Toei Channel (1080p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs27
+00172	fail	hls+403	169	東映チャンネル (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs27&isp=10&bind=0&uin=159413&playseek=0
+00173	fail	hls+403	153	TAKARAZUKA SKY STAGE (1080p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs28
+00174	fail	hls+403	169	宝塚歌劇専門チャンネル  (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs28&isp=10&bind=0&uin=159413&playseek=0
+00175	fail	hls+403	153	Channel Ginga (1080p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs29
+00176	fail	hls+403	169	チャンネル銀河 (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs29&isp=10&bind=0&uin=159413&playseek=0
+00177	fail	hls+403	169	NHK総合 東京 (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd01&isp=10&bind=0&uin=159413&playseek=0
+00178	fail	hls+403	153	JOAB-DTV	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd02
+00179	fail	hls+403	169	NHK教育 (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd02&isp=10&bind=0&uin=159413&playseek=0
+00180	fail	hls+403	169	日本テレビ (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd03&isp=10&bind=0&uin=159413&playseek=0
+00181	fail	hls+403	169	TBSテレビ (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd04&isp=10&bind=0&uin=159413&playseek=0
+00182	fail	hls+403	153	Fuji TV (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd05
+00183	fail	hls+403	169	フジテレビ (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd05&isp=10&bind=0&uin=159413&playseek=0
+00184	fail	hls+403	169	テレビ朝日 (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd06&isp=10&bind=0&uin=159413&playseek=0
+00185	fail	hls+403	152	TV Tokyo (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd07
+00186	fail	hls+403	168	テレビ東京 (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd07&isp=10&bind=0&uin=159413&playseek=0
+00187	fail	hls+403	152	Tokyo MX1 (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd08
+00188	fail	hls+403	157	TOKYO MX1 (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd08&isp=10&bind=0&uin=159413&playseek=
+00189	fail	hls+403	152	MBS (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx01
+00190	ok	hls+variant+segment	169	MBS毎日放送 (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx01&isp=10&bind=0&uin=159413&playseek=0
+00191	ok	hls+variant+segment	169	ABC朝日放送 (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx02&isp=10&bind=0&uin=159413&playseek=0
+00192	fail	hls+403	152	Kansai TV (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx03
+00193	ok	hls+variant+segment	169	カンテレ (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx03&isp=10&bind=0&uin=159413&playseek=0
+00194	fail	hls+403	152	YTV (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx04
+00195	ok	hls+variant+segment	169	読売テレビ (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx04&isp=10&bind=0&uin=159413&playseek=0
+00196	fail	hls+403	152	TV Osaka (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx05
+00197	ok	hls+variant+segment	169	テレビ大阪 (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx05&isp=10&bind=0&uin=159413&playseek=0
+00198	fail	hls+403	152	NHK G (Osaka) (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx06
+00199	ok	hls+variant+segment	169	NHK総合 大阪  (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx06&isp=10&bind=0&uin=159413&playseek=0
+00200	fail	hls+403	152	Sun TV (544p)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx07
+00201	ok	hls+variant+segment	169	サンテレビ (primehome)	http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx07&isp=10&bind=0&uin=159413&playseek=0
+00202	fail	timeout	0	CGNTV Japan (1080p Official)	http://cgntv-glive.ofsdelivery.net/live/_definst_/cgntv_jp/playlist.m3u8
+00203	fail	timeout	0	TVS	http://for-testonly.ra1n.lol/teletama/index.m3u8
+00204	fail	timeout	0	NHK E (540p NHK+)	http://iptv.tvfix.org/hls/nhke.m3u8
+00205	fail	timeout	0	NHK E (540p NHK+ v2)	http://iptv.tvfix.org/hls/nhke2.m3u8
+00206	fail	timeout	0	NHK G (540p NHK+)	http://iptv.tvfix.org/hls/nhkg.m3u8
+00207	fail	timeout	0	NHK G (540p NHK+ v2)	http://iptv.tvfix.org/hls/nhkg2.m3u8
+00208	fail	timeout	0	Weather Channel (Stream)	http://movie.mcas.jp/mcas/wn1_2/master.m3u8
+00209	fail	timeout	0	「utako.moe」リンクURLの他所への転載お断り!!詳細はgithubのREADME	http://mt01.utako.moe:8001/radio
+00210	fail	timeout	0	千葉テレビ  (vthanhtivi TEST)	http://r3jx.djtmewibu.com/chibatv/index.m3u8
+00211	fail	timeout	0	テレビ新広島 (vthanhtivi TEST)	http://r3jx.djtmewibu.com/tss/index.m3u8
+00212	fail	timeout	0	テレビ神奈川 (vthanhtivi TEST)	http://r3jx.djtmewibu.com/tvk/index.m3u8
+00213	fail	http404	14	HTB News24 (720p Stream)	http://raw.githubusercontent.com/etag2000/IPTV/YTlive/hokkaidonews.m3u8
+00214	fail	timeout	0	Disney Channel Japan	http://redlabmcdn.s.llnwi.net/nv02/bs13hd/index.m3u8
+00215	fail	timeout	0	Animax	http://redlabmcdn.s.llnwi.net/nv02/bs14hd/index.m3u8
+00216	ok	hls+variant+segment	137	Shop Server (720p Official 2)	http://stream1.shopch.jp/HLS/out1/prog_index.m3u8
+00217	ok	data	15426845	NHK G	http://tsb-mega.i9.ee/stream/nhkg_avc_1080p
+00218	fail	timeout	0	テレビ朝日 (vthanhtivi TEST)	http://tv.utako.moe/asahi/index.m3u8
+00219	fail	timeout	0	AT-X 3 (TEST)	http://tv.utako.moe/at-x/index.m3u8
+00220	fail	timeout	0	フジテレビ (vthanhtivi TEST)	http://tv.utako.moe/fuji/index.m3u8
+00221	fail	timeout	0	TOKYO MX1 (vthanhtivi TEST)	http://tv.utako.moe/mx1/index.m3u8
+00222	fail	timeout	0	NHK教育 (vthanhtivi TEST)	http://tv.utako.moe/nhke/index.m3u8
+00223	fail	timeout	0	NHK総合 東京 (vthanhtivi TEST)	http://tv.utako.moe/nhkg_fucknihontv.apymx/index.m3u8
+00224	fail	timeout	0	日本テレビ (vthanhtivi TEST)	http://tv.utako.moe/ntv/index.m3u8
+00225	fail	timeout	0	TBSテレビ (vthanhtivi TEST)	http://tv.utako.moe/tbs/index.m3u8
+00226	fail	timeout	0	テレビ東京 (vthanhtivi TEST)	http://tv.utako.moe/tvtokyo/index.m3u8
+00227	fail	timeout	0	NHK総合 東京 (vthanhtivi)	http://vthanh.utako.moe/1/index.m3u8
+00228	fail	timeout	0	BS11	http://vthanh.utako.moe/10/index.m3u8
+00229	fail	timeout	0	AT-X 1	http://vthanh.utako.moe/11/index.m3u8
+00230	fail	timeout	0	TOKYO MX1 (vthanhtivi)	http://vthanh.utako.moe/12/index.m3u8
+00231	fail	timeout	0	NHK教育 (vthanhtivi)	http://vthanh.utako.moe/2/index.m3u8
+00232	fail	timeout	0	日本テレビ (vthanhtivi)	http://vthanh.utako.moe/3/index.m3u8
+00233	fail	timeout	0	テレビ朝日 (vthanhtivi)	http://vthanh.utako.moe/4/index.m3u8
+00234	fail	timeout	0	TBSテレビ (vthanhtivi)	http://vthanh.utako.moe/5/index.m3u8
+00235	fail	timeout	0	テレビ東京 (vthanhtivi)	http://vthanh.utako.moe/6/index.m3u8
+00236	fail	timeout	0	フジテレビ (vthanhtivi)	http://vthanh.utako.moe/7/index.m3u8
+00237	fail	http503	256	日テレNEWS (youtube live)	https:///ythls-v3.onrender.com/channel/UCuTAXTexrhetbOe3zgskJBQ.m3u8
+00238	fail	timeout	0	Dlife (1080p)	https://43.100.9.67/api/streams/live/cs312/1080p/mpegts
+00239	fail	http403	76	NEW KPOP	https://ads.its-newid.net/api/manifest.m3u8?tp=r_channel&channel_name=newkpop&channel_id=newid_165
+00240	fail	http404	10	Action Channel (AXN)	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=10536ea2561790e4a735e6984fd0e916e#.m3u8
+00241	fail	http404	10	Fishing Vision	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1066f1552ceef380ab4bd25a453d0812f#.m3u8
+00242	fail	http404	10	Toei Channel	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=10b97a4e70e5eb9ab60e63de2f4969470#.m3u8
+00243	fail	http404	10	BS NTV	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=10d3dc3a9f4f70786d905c923eac3879c#.m3u8
+00244	fail	http404	10	BBC News	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=114d6fa627f716ef6e5cb36bc4df04cb1#.m3u8
+00245	fail	http404	10	スカチャン1	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=11852112b9a13a8b6d52dc51a66f2a8b9#.m3u8
+00246	fail	http404	10	MBS	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=11eef7611d43093910c6939adc560f16e#.m3u8
+00247	fail	http404	10	TV Asahi Channel 1	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=11f2269c04043cc8f58df58563d2eb0c3#.m3u8
+00248	fail	http404	10	Tabi Channel	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=12d36e710c4158908fd0f9a248e22bc04#.m3u8
+00249	fail	http404	10	Me-Tele Next	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=130c82fd10e56b14e1c1448e674cfac85#.m3u8
+00250	fail	http404	10	National Geographic Japan	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1326169eeadb107b5749e9cca2adc5c49#.m3u8
+00251	fail	http404	10	Sport Live Plus	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=133c5ee13b6a54ed85a80487e00cac22a#.m3u8
+00252	fail	http404	10	TV Tokyo	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=133f5ad491dd2ea5265345f4984aa7504#.m3u8
+00253	fail	http404	10	Green Channel	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1370e73e1b64b21af3be6306dcd148a82#.m3u8
+00254	fail	http404	10	TBS Channel 1	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=138f5cd2c4df4688a41947e2b8623c843#.m3u8
+00255	fail	http404	10	Nittele Plus	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=13b7a29438bb697b299207f39178bcced#.m3u8
+00256	fail	http404	10	Mystery Channel	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=13f097360bcf2ca00dee21edacd5e8b84#.m3u8
+00257	fail	http404	10	AT-X	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=13f80172c3641adc44b51b06468f4c180#.m3u8
+00258	fail	http404	10	NHK G Kyoto	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=13f906571e73d30e657a6f3b0c81c3972#.m3u8
+00259	fail	http404	10	Family Gekijyo	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=143a7cdc70ee45c2107042231e7e94e90#.m3u8
+00260	fail	http404	10	Eisei Gekijo	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1467d68a249a196ea8db4e3843acef416#.m3u8
+00261	fail	http404	10	Space Shower TV (HD)	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=14798d3110461ee8704bfab2664016344#.m3u8
+00262	fail	http404	10	BS TV Tokyo 4K	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1491d3767a9aaa008e51830ea00d53306#.m3u8
+00263	fail	http404	10	JSport 2	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=14961daa36ff79a545745bf76064abab2#.m3u8
+00264	fail	http404	10	NHK BS	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=149fb1419e970b164d7336bb3183b760a#.m3u8
+00265	fail	http404	10	Music ON TV	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=14b01b86a90cedefc5c5dce1acf475c8b#.m3u8
+00266	fail	http404	10	WOWOW Prime	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=14dec677e7d419137030b612affd78e3f#.m3u8
+00267	fail	http404	10	CNNj	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=14fb4d1e17303d637a79428d5ff2f80a4#.m3u8
+00268	fail	http404	10	History	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=156beafa2c9edc4a554281a3690a954d8#.m3u8
+00269	fail	http404	10	Mondo TV	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=156c8f204d3c925ac98082ebcf889e969#.m3u8
+00270	fail	http404	10	NTV	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=158392c50acf65316f328be33130d06aa#.m3u8
+00271	fail	http404	10	Cartoon Network	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=15ae42edc0663c4bb862ce0524fd549ee#.m3u8
+00272	fail	http404	10	Discovery Channel	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=15b3008b521b7a6ad99522aa5fa9fdabd#.m3u8
+00273	fail	http404	10	Kayo Pops	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=15f9501dd0ae33edd0388a4051086307a#.m3u8
+00274	fail	http404	10	Kansai TV	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=166fa472352e309c3938b6007bcbfd1e9#.m3u8
+00275	fail	http404	10	Dlife	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1686703a3cc1e0f20f7ca46f6c1ff8834#.m3u8
+00276	fail	http404	10	BS Asahi	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1695db78084ce5c4e1a1f0489000946ad#.m3u8
+00277	fail	http404	10	ytv	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=16eb2d8b1f05faf5beb1d41e773d43584#.m3u8
+00278	fail	http404	10	Animax	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=170c780b44fd9848ff3d9c8330482fa64#.m3u8
+00279	fail	http404	10	Fighting TV Samurai	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=171787ab586243e432ef44fcae36f9c77#.m3u8
+00280	fail	http404	10	Shogi Channel	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=172efdc0b11dcb99aa4825cfa5159ced6#.m3u8
+00281	fail	http404	10	WOWOW Live	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1754802ae2ec09f5529c48069daba1385#.m3u8
+00282	fail	http404	10	KBS	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=17c9ea3422de203abbc786a3839c14638#.m3u8
+00283	fail	http404	10	Pigoo	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1827f6ab7906f013daeadef859acb0af8#.m3u8
+00284	fail	http404	10	Fuji TV TWO	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1847a0f478931e901788a07ed2cee0899#.m3u8
+00285	fail	http404	10	TBS News	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=18548966574725250e240abcd0d8e82d4#.m3u8
+00286	fail	http404	10	Fuji TV	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=186c510fcf1ec45dce241a79730dff0b0#.m3u8
+00287	fail	http404	10	TOKYO MX1	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=188484310a4df95891688c5aa17543b81#.m3u8
+00288	fail	http404	10	Fuji TV ONE	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=189755a848d4bfc54177ffe4bd2c61c36#.m3u8
+00289	fail	http404	10	Jidaigeki Senmon	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=18d3de000aeeff0e4890bef8cbd095d63#.m3u8
+00290	fail	http404	10	Fuji TV NEXT	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=18db599db496f7c162d943a1dc494df48#.m3u8
+00291	fail	http404	10	WOWOW Plus	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=18fef16e0a95f251fb690187f02475fcd#.m3u8
+00292	fail	http404	10	NHK G (Sub Ch.)	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=19539e3ab8eb86a9a92d5eea21245cd84#.m3u8
+00293	fail	http404	10	Neco Channel	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=19f0dee37a0adbb53fa72448376714f2a#.m3u8
+00294	fail	http404	10	Music Air	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1a6e8a5989a6c2563642c9fd362a79293#.m3u8
+00295	fail	http404	10	BS Fuji	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1a7a2b3fd4037a5485ffb4c327817b050#.m3u8
+00296	fail	http404	10	Animal Planet	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1a99420314fed9070da550da5e6f2f330#.m3u8
+00297	fail	http404	10	V Paradise	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1aaeeb321fec278972b3aea5f929a9bc3#.m3u8
+00298	fail	http404	10	TBS	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1ae7eead24f146c1ebd862caab4f8e23d#.m3u8
+00299	fail	http404	10	Nittele G+	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1b07a5a0c5cb309f5b3bdf904e56c5778#.m3u8
+00300	fail	http404	10	Music Japan TV	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1b1c7c6dd568b4d2f98a0d558e0c78979#.m3u8
+00301	fail	http404	10	LaLa TV	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1b6fad813874f23f9592fbe0450663707#.m3u8
+00302	fail	http404	10	TV Asahi	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1b885170724617b9e3f6fe5d24914955e#.m3u8
+00303	fail	http404	10	Tetsudo Channel	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1bef97270950d7c6fdb1f44e53b63a2cc#.m3u8
+00304	fail	http404	10	BS TBS	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1c564486ba0bf21a91e2a6b6e28407f02#.m3u8
+00305	fail	http404	10	Nihon Eiga Senmon	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1c66d4a3bb66dc6b8b27ed0694f974b79#.m3u8
+00306	fail	http404	10	Takarazuka Sky Stage	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1ca8b723f65f036f3691a1ab27de3d2bc#.m3u8
+00307	fail	http404	10	NTV News24	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1ccffa1587dcb3a4bc13b3a9923ee4209#.m3u8
+00308	fail	http404	10	Channel Ginga	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1d208154529e34f9eef2f4a8c685b7232#.m3u8
+00309	fail	http404	10	TV Asahi Channel 2	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1d2438204954a47fdca2f5b237b9fa85b#.m3u8
+00310	fail	http404	10	Kids Staton	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1d30a28f3e5f8b0223481170e132cb20a#.m3u8
+00311	fail	http404	10	BS TBS 4K	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1d3531edb11fa470487fc62877b1cf947#.m3u8
+00312	fail	http404	10	BS Asahi 4K	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1db08be4fab0e222c35ba4d9718a9db61#.m3u8
+00313	fail	http404	10	MTV	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1db958e6c0a725f78930011154f16c84c#.m3u8
+00314	fail	http404	10	TV Osaka	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1dc57dcdc9717a2c8c943255e3bd85e04#.m3u8
+00315	fail	http404	10	Disney Junior	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1dcd4b3cba03bc3dace94c7ab5c73ba60#.m3u8
+00316	fail	http404	10	JSport 3	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1dda3421fe686a9659a44443549126780#.m3u8
+00317	fail	http404	10	Home Drama Channel	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1e945a45a2ff4508d18785d001230f7fe#.m3u8
+00318	fail	http404	10	BS TV Tokyo	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1ec0a07f28efada23e5ab0d2c6827c3f1#.m3u8
+00319	fail	http404	10	BS NTV 4K	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1ec34774394191d91e8c2db852ffff836#.m3u8
+00320	fail	http404	10	Movie Plus	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1ec87aba4c3d5fec7e2995666a0d5a669#.m3u8
+00321	fail	http404	10	JSport 1	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1f22c42673700c63d4ebeca698366ea92#.m3u8
+00322	fail	http404	10	The Cinema	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1f3cdf75854f02ae43addb582d38f9fec#.m3u8
+00323	fail	http404	10	BS 12	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1fc39231d69b72701257837261d1366d9#.m3u8
+00324	fail	http404	10	JSport 4	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1fed6a21cfb9b43271ba06ff5ed827bbf#.m3u8
+00325	fail	http404	10	Sky A	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1feebfcb80e43d2661a0444663cd05dd9#.m3u8
+00326	fail	http404	10	ヌーヴェルパラダイス	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1ff9a812a2bf0752a6daa6959e435b67d#.m3u8
+00327	fail	http404	10	Gaora Sports	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=1ffa549f2ca5dbf8b33f9f1060e332b42#.m3u8
+00328	fail	http404	10	JCOM BS	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=21cb548d363a66620f4985c400d7a223b#.m3u8
+00329	fail	http404	10	WOWOW Cinema	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=2272733515e8782a343760e192dd8477d#.m3u8
+00330	fail	http404	10	Disney Channel	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=2278a8574ead80b9222695686d93ff895#.m3u8
+00331	fail	http404	10	BS 10 Premium	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=22eaa9a10272344dccd2b9577af6cb297#.m3u8
+00332	fail	http404	10	Golf Network	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=23737f89e9cbea790b951ad9a67459a78#.m3u8
+00333	fail	http404	10	BS 10	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=2506fdd1ea62e42f40b7d2ab6199d8c5c#.m3u8
+00334	fail	http404	10	BS Yoshimoto	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=254c1fe5f163df3d16c6afee97d2e93ec#.m3u8
+00335	fail	http404	10	NHK E Osaka	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=25679230fbfaa9b388e056109e41c8100#.m3u8
+00336	fail	http404	10	KBS World	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=26dfaece2cb3dc399a6314d7db085b6fb#.m3u8
+00337	fail	http404	10	TOKYO MX2	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=293f4e4476bbd1b401d27e54f9f26f41b#.m3u8
+00338	fail	http404	10	NHK BS (Sub Ch.)	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=29599f4ee5496d07e2c5ea6a3e7772089#.m3u8
+00339	fail	http404	10	NHK E	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=29e1da1d18419990038a4a0ebf285d52a#.m3u8
+00340	fail	http404	10	TBS Channel 2	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=2b9a5dfbc46639bc1c617fcc383609069#.m3u8
+00341	fail	http404	10	BS11	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=2bb2f2a89229484c3413ee8435735a5b1#.m3u8
+00342	fail	http404	10	ABC	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=2be8f983b47cfb012f90cabae32f59969#.m3u8
+00343	fail	http404	10	Mnet	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=2d6b2b3d5441c388b10113832aded6061#.m3u8
+00344	fail	http404	10	NHK G Osaka	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=2dff1094a01e170d0626893f1006fcb5e#.m3u8
+00345	fail	http404	10	SUN	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=2dff119c3fb8755ce47b1eb377e9cb37d#.m3u8
+00346	fail	http404	10	NHK BS4K	https://ayaka-proxy.onrender.com/live/playlive.php?vhash=2ee8ddd078206f0306c9170d3a1431ff8#.m3u8
+00347	fail	timeout	0	Animax	https://ca01.utako.moe/Animax/index.m3u8
+00348	fail	timeout	0	Cartoon Network Japan	https://ca01.utako.moe/cartoon_network/index.m3u8
+00349	fail	timeout	0	Disney Channel	https://ca01.utako.moe/disneychan/index.m3u8
+00350	fail	timeout	0	Dlife	https://ca01.utako.moe/dlife/index.m3u8
+00351	fail	timeout	0	Entermei Tele	https://ca01.utako.moe/entermei_tele/index.m3u8
+00352	fail	timeout	0	TV Asahi Channel 1	https://ca01.utako.moe/ex_ch1/index.m3u8
+00353	fail	timeout	0	TV Asahi Channel 2	https://ca01.utako.moe/ex_ch2/index.m3u8
+00354	fail	timeout	0	Family Gekijyo	https://ca01.utako.moe/familygeki/index.m3u8
+00355	fail	timeout	0	Fighting TV Samurai	https://ca01.utako.moe/fighting_tv/index.m3u8
+00356	fail	timeout	0	Fuji TV NEXT	https://ca01.utako.moe/fuji_next/index.m3u8
+00357	fail	timeout	0	Fuji TV ONE	https://ca01.utako.moe/fuji_one/index.m3u8
+00358	fail	timeout	0	Fuji TV TWO	https://ca01.utako.moe/fuji_two/index.m3u8
+00359	fail	timeout	0	Channel Ginga	https://ca01.utako.moe/gingach/index.m3u8
+00360	fail	timeout	0	Home Drama Channel	https://ca01.utako.moe/homedrama/index.m3u8
+00361	fail	timeout	0	Kayo Pops	https://ca01.utako.moe/kayopops/index.m3u8
+00362	fail	timeout	0	Mnet	https://ca01.utako.moe/mnet/index.m3u8
+00363	fail	timeout	0	Mondo TV	https://ca01.utako.moe/mondo/index.m3u8
+00364	fail	timeout	0	MTV	https://ca01.utako.moe/mtv/index.m3u8
+00365	fail	timeout	0	Neco Channel	https://ca01.utako.moe/neco/index.m3u8
+00366	fail	timeout	0	Nihon Eiga Senmon	https://ca01.utako.moe/nihoneiga/index.m3u8
+00367	fail	timeout	0	Nittele G+	https://ca01.utako.moe/ntvgplus/index.m3u8
+00368	fail	timeout	0	Pigoo (NSFW)	https://ca01.utako.moe/pigoo/index.m3u8
+00369	fail	timeout	0	Sky A	https://ca01.utako.moe/skya/index.m3u8
+00370	fail	timeout	0	Space Shower TV	https://ca01.utako.moe/spaceshower/index.m3u8
+00371	fail	timeout	0	Sport Live Plus	https://ca01.utako.moe/sport_live_plus/index.m3u8
+00372	fail	timeout	0	Tabi Channel	https://ca01.utako.moe/tabi/index.m3u8
+00373	fail	timeout	0	TBS Channel 1	https://ca01.utako.moe/tbsch1/index.m3u8
+00374	fail	timeout	0	TBS Channel 2	https://ca01.utako.moe/tbsch2/index.m3u8
+00375	fail	timeout	0	Toei Channel	https://ca01.utako.moe/toei/index.m3u8
+00376	fail	timeout	0	V Paradise (NSFW)	https://ca01.utako.moe/v_paradise/index.m3u8
+00377	fail	hls+variant+fail	428	NHK World Premium (720p)	https://cdn4.skygo.mn/live/disk1/NHK_World_Premium/HLSv3-FTA/NHK_World_Premium.m3u8
+00378	fail	hls+variant+fail	1431	Euronews	https://cdn-apne1.tsv2.amagi.tv/linear/amg00882-euronewssa-euronewsengjp-rakutenjp/playlist.m3u8
+00379	fail	hls+variant+fail	7927	FUEL TV	https://cdn-apne1.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvjpcmaf-rakutenjp/playlist.m3u8
+00380	pending	hls	7967	手塚プロダクションTV	https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-anime5-cmaf-rakutenjp/playlist.m3u8
+00381	fail	http504	0	キッズ	https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-kids-english-cmaf-rakutenjp/playlist.m3u8
+00382	fail	http403	986	映画（年齢制限あり）	https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-movie2cmaf-rakutenjp/playlist.m3u8
+00383	fail	hls+variant+fail	2608	ムビドラTV	https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-moviecmaf-rakutenjp/playlist.m3u8
+00384	fail	hls+variant+fail	2660	エンタメ～テレDEEP	https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-nagoyanextcmaf-rakutenjp/playlist.m3u8
+00385	fail	hls+variant+fail	2636	日テレNEWS	https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8
+00386	fail	hls+variant+fail	2636	オリコンニュース	https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news2cmafhls-rakutenjp/playlist.m3u8
+00387	fail	hls+variant+fail	2636	共同通信News	https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news3hlscmaf-rakutenjp/playlist.m3u8
+00388	fail	hls+variant+fail	2636	パチンコ・パチスロ	https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-pachislocmaf-rakutenjp/playlist.m3u8
+00389	fail	http504	0	しまじろうチャンネル	https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-rchannelbenessehlscmaf-rakutenjp/playlist.m3u8
+00390	fail	http302	0	刺激ストロング	https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-shigekicmaf-rakutenjp/playlist.m3u8
+00391	fail	http504	0	刺激ストロングSPORTS	https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-shigekisports-rakutenjp/playlist.m3u8
+00392	fail	hls+variant+fail	8132	TOP BARÇA	https://cdn-apne1.tsv2.amagi.tv/linear/amg17560-fcbarcelona-fcbenglishcmag-rakutenjp/playlist.m3u8
+00393	fail	timeout	0	QVC Japan (720p Official)	https://cdn-live1.qvc.jp/iPhone/1501/1501.m3u8
+00394	ok	hls+variant+segment	1835	Reuters 60	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00453-reuters-reuters-hls-rakutenjp/playlist.m3u8
+00395	ok	hls+variant+segment	1364	that’s 70s	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow70s-rakutenjp/playlist.m3u8
+00396	ok	hls+variant+segment	1481	that’s 80s	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow80s-rakutenjp/playlist.m3u8
+00397	ok	hls+variant+segment	1386	that’s 90s00s	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightning-now90s00s-rakutenjp/playlist.m3u8
+00398	ok	hls+variant+segment	1488	that’s Rock	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnowrock-rakutenjp/playlist.m3u8
+00399	ok	hls+variant+segment	1336	NewsWorld	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-newsworld-rakutenjp/playlist.m3u8
+00400	fail	hls+variant+fail	2636	ぷれいば！	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-game-cmaf-rakutenjp/playlist.m3u8
+00401	fail	hls+variant+fail	2688	囲碁・将棋ライト	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-igo-shogi-cmaf-rakutenjp/playlist.m3u8
+00402	fail	http403	986	九州・沖縄　街ネタ	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-local-contents-cmaf-rakutenjp/playlist.m3u8
+00403	fail	http403	986	麻雀	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-mahjong-cmaf1-rakutenjp/playlist.m3u8
+00404	fail	hls+variant+fail	2646	FNNプライムオンライン	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news4-cmaf-rakutenjp/playlist.m3u8
+00405	fail	hls+variant+fail	2646	MBSニュース	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
+00406	fail	http403	986	日テレNEWSセレクト	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-ntv-newsselect-cmaf-rakutenjp/playlist.m3u8
+00407	fail	http403	986	NTV Pro Wrestling	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-ntv-pro-wrestling-hls-rakutenjp/playlist.m3u8
+00408	fail	hls+variant+fail	2626	ワンニャンチャンネル	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-pet-cmaf-rakutenjp/playlist.m3u8
+00409	fail	http504	0	セクシーエンタメチャンネル	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-rvariety-cmaf-rakutenjp/playlist.m3u8
+00410	fail	hls+504	8347	STOCK VOICE	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-stockvoice-cmaf-rakutenjp/playlist.m3u8
+00411	fail	http504	0	TOKYO MX チャンネル	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-tokyomx-cmaf-rakutenjp/playlist.m3u8
+00412	fail	hls+variant+fail	8257	Bloomberg TV+	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01601-bloomberg-bloombergplus-hls-rakutenjp/playlist.m3u8
+00413	ok	hls+segment	16384	QVC	https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
+00414	ok	hls+variant+segment	345	QVC	https://d1flvb4iqlercm.cloudfront.net/r-channel/live.m3u8
+00415	ok	hls+variant+segment	754	CGNTV Japan (1080p)	https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
+00416	fail	timeout	0	Fuji TV (540p MOV3)	https://fujitv1.mov3.co/hls/fujitv.m3u8
+00417	fail	http403	154	フジテレビ	https://fujitv4.mov3.co/hls/fujitv.m3u8
+00418	fail	timeout	0	GSTV	https://gemstv.wide-stream.net/gemstv01/smil:gemstv01.smil/chunklist.m3u8
+00419	fail	timeout	0	GSTV	https://gstv-tnz-gsmediastreaming.preview-jpea.channel.media.azure.net/dfd06b62-e9d1-4a7f-bcbb-89d2ecbc82ee/preview.ism/manifest(format=mpd-time-csf,audio-only=false)
+00420	fail	http409	14	GSTV (720p)	https://japaneast.av.mk.io/mediakindcdn-mediakind/b8278d70-0a5f-400c-9b16-c7acf7004355/index.qfm/manifest(format=m3u8-cmaf)
+00421	fail	hls+variant+fail	386	GSTV	https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)
+00422	fail	hls+0	473	NHK World-Japan (1080p)	https://livehub-voidnet.onrender.com/cluster/streamcore/jp/NHK_StreamOrchestrator.m3u8
+00423	ok	hls+variant+segment	999	ペットTV (FAST)	https://livetv.fastv.jp/channel_assembly/69551F080000E209AD09/master.m3u8
+00424	ok	hls+variant+segment	998	時代劇TV (FAST)	https://livetv.fastv.jp/channel_assembly/696074B664B80F46A876/master.m3u8
+00425	ok	hls+variant+segment	1000	エンタメ・アジア (FAST)	https://livetv.fastv.jp/channel_assembly/696078CF64B81069221E/master.m3u8
+00426	ok	hls+variant+segment	999	GOLF LIFE (FAST)	https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8
+00427	fail	hls+0	1001	キャンプ・アウトドア (FAST)	https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8
+00428	ok	hls+variant+segment	997	ビジネス・プレミアム (FAST)	https://livetv.fastv.jp/channel_assembly/69607EBD725E0F65BEE4/master.m3u8
+00429	ok	hls+variant+segment	999	LeminoTV (FAST)	https://livetv.fastv.jp/channel_assembly/696082290000105F1525/master.m3u8
+00430	ok	hls+variant+segment	999	エンタメニュース (FAST)	https://livetv.fastv.jp/channel_assembly/6960899D64B80F9C740C/master.m3u8
+00431	ok	hls+variant+segment	915	ぴあ落語ざんまい (FAST)	https://livetv.fastv.jp/channel_assembly/69608EE9725E0F73BF30/master.m3u8
+00432	ok	hls+variant+segment	999	アニマックス FREE (FAST)	https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master.m3u8
+00433	ok	hls+variant+segment	917	韓流チャンネル (FAST)	https://livetv.fastv.jp/channel_assembly/6960905473F5101B6A17/master.m3u8
+00434	fail	hls+variant+fail	1000	丸ごと九州 (FAST)	https://livetv.fastv.jp/channel_assembly/696090F573F51039B31F/master.m3u8
+00435	fail	hls+variant+fail	999	今日のごはんなに? (FAST)	https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8
+00436	fail	hls+variant+fail	1003	観るたび (FAST)	https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8
+00437	fail	hls+variant+fail	1001	FASHIONPLUS (FAST)	https://livetv.fastv.jp/channel_assembly/69609952725E0FA3B987/master.m3u8
+00438	fail	hls+variant+fail	999	囲碁・将棋ライト (FAST)	https://livetv.fastv.jp/channel_assembly/69998C7B725E30DA4170/master.m3u8
+00439	fail	hls+0	998	丸ごと北海道 (FAST)	https://livetv.fastv.jp/channel_assembly/69998D0964B83951E552/master.m3u8
+00440	fail	hls+0	1002	東海ロキポ (FAST)	https://livetv.fastv.jp/channel_assembly/69998DB5725E30535DA6/master.m3u8
+00441	pending	hls	2015	NHK WORLD JAPAN	https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
+00442	pending	hls	2015	NHK World-Japan	https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
+00443	fail	timeout	0	TOKYO MX2	https://movie.mcas.jp/mcas/mx2_2/master.m3u8
+00444	fail	timeout	0	Tokyo MX1	https://movie.mcas.jp/mcas/smil:mx1_prod.smil/master.m3u8
+00445	fail	timeout	0	Tokyo MX2	https://movie.mcas.jp/mcas/smil:mx2_prod.smil/master.m3u8
+00446	fail	timeout	0	Weather News (Stream)	https://movie.mcas.jp/mcas/smil:wn1.smil/master.m3u8
+00447	fail	timeout	0	Gunma TV (360p Official Link)	https://movie.mcas.jp/switcher/smil:mcas8.smil/master.m3u8
+00448	fail	timeout	0	NEWS24 	https://n24-cdn-live.ntv.co.jp/ch01/index.m3u8
+00449	fail	timeout	0	日テレNEWS24 (Official2)	https://n24-cdn-live.ntv.co.jp/ch02/index.m3u8
+00450	fail	timeout	0	AT-X 2 (neetball)	https://neetball.net/live/neet3.m3u8
+00451	fail	http404	39	NHK Kishou Saigai (360p)	https://newssimul-stream.nhk.jp/hls/live/2010561/nhknewssimul/master.m3u8
+00452	fail	short	363	NHK World-Japan HD (1080p)	https://nhk.lls.pbs.org/index.m3u8
+00453	fail	timeout	0	NHK G (540p MOV3)	https://nhk1.mov3.co/hls/nhk.m3u8
+00454	fail	http403	154	NHK総合 (東京)	https://nhk4.mov3.co/hls/nhk.m3u8
+00455	fail	timeout	0	NHK World-Japan	https://nhkwlive-ojp.akamaized.net/hls/live/2003459/nhkwlive-ojp-en/index_4M.m3u8
+00456	fail	timeout	0	Nippon TV (540p MOV3)	https://ntv1.mov3.co/hls/ntv.m3u8
+00457	fail	timeout	0	Nippon TV (540p)	https://ntv4.mov3.co/hls/ntv.m3u8
+00458	fail	http403	153	日本テレビ	https://ntv5.mov3.co/hls/ntv.m3u8
+00459	fail	timeout	0	NHK BS4K (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=bs01
+00460	fail	timeout	0	BS NTV (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=bs02
+00461	fail	timeout	0	BS Asahi (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=bs03
+00462	fail	timeout	0	BS TBS (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=bs04
+00463	fail	timeout	0	BS TV Tokyo (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=bs05
+00464	fail	timeout	0	BS Fuji (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=bs06
+00465	fail	timeout	0	WOWOW Cinema (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=bs07
+00466	fail	timeout	0	BS 10 Star Channel (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=bs08
+00467	fail	timeout	0	NHK BS (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=bs11
+00468	fail	timeout	0	WOWOW Prime (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=bs12
+00469	fail	timeout	0	Green Channel (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=bs14
+00470	fail	timeout	0	Animax (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=bs15
+00471	fail	timeout	0	JSport 1 (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=bs18
+00472	fail	timeout	0	JSport 2 (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=bs19
+00473	fail	timeout	0	WOWOW Live (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=bs20
+00474	fail	timeout	0	JSport 3 (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=bs21
+00475	fail	timeout	0	JSport 4 (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=bs22
+00476	fail	timeout	0	Nihon Eiga Senmon (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=bs23
+00477	fail	timeout	0	Disney Channel (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=bs24
+00478	fail	timeout	0	Fishing Vision (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=bs25
+00479	fail	timeout	0	Space Shower TV (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=bs26
+00480	fail	timeout	0	Sky A (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs01
+00481	fail	timeout	0	Nittele G+ (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs02
+00482	fail	timeout	0	Golf Network (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs03
+00483	fail	timeout	0	Jidaigeki Senmon (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs04
+00484	fail	timeout	0	Home Drama Channel (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs05
+00485	fail	timeout	0	Music Japan TV (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs06
+00486	fail	timeout	0	Kids Staton TV (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs07
+00487	fail	timeout	0	Discovery Channel (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs08
+00488	fail	timeout	0	History (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs09
+00489	fail	timeout	0	National Geographic Japan (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs10
+00490	fail	timeout	0	TBS News (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs11
+00491	fail	timeout	0	Tabi Channel (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs12
+00492	fail	timeout	0	Kayo Pops (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs13
+00493	fail	timeout	0	Movie Plus (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs14
+00494	fail	timeout	0	BBC News (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs15
+00495	fail	timeout	0	CNNj (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs16
+00496	fail	timeout	0	GAORA SPORTS (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs17
+00497	fail	timeout	0	MTV (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs18
+00498	fail	timeout	0	LaLa TV (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs19
+00499	fail	timeout	0	Family Gekijyo (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs20
+00500	fail	timeout	0	Mondo TV (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs21
+00501	fail	timeout	0	Eisei Gekijo (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs22
+00502	fail	timeout	0	Disney Junior (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs23
+00503	fail	timeout	0	Animal Planet (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs24
+00504	fail	timeout	0	Cartoon Network (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs25
+00505	fail	timeout	0	Fuji TV Next (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs26
+00506	fail	timeout	0	Toei Channel (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=cs27
+00507	fail	timeout	0	NHK G (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=gd01
+00508	fail	timeout	0	NHK E (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=gd02
+00509	fail	timeout	0	NTV (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=gd03
+00510	fail	timeout	0	TBS (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=gd04
+00511	fail	timeout	0	Fuji TV (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=gd05
+00512	fail	timeout	0	TV Asahi (NSFW) (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=gd06
+00513	fail	timeout	0	TV Tokyo (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=gd07
+00514	fail	timeout	0	TOKYO MX1 (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=gd08
+00515	fail	timeout	0	MBS (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=gx01
+00516	fail	timeout	0	ABC (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=gx02
+00517	fail	timeout	0	Kansai TV (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=gx03
+00518	fail	timeout	0	ytv (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=gx04
+00519	fail	timeout	0	TV Osaka (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=gx05
+00520	fail	timeout	0	NHK G Osaka (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=gx06
+00521	fail	timeout	0	SUN (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=gx07
+00522	fail	timeout	0	NHK G HD (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=hdgd01
+00523	fail	timeout	0	NHK E HD (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=hdgd02
+00524	fail	timeout	0	NTV HD (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=hdgd03
+00525	fail	timeout	0	TBS HD (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=hdgd04
+00526	fail	timeout	0	Fuji TV HD (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=hdgd05
+00527	fail	timeout	0	TV Asahi HD (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=hdgd06
+00528	fail	timeout	0	TV Tokyo HD (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=hdgd07
+00529	fail	timeout	0	TOKYO MX1 HD (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=1&id=hdgd08
+00530	fail	timeout	0	JCOM BS (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=2&id=bs31
+00531	fail	timeout	0	Takarazuka Sky Stage (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=2&id=cs28
+00532	fail	timeout	0	Channel Ginga (Primehome)	https://proxyv2.utako.moe/ph.php?&isp=2&id=cs29
+00533	fail	hls+0	976	GSTV	https://rch01e-alive-hls.akamaized.net/15bcd044c531aa99/out/v1/339db39dc83c421f94a8cebb777e4d02/index.m3u8
+00534	fail	hls+0	976	ウェザーニュースLiVE	https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
+00535	fail	timeout	0	NHK BS (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS101&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00536	fail	timeout	0	NHK BSP4K (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS103&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00537	fail	timeout	0	BS日テレ (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS141&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00538	fail	timeout	0	BS朝日 (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS151&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00539	fail	timeout	0	BS-TBS (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS161&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00540	fail	timeout	0	BSテレ東 (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS171&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00541	fail	timeout	0	BSフジ (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS181&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00542	fail	timeout	0	WOWOWプライム (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS191&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00543	fail	timeout	0	WOWOWライブ (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS192&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00544	fail	timeout	0	WOWOWシネマ (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS193&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00545	fail	timeout	0	スターチャンネル (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS200&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00546	fail	timeout	0	BSアニマックス (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS236&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00547	fail	timeout	0	Mnet (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS241&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00548	fail	timeout	0	JSPORTS 1 (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS242&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00549	fail	timeout	0	JSPORTS 2 (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS243&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00550	fail	timeout	0	JSPORTS 3 (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS244&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00551	fail	timeout	0	JSPORTS 4 (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS245&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00552	fail	timeout	0	釣りビジョン (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS251&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00553	fail	timeout	0	日本映画専門チャンネル (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS255&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00554	fail	timeout	0	NHK総合 東京 (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS291&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00555	fail	timeout	0	NHK教育 (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS292&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00556	fail	timeout	0	日本テレビ (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS294&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00557	fail	timeout	0	テレビ朝日 (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS295&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00558	fail	timeout	0	TBSテレビ (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS296&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00559	fail	timeout	0	テレビ東京 (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS297&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00560	fail	timeout	0	フジテレビ (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=BS298&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00561	fail	timeout	0	東映チャンネル (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=CS218&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00562	fail	timeout	0	チャンネルNECO (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=CS223&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00563	fail	timeout	0	ムービープラス (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=CS240&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00564	fail	timeout	0	スカイA (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=CS250&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00565	fail	timeout	0	GAORA (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=CS254&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00566	fail	timeout	0	日テレジータス (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=CS257&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00567	fail	timeout	0	ゴルフネットワーク (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=CS262&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00568	fail	timeout	0	時代劇専門チャンネル (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=CS292&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00569	fail	timeout	0	ファミリー劇場 (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=CS293&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00570	fail	timeout	0	ホームドラマチャンネル (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=CS294&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00571	fail	timeout	0	チャンネル銀河 (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=CS305&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00572	fail	timeout	0	スーパー!ドラマTV (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=CS310&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00573	fail	timeout	0	アクションチャンネル (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=CS311&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00574	fail	timeout	0	Dlife (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=CS312&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00575	fail	timeout	0	LaLaTV (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=CS314&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00576	fail	timeout	0	Music ON TV! (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=CS325&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00577	fail	timeout	0	歌謡ポップスチャンネル (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=CS329&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00578	fail	timeout	0	キッズステーション (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=CS330&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00579	fail	timeout	0	日テレNEWS24 (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=CS349&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00580	fail	timeout	0	囲碁・将棋チャンネル (720p Willfon)	https://stream01.willfonk.com/live_playlist.m3u8?cid=CS363&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+00581	fail	hls+0	506	ショップチャンネル	https://stream3.shopch.jp/HLS/master.m3u8
+00582	fail	timeout	0	AT-X (540p Stream)	https://sub2.neetball.net/live/neet.m3u8
+00583	fail	timeout	0	TBS (540p MOV3)	https://tbs1.mov3.co/hls/tbs.m3u8
+00584	fail	http403	168	TBSテレビ	https://tbs5.mov3.co/hls/tbs.m3u8
+00585	fail	http403	154	テレビ朝日	https://tvasahi.mov3.co/hls/tvasahi.m3u8
+00586	fail	http403	154	テレビ東京	https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
+00587	fail	timeout	0	ABC	https://us1001.utako.moe/abc/index.m3u8
+00588	fail	timeout	0	AT-X	https://us1001.utako.moe/AT-X/index.m3u8
+00589	fail	timeout	0	BS 10 Star Channel	https://us1001.utako.moe/bs10_star/index.m3u8
+00590	fail	timeout	0	BS11	https://us1001.utako.moe/BS11/index.m3u8
+00591	fail	timeout	0	BS Asahi	https://us1001.utako.moe/bsasahi/index.m3u8
+00592	fail	timeout	0	BS Fuji	https://us1001.utako.moe/bsfuji/index.m3u8
+00593	fail	timeout	0	BS NTV	https://us1001.utako.moe/bsntv/index.m3u8
+00594	fail	timeout	0	NHK BS4K	https://us1001.utako.moe/bsp4k/index.m3u8
+00595	fail	timeout	0	BS TBS	https://us1001.utako.moe/bstbs/index.m3u8
+00596	fail	timeout	0	BS TV Tokyo	https://us1001.utako.moe/bstvtokyo/index.m3u8
+00597	fail	timeout	0	Fuji TV	https://us1001.utako.moe/Fuji_TV/index.m3u8
+00598	fail	timeout	0	Gaora Sports	https://us1001.utako.moe/gaora/index.m3u8
+00599	fail	timeout	0	Green Channel	https://us1001.utako.moe/green/index.m3u8
+00600	fail	timeout	0	JSport 1	https://us1001.utako.moe/js1/index.m3u8
+00601	fail	timeout	0	JSport 2	https://us1001.utako.moe/js2/index.m3u8
+00602	fail	timeout	0	JSport 3	https://us1001.utako.moe/js3/index.m3u8
+00603	fail	timeout	0	JSport 4	https://us1001.utako.moe/js4/index.m3u8
+00604	fail	timeout	0	Kansai TV	https://us1001.utako.moe/kansaitv/index.m3u8
+00605	fail	timeout	0	KBS	https://us1001.utako.moe/kbs/index.m3u8
+00606	fail	timeout	0	MBS	https://us1001.utako.moe/mbs/index.m3u8
+00607	fail	timeout	0	NHK BS	https://us1001.utako.moe/NHK_BS/index.m3u8
+00608	fail	timeout	0	NHK E	https://us1001.utako.moe/NHK_E/index.m3u8
+00609	fail	timeout	0	NHK G	https://us1001.utako.moe/NHK_G/index.m3u8
+00610	fail	timeout	0	NTV	https://us1001.utako.moe/Nippon_TV/index.m3u8
+00611	fail	timeout	0	SUN	https://us1001.utako.moe/suntv/index.m3u8
+00612	fail	timeout	0	TBS	https://us1001.utako.moe/TBS/index.m3u8
+00613	fail	timeout	0	TOKYO MX1	https://us1001.utako.moe/Tokyo_MX1/index.m3u8
+00614	fail	timeout	0	TOKYO MX2	https://us1001.utako.moe/Tokyo_MX2/index.m3u8
+00615	fail	timeout	0	TV Asahi	https://us1001.utako.moe/TV_Asahi/index.m3u8
+00616	fail	timeout	0	TV Tokyo	https://us1001.utako.moe/TV_Tokyo/index.m3u8
+00617	fail	timeout	0	TV Osaka	https://us1001.utako.moe/tvo/index.m3u8
+00618	fail	timeout	0	WOWOW Cinema	https://us1001.utako.moe/wcinema/index.m3u8
+00619	fail	timeout	0	WOWOW Live	https://us1001.utako.moe/wlive/index.m3u8
+00620	fail	timeout	0	WOWOW Prime	https://us1001.utako.moe/wprime/index.m3u8
+00621	fail	timeout	0	ytv	https://us1001.utako.moe/ytv/index.m3u8
+00622	fail	http503	373	Weathernews (720p)	https://weather-live-hls01e.akamaized.net/ade36978-4ad3-48de-91ab-7d6edd0b6388/11ed8ed8ca.ism/manifest(format=m3u8-aapl-v3,audio-only=false).m3u8
+00623	fail	timeout	0	NTV News24 (720p Official)	https://www.news24.jp/livestream/index.m3u8
+00624	fail	timeout	0	ウェザーニュース(サブチャンネル)	https://ythls.armelin.one/channel/UCNsidkYpIAQ4QaufptQBPHQ.m3u8
+00625	fail	http503	256	avex 24/7 Music Live (youtube live)	https://ythls-v3.onrender.com/channel/UC1oPBUWifc0QOOY8DEKhLuQ.m3u8?playlist=index
+00626	fail	http503	256	TBS NEWS DIG (youtube live)	https://ythls-v3.onrender.com/channel/UC6AG81pAkf6Lbi_1VC5NmPA.m3u8?playlist=index
+00627	fail	http503	256	HBC北海道放送NEWS  (youtube live)	https://ythls-v3.onrender.com/channel/UCCTpf5c_9HDo_OSu3aX8uFQ.m3u8?playlist=index
+00628	fail	http503	256	TOSテレビ大分 NEWS (youtube live)	https://ythls-v3.onrender.com/channel/UChx_y6aLWNkifSDUt2TVAzg.m3u8?playlist=index
+00629	fail	http503	256	朝日新聞 Youtube live (youtube live)	https://ythls-v3.onrender.com/channel/UCMKvT0YVLufHMdGLH89J1oA.m3u8?playlist=index
+00630	fail	http503	256	STV札幌テレビ放送NEWS  (youtube live)	https://ythls-v3.onrender.com/channel/UCOZv-6MiXqJdLpmYtR431Ow.m3u8?playlist=index
+00631	fail	http503	256	ABC朝日放送テレビNEWS (youtube live)	https://ythls-v3.onrender.com/channel/UCPW-5qfYGNR8XYrvESrqJKA.m3u8?playlist=index
+00632	fail	http503	256	HOME広島テレビNEWS (youtube live)	https://ythls-v3.onrender.com/channel/UCRnFGOp_mjaCYEhMzsE2iHA.m3u8?playlist=index
+00633	fail	http503	256	HTB北海道テレビNEWS (youtube live)	https://ythls-v3.onrender.com/channel/UCSWOnDD1KIriGmyQ7SgNA4A.m3u8?playlist=index
+00634	fail	http503	256	メ～テレ名古屋テレビNEWS (youtubelive)	https://ythls-v3.onrender.com/video/-C6FE2m7kX8.m3u8?playlist=index
+00635	fail	timeout	0	JQuake 地震速報24時間 (youtube live)	https://ythls-v3.onrender.com/video/ExWAzLFCvWQ.m3u8?playlist=index
+00636	fail	timeout	0	静岡朝日テレビ NEWS (youtube live)	https://ythls-v3.onrender.com/video/SyvBMGh0AvY.m3u8?playlist=index

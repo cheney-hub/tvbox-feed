@@ -17,3 +17,6 @@ sources/github_research/iptvorg_streams.json
 merge_result.txt
 stats_result.txt
 validate_result.txt
+
+# Temporary probe payloads for Japanese stream research
+sources/japan_research/*_probe/

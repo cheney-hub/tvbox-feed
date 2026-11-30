@@ -1,0 +1,9 @@
+final urls probed: 9
+ok (stream bytes confirmed): 0
+failed: 9
+unresolved HLS variants: 0
+--- failure breakdown ---
+  timeout=8   hls+0=1
+--- ok breakdown ---
+
+outputs: live_verified.json / stream_check.tsv

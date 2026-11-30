@@ -1,0 +1,50 @@
+{
+  "channels": [
+    {
+      "id": "JOAKDTV.jp",
+      "name": "NHK総合 東京",
+      "group": "日本地上波",
+      "url": "http://tsb-mega.i9.ee/stream/nhkg_avc_1080p",
+      "source": "https://skinred78.github.io/jp-iptv-epg/jp-playlist.m3u",
+      "resolution": "1440×1080",
+      "fps": "30000/1001",
+      "notes": [],
+      "transport": "mpegts"
+    }
+  ],
+  "missing": [
+    "NHK Eテレ",
+    "日本テレビ",
+    "テレビ朝日",
+    "TBS",
+    "テレビ東京",
+    "フジテレビ",
+    "TOKYO MX1",
+    "TOKYO MX2"
+  ],
+  "epg": null,
+  "candidates": [
+    {
+      "id": "JOAXDTV.jp",
+      "name": "日本テレビ",
+      "group": "日本地上波",
+      "url": "https://ntv5.mov3.co/hls/ntv.m3u8",
+      "source": "https://mov3.co/embedntv.html",
+      "resolution": "960×540",
+      "fps": "25",
+      "notes": [],
+      "transport": "hls"
+    },
+    {
+      "id": "JOCXDTV.jp",
+      "name": "フジテレビ",
+      "group": "日本地上波",
+      "url": "https://fujitv4.mov3.co/hls/fujitv.m3u8",
+      "source": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_japan.m3u8",
+      "resolution": "960×540",
+      "fps": "25",
+      "notes": [],
+      "transport": "hls"
+    }
+  ]
+}

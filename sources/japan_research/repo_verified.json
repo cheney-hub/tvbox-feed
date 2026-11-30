@@ -1,0 +1,78 @@
+{
+    "name":  "verified live streams",
+    "lives":  [
+                  {
+                      "name":  "NHK総合 東京",
+                      "type":  0,
+                      "url":  "http://tsb-mega.i9.ee/stream/nhkg_avc_1080p"
+                  },
+                  {
+                      "name":  "Reuters 60",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00453-reuters-reuters-hls-rakutenjp/playlist.m3u8"
+                  },
+                  {
+                      "name":  "that’s 70s",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow70s-rakutenjp/playlist.m3u8"
+                  },
+                  {
+                      "name":  "that’s 80s",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow80s-rakutenjp/playlist.m3u8"
+                  },
+                  {
+                      "name":  "that’s 90s00s",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightning-now90s00s-rakutenjp/playlist.m3u8"
+                  },
+                  {
+                      "name":  "that’s Rock",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnowrock-rakutenjp/playlist.m3u8"
+                  },
+                  {
+                      "name":  "NewsWorld",
+                      "type":  0,
+                      "url":  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-newsworld-rakutenjp/playlist.m3u8"
+                  },
+                  {
+                      "name":  "QVC",
+                      "type":  0,
+                      "url":  "https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8"
+                  },
+                  {
+                      "name":  "QVC",
+                      "type":  0,
+                      "url":  "https://d1flvb4iqlercm.cloudfront.net/r-channel/live.m3u8"
+                  },
+                  {
+                      "name":  "ペットTV (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/69551F080000E209AD09/master.m3u8"
+                  },
+                  {
+                      "name":  "時代劇TV (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/696074B664B80F46A876/master.m3u8"
+                  },
+                  {
+                      "name":  "エンタメ・アジア (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/696078CF64B81069221E/master.m3u8"
+                  },
+                  {
+                      "name":  "GOLF LIFE (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8"
+                  },
+                  {
+                      "name":  "キャンプ・アウトドア (FAST)",
+                      "type":  0,
+                      "url":  "https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8"
+                  }
+              ],
+    "sites":  [
+
+              ]
+}
