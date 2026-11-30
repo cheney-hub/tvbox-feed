@@ -43,12 +43,21 @@ function Get-LiveGroupName([string]$name, [string]$country) {
   return '国际'
 }
 
+function Get-LiveTypePrefix([string]$url, $TypeMap) {
+  if (-not $TypeMap) { return '' }
+  $t = [string]$TypeMap[$url]
+  if ($t -eq 'stream') { return '[直播]' }
+  if ($t -eq 'file') { return '[文件]' }
+  return '[未分类]'
+}
+
 function Write-GroupedLiveTxt {
   param(
     [string]$Path,
     [System.Collections.IEnumerable]$Items,
     [string]$Mode = 'byline',
-    $Meta = $null
+    $Meta = $null,
+    $TypeMap = $null
   )
   $groups = @{}
   foreach ($l in $Items) {
@@ -56,12 +65,18 @@ function Write-GroupedLiveTxt {
     $u = [string]$l.url
     $m = if ($Meta) { $Meta[[string]$u] } else { $null }
     $country = if ($m -and $m.country) { [string]$m.country } else { '' }
-    $g = Get-LiveGroupName $nm $country
+    $base = Get-LiveGroupName $nm $country
+    $g = (Get-LiveTypePrefix $u $TypeMap) + $base
     if (-not $groups.ContainsKey($g)) { $groups[$g] = New-Object System.Collections.ArrayList }
     [void]$groups[$g].Add([pscustomobject]@{ name = $nm; url = $u })
   }
   $ordered = @()
-  foreach ($g in $script:LiveGroupOrder) { if ($groups.ContainsKey($g)) { $ordered += $g } }
+  foreach ($base in $script:LiveGroupOrder) {
+    foreach ($suffix in @('[直播]','[文件]','[未分类]')) {
+      $g = $suffix + $base
+      if ($groups.ContainsKey($g)) { $ordered += $g }
+    }
+  }
   foreach ($g in ($groups.Keys | Where-Object { $ordered -notcontains $_ } | Sort-Object)) { $ordered += $g }
   $sb = New-Object System.Text.StringBuilder
   foreach ($g in $ordered) {

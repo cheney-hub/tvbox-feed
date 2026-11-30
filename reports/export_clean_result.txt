@@ -3,4 +3,4 @@ kept original live streams: 1700
 global live streams added: 2430
 clean config lives: 4130
 clean channels (byname): 2908
-genre groups: 5
+genre groups: 15

@@ -20,3 +20,5 @@ validate_result.txt
 
 # Temporary probe payloads for Japanese stream research
 sources/japan_research/*_probe/
+# Temporary payloads for live type classification
+sources/type_probe/
