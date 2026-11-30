@@ -68,10 +68,6 @@ jobs:
         shell: pwsh
         run: powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\pipeline\verify_new_global.ps1 -MaxNew 0 -CheckTsv 'sources\global_stream_check.tsv' -ProbeDir 'sources\global_probe' -RecheckPending
 
-      - name: Classify live streams vs file playback
-        shell: pwsh
-        run: powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\pipeline\classify_live_type.ps1 -Parallel 48 -WaitSeconds 12 -MaxTime 5 -ConnectTimeout 3 -ChunkSize 600
-
       - name: Rebuild derived clean/global outputs
         shell: pwsh
         run: powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\pipeline\refresh_derived.ps1 -CleanUrl $env:SUBSCRIBE_URL -GlobalUrl $env:GLOBAL_URL

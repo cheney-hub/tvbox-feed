@@ -10,13 +10,6 @@ $dir = "$root\sources"
 $utf8 = New-Object System.Text.UTF8Encoding($false)
 . "$PSScriptRoot\live_groups.ps1"
 
-$typeMap = @{}
-$typeFile = "$dir\live_type.json"
-if (Test-Path $typeFile) {
-  $typeData = Get-Content $typeFile -Raw -Encoding UTF8 | ConvertFrom-Json
-  foreach ($t in @($typeData.items)) { $typeMap[[string]$t.url] = [string]$t.type }
-}
-
 $base = Get-Content "$out\tvbox_config_verified.json" -Raw -Encoding UTF8 | ConvertFrom-Json
 $old = Get-Content "$dir\live_verified.json" -Raw -Encoding UTF8 | ConvertFrom-Json
 $lives = New-Object System.Collections.ArrayList
@@ -109,11 +102,11 @@ function Write-LiveTxt([string]$path, [System.Collections.IEnumerable]$items, [b
   [System.IO.File]::WriteAllText($path, $sb.ToString(), $utf8)
 }
 
-$groupCount = Write-GroupedLiveTxt "$out\global_tv_verified.txt" $globalLives 'plain' $meta $typeMap
-$null = Write-GroupedLiveTxt "$out\global_tv_verified_byname.txt" $globalLives 'byname' $meta $typeMap
-$null = Write-GroupedLiveTxt "$out\live_all_verified_global.txt" $lives 'plain' $meta $typeMap
-$null = Write-GroupedLiveTxt "$out\live_all_verified_global_byname.txt" $lives 'byname' $meta $typeMap
-$null = Write-GroupedLiveTxt "$out\live_all_verified_global_byline.txt" $lives 'byline' $meta $typeMap
+$groupCount = Write-GroupedLiveTxt "$out\global_tv_verified.txt" $globalLives 'plain' $meta
+$null = Write-GroupedLiveTxt "$out\global_tv_verified_byname.txt" $globalLives 'byname' $meta
+$null = Write-GroupedLiveTxt "$out\live_all_verified_global.txt" $lives 'plain' $meta
+$null = Write-GroupedLiveTxt "$out\live_all_verified_global_byname.txt" $lives 'byname' $meta
+$null = Write-GroupedLiveTxt "$out\live_all_verified_global_byline.txt" $lives 'byline' $meta
 
 $liveObj = [ordered]@{ name = 'verified global lives'; lives = $lives.ToArray(); sites = @() }
 [System.IO.File]::WriteAllText("$dir\global_all_verified.json", ($liveObj | ConvertTo-Json -Depth 12), $utf8)

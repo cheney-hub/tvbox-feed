@@ -1,0 +1,141 @@
+# 直播媒体流类型统计（研究快照，不影响订阅分组）
+
+生成时间：2026-11-30 12:33:34
+探测数量：10530
+
+## 按容器/协议类型
+
+| 类型 | 数量 | 占比 |
+|---|---:|---:|
+| hls-media | 4432 | 42.1% |
+| flv | 2231 | 21.2% |
+| hls-master | 2117 | 20.1% |
+| mpeg-ts | 698 | 6.6% |
+| empty | 583 | 5.5% |
+| binary-other | 344 | 3.3% |
+| dash | 80 | 0.8% |
+| hls-unknown | 28 | 0.3% |
+| html | 8 | 0.1% |
+| other | 7 | 0.1% |
+| mp4 | 2 | 0% |
+
+## HLS media playlist 细分（endlist / VOD / range 等线索）
+
+| 细分 | 数量 |
+|---|---:|
+| endlist | 2241 |
+| sliding-or-static | 2177 |
+| VOD | 13 |
+| EVENT | 1 |
+
+## 按响应 Content-Type（前 15）
+
+| Content-Type | 数量 |
+|---|---:|
+| application/vnd.apple.mpegurl | 4741 |
+| text/html; charset=utf-8 | 2586 |
+| application/x-mpegURL | 1072 |
+| application/octet-stream | 678 |
+| application/x-mpeg | 362 |
+| video/mp4 | 328 |
+| (empty) | 226 |
+| text/html | 148 |
+| application/dash+xml | 75 |
+| video/x-flv | 64 |
+| text/plain; charset=utf-8 | 46 |
+| application/vnd.apple.mpegurl; charset=utf-8 | 38 |
+| video/mpeg | 36 |
+| text/plain | 32 |
+| video/mp2t | 31 |
+
+## 按 URL 扩展名
+
+| 扩展名 | 数量 |
+|---|---:|
+| m3u8 | 6363 |
+| (none) | 3580 |
+| mp4 | 352 |
+| mpd | 78 |
+| ts | 66 |
+| php | 54 |
+| flv | 11 |
+| swf | 10 |
+| htm | 7 |
+| ctv | 4 |
+| m3u8zzhed | 3 |
+| dtd | 1 |
+| mov | 1 |
+
+## 各类示例（前 3 条）
+
+### hls-media (4432)
+
+- http://36.110.54.118:866/hls/4/index.m3u8
+- http://by4.nty.tv189.cn/live/tm-xpdfws-4000k.m3u8
+- http://by4.nty.tv189.cn/live/tm-xpcqws-4000k.m3u8
+
+### flv (2231)
+
+- http://8.155.43.98:35455/huya/11342412
+- http://1.14.124.206:35455/huya/11342412
+- http://8.155.43.98:35455/huya/11342421
+
+### hls-master (2117)
+
+- https://onetvhlslive.lotteimall.com/lotteonetvlive/lotteonetvlive.mp4.m3u8
+- http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist.m3u8
+- http://8.138.7.223/tv/hxws.m3u8
+
+### mpeg-ts (698)
+
+- http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
+- http://211.72.174.95:8138/0.ts
+- http://211.72.174.95:8117/0.ts
+
+### empty (583)
+
+- http://www.frankgb.cn:4022/udp/239.49.8.19:9614
+- http://www.frankgb.cn:4022/udp/239.49.8.50:9802
+- http://www.frankgb.cn:4022/udp/239.49.8.74:8000
+
+### binary-other (344)
+
+- https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4
+- http://vd4.bdstatic.com/mda-ickhjq8gkcxz55i1/sc/mda-ickhjq8gkcxz55i1.mp4
+- http://vd4.bdstatic.com/mda-ihkwerpgqm1v3ehy/sc/mda-ihkwerpgqm1v3ehy.mp4
+
+### dash (80)
+
+- https://ntvcanal7.com.ar:81/dash/stream.mpd
+- https://studiocam-oe3.mdn.ors.at/orf/studiocam_oe3/q6a/manifest.mpd
+- https://web12.mdn.ors.at/orf/web12/qxa/manifest.mpd
+
+### hls-unknown (28)
+
+- https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8
+- http://jsmov2.a.yximgs.com/bs3/video-hls/5216294367991385255_hlsb.m3u8
+- http://jsmov2.a.yximgs.com/bs3/video-hls/5203346449046555193_hlsb.m3u8
+
+### html (8)
+
+- https://lbds.us.ci/11352903
+- http://101.35.240.114:88/phenix.php?id=fhzw
+- http://www.w3.org/TR/html4/loose.dtd
+
+### other (7)
+
+- https://www.iyouhun.com/tv/zb
+- https://445569.pages.dev/https://raw.githubusercontent.com/swhtv/111/refs/heads/main/华视box华视大全swtv
+- https://map.qq.com/api/gljs?v=2.exp&key=OB4BZ-D4W3U-B7VVO-4PJWW-6TKDJ-WPB77
+
+### mp4 (2)
+
+- https://gitee.com/kabigo/tv/raw/master/assets/about1080p.mp4
+- https://nd106.republicaservers.com:4433/c7827.mp4
+
+## 说明
+
+- 判定依据为首次响应头 + 前 8KB 体：#EXTM3U → HLS（再分 master/media），MPD → DASH，ftyp → MP4，styp/moof → fMP4，TS 同步字节 → MPEG-TS，FLV 头 → FLV，HTML → 网页。
+- endlist / VOD / ange-segment 只是文件回放线索，不能单独作为直播/文件二分依据（实测误判较多），因此本次只统计不分类。
+- 超时或被源站拒绝的流记为 empty / other，不代表源一定失效。
+

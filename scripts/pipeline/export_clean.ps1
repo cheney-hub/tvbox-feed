@@ -9,13 +9,6 @@ $dir = "$root\sources"
 $utf8 = New-Object System.Text.UTF8Encoding($false)
 . "$PSScriptRoot\live_groups.ps1"
 
-$typeMap = @{}
-$typeFile = "$dir\live_type.json"
-if (Test-Path $typeFile) {
-  $typeData = Get-Content $typeFile -Raw -Encoding UTF8 | ConvertFrom-Json
-  foreach ($t in @($typeData.items)) { $typeMap[[string]$t.url] = [string]$t.type }
-}
-
 $patterns = @()
 foreach ($line in (Get-Content "$root\config\non_tv_patterns.tsv" -Encoding UTF8)) {
   $s = $line.Trim()
@@ -80,9 +73,9 @@ foreach ($p in $base.PSObject.Properties) {
 }
 [System.IO.File]::WriteAllText("$out\tvbox_live_clean.json", ($liveOnly | ConvertTo-Json -Depth 20), $utf8)
 
-$groupCount = Write-GroupedLiveTxt "$out\live_clean.txt" $lives 'plain' $meta $typeMap
-$null = Write-GroupedLiveTxt "$out\live_clean_byname.txt" $lives 'byname' $meta $typeMap
-$null = Write-GroupedLiveTxt "$out\live_clean_byline.txt" $lives 'byline' $meta $typeMap
+$groupCount = Write-GroupedLiveTxt "$out\live_clean.txt" $lives 'plain' $meta
+$null = Write-GroupedLiveTxt "$out\live_clean_byname.txt" $lives 'byname' $meta
+$null = Write-GroupedLiveTxt "$out\live_clean_byline.txt" $lives 'byline' $meta
 
 $map = @{}
 $order = New-Object System.Collections.ArrayList
