@@ -8,6 +8,13 @@ $out = "$root\output"
 $dir = "$root\sources"
 . "$PSScriptRoot\live_groups.ps1"
 
+$mediaTypeMap = @{}
+$mediaTypeFile = "$dir\media_type.json"
+if (Test-Path $mediaTypeFile) {
+  $mt = Get-Content $mediaTypeFile -Raw -Encoding UTF8 | ConvertFrom-Json
+  foreach ($t in @($mt.items)) { $mediaTypeMap[[string]$t.url] = [string]$t.type }
+}
+
 if ($Url -notmatch '^(https?|rtmps?)://') { throw "URL must be http(s) or rtmp(s): $Url" }
 
 $verified = Get-Content "$dir\live_verified.json" -Raw -Encoding UTF8 | ConvertFrom-Json
@@ -25,7 +32,7 @@ if (Test-Path $recoverFile) {
 }
 
 # 换行版：同一频道名写多行，FongMi/TV 的 Group.find() 会把同名行合并为一条频道的多条线路
-$groupCount = Write-GroupedLiveTxt "$out\live_verified_byline.txt" $lives 'byline' $null
+$groupCount = Write-GroupedLiveTxt "$out\live_verified_byline.txt" $lives 'byline' $null $mediaTypeMap
 
 $pointer = @([pscustomobject][ordered]@{
   name       = '实测可用直播(txt换行版)'

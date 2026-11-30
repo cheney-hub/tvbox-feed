@@ -55,7 +55,7 @@
 | 原实测集配置（未剔除非电视台流） | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_verified.json` |
 | 原实测集指针配置 | `https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/tvbox_config_verified_byline.json` |
 
-所有直播 txt 均按 `组名,#genre#` 标记分组：中文源按 `央视 / 卫视 / 港澳台 / 中文其他 / 国际` 归类（`中文其他` 含大量非电视台的中文视频），全球流按国家/地区归类（常见国家用中文名，其余用国家代码），全部分组无密码。分组规则在 `scripts/pipeline/live_groups.ps1`。直播/文件二分法的实测误判较多，已撤回，不应用于订阅分组；媒体容器/协议类型的可行性统计见 `output/直播媒体流类型统计.md`（仅研究，不影响订阅）。
+所有直播 txt 均按 `组名,#genre#` 标记分组：中文源按 `央视 / 卫视 / 港澳台 / 中文其他 / 国际` 归类（`中文其他` 含大量非电视台的中文视频），全球流按国家/地区归类（常见国家用中文名，其余用国家代码），全部分组无密码。分组规则在 `scripts/pipeline/live_groups.ps1`。每个分组在组名前加媒体容器/协议类型前缀，如 `[HLS media]央视`、`[FLV]中文其他`、`[MPEG-TS]国际`、`[DASH]美国`、`[空响应]央视`、`[其他二进制]央视`、`[其他]央视`，类型显示在菜单最前面，便于按容器类型筛选查看。直播/文件二分法实测误判较多，已撤回不用；统计见 `output/直播媒体流类型统计.md`。
 
 `raw.githubusercontent.com` 有 CDN 缓存，Actions 推送后可能几分钟才生效；完整说明、自动更新策略与本地等价命令见 `output/GitHub每周更新与订阅说明.md`。
 
