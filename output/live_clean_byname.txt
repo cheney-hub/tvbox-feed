@@ -3217,3 +3217,5 @@ NTV HD (1080p),https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8
 TRT Genc (1440p) [Geo-blocked],https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 Yerkir Media (1080p),http://yerkirmedia.am/yerkirmedia/live.m3u8
 Telefe Salta (720p),https://canal11saltatv.unpocodeawita.workers.dev
+国际,#genre#
+Pointe TV,https://tv.pointville.ag/hls/mystream.m3u8
