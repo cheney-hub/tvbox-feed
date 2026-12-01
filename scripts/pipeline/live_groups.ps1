@@ -43,35 +43,12 @@ function Get-LiveGroupName([string]$name, [string]$country) {
   return '国际'
 }
 
-$script:MediaTypeLabels = @('HLS media','FLV','HLS master','MPEG-TS','空响应','其他二进制','DASH','其他')
-
-function Get-MediaTypeLabel([string]$raw) {
-  switch ($raw) {
-    'hls-media'    { return 'HLS media' }
-    'flv'          { return 'FLV' }
-    'hls-master'   { return 'HLS master' }
-    'mpeg-ts'      { return 'MPEG-TS' }
-    'empty'        { return '空响应' }
-    'binary-other' { return '其他二进制' }
-    'dash'         { return 'DASH' }
-    default        { return '其他' }
-  }
-}
-
-function Get-MediaTypeGroup([string]$url, $MediaTypeMap) {
-  if (-not $MediaTypeMap) { return '' }
-  $raw = [string]$MediaTypeMap[$url]
-  if (-not $raw) { return '' }
-  return '[' + (Get-MediaTypeLabel $raw) + ']'
-}
-
 function Write-GroupedLiveTxt {
   param(
     [string]$Path,
     [System.Collections.IEnumerable]$Items,
     [string]$Mode = 'byline',
-    $Meta = $null,
-    $MediaTypeMap = $null
+    $Meta = $null
   )
   $groups = @{}
   foreach ($l in $Items) {
@@ -79,18 +56,12 @@ function Write-GroupedLiveTxt {
     $u = [string]$l.url
     $m = if ($Meta) { $Meta[[string]$u] } else { $null }
     $country = if ($m -and $m.country) { [string]$m.country } else { '' }
-    $base = Get-LiveGroupName $nm $country
-    $g = (Get-MediaTypeGroup $u $MediaTypeMap) + $base
+    $g = Get-LiveGroupName $nm $country
     if (-not $groups.ContainsKey($g)) { $groups[$g] = New-Object System.Collections.ArrayList }
     [void]$groups[$g].Add([pscustomobject]@{ name = $nm; url = $u })
   }
   $ordered = @()
-  foreach ($base in $script:LiveGroupOrder) {
-    foreach ($label in $script:MediaTypeLabels) {
-      $g = "[$label]$base"
-      if ($groups.ContainsKey($g)) { $ordered += $g }
-    }
-  }
+  foreach ($g in $script:LiveGroupOrder) { if ($groups.ContainsKey($g)) { $ordered += $g } }
   foreach ($g in ($groups.Keys | Where-Object { $ordered -notcontains $_ } | Sort-Object)) { $ordered += $g }
   foreach ($g in ($groups.Keys | Where-Object { $ordered -notcontains $_ } | Sort-Object)) { $ordered += $g }
   $sb = New-Object System.Text.StringBuilder

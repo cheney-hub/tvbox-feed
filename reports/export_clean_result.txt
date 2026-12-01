@@ -1,6 +1,6 @@
 pointer url (replace before use): https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_clean_byline.txt
 kept original live streams: 1700
-global live streams added: 2431
-clean config lives: 4131
-clean channels (byname): 2909
-genre groups: 34
+global live streams added: 2430
+clean config lives: 4130
+clean channels (byname): 2908
+genre groups: 5

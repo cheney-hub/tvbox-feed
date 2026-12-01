@@ -63,9 +63,9 @@
 - `tvbox_config_verified.json` — 3534 点播 + 8100 实测可用直播，全局字段完整保留
 - `tvbox_live_verified.json` — 仅 8100 实测可用直播
 - `live_verified.txt` / `live_verified_byname.txt` — 逐条版与 `#` 同名合并版
-- `live_verified_byline.txt` — **换行版**：同名频道写成多行（每行一个地址），按 `央视 / 卫视 / 港澳台 / 中文其他 / 国际` 分组（`中文其他` 含大量其他中文视频），组名前带媒体类型前缀（如 `[HLS media]央视`），用 `组名,#genre#` 标记组边界，无密码；`Group.find()` 会把同名行合并为一条频道的多条线路。
+- `live_verified_byline.txt` — **换行版**：同名频道写成多行（每行一个地址），按 `央视 / 卫视 / 港澳台 / 中文其他 / 国际` 分组（`中文其他` 含大量其他中文视频），用 `组名,#genre#` 标记组边界，无密码；`Group.find()` 会把同名行合并为一条频道的多条线路。
 - `sources/live_type.json` — 直播/文件二分的实验产物，误判较多，已撤回且不参与任何订阅输出；仅作为研究记录保留。
-- `sources/media_type.json` — 媒体容器/协议类型结果，按类型给组名加前缀（如 `[HLS media]央视`），由 `scripts/pipeline/classify_media_type.ps1` 生成。统计见 `output/直播媒体流类型统计.md`。
+- `sources/media_type.json` — 媒体容器/协议类型探测结果，实测按类型加前缀的分组有误判，已撤回且不参与任何订阅输出；仅作研究记录。统计见 `output/直播媒体流类型统计.md`。
 - `tvbox_config_verified_byline.json` / `tvbox_live_verified_byline.json` — 指向换行版 txt 的指针配置（URL 默认 `https://YOUR_HOST/live_verified_byline.txt`），用 `scripts/pipeline/export_verified_byline.ps1 -Url <真实地址>` 替换。
 
 换行版兼容性提示：FongMi/TV 及派生版可行；部分旧版 TVBox 客户端不做同名合并，会把每行显示成独立频道，此时请改用 `#` 版。

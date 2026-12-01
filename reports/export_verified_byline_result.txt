@@ -1,9 +1,9 @@
 pointer url: https://raw.githubusercontent.com/cheney-hub/tvbox-feed/main/output/live_verified_byline.txt
 live lines: 8100
-genre groups: 32
+genre groups: 5
 unique channel names: 6971
 multi-source channels: 467
-live_verified_byline.txt bytes=845638
+live_verified_byline.txt bytes=844817
 tvbox_config_verified_byline.json bytes=2283056
 tvbox_live_verified_byline.json bytes=179967
 replace url: powershell -File export_verified_byline.ps1 -Url <real-url>

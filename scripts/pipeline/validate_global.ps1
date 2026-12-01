@@ -15,12 +15,4 @@ foreach ($name in @('global_tv_verified.m3u', 'global_tv_verified.txt', 'global_
   $path = "$out\$name"
   $res += "$name lines=$((Get-Content $path -Encoding UTF8).Count) bytes=$((Get-Item $path).Length)"
 }
-foreach ($name in @('live_verified_byline.txt', 'live_clean_byline.txt', 'live_all_verified_global_byline.txt')) {
-  $path = "$out\$name"
-  if (Test-Path $path) {
-    $groups = @(Get-Content $path -Encoding UTF8 | Where-Object { $_ -match ',#genre#$' })
-    $typed = @($groups | Where-Object { $_ -match '^\[[^\]]+\]' })
-    $res += "$name genre_groups=$($groups.Count) media_typed_groups=$($typed.Count)"
-  }
-}
 $res
